@@ -279,6 +279,7 @@
   <item component="ComponentInfo{ru.aliexpress.buyer/com.alibaba.aliexpresshd.home.ui.MainActivity}" drawable="aliexpress" name="AliExpress" />
   <item component="ComponentInfo{com.alibaba.aliexpresshd/com.google.android.archive.ReactivateActivity}" drawable="aliexpress" name="AliExpress" />
   <item component="ComponentInfo{com.alibaba.aliexpresshd/com.aliexpress.app.FirstActivity}" drawable="aliexpress" name="AliExpress" />
+  <item component="ComponentInfo{dev.goodwy.phone/dev.goodwy.phone.activities.SplashActivity.Original}" drawable="generic_call_filled" name="Alight Phone" />
   <item component="ComponentInfo{com.eg.android.AlipayGphone/com.alipay.android.client.WelcomeUse}" drawable="alipay" name="Alipay" />
   <item component="ComponentInfo{com.eg.android.AlipayGphone/com.eg.android.AlipayGphone.AlipayLogin}" drawable="alipay" name="Alipay" />
   <item component="ComponentInfo{hk.alipay.wallet/com.eg.android.AlipayGphone.AlipayLogin}" drawable="alipay" name="AlipayHK" />
@@ -4996,6 +4997,7 @@
   <item component="ComponentInfo{com.mercadopago.wallet/com.mercadopago.wallet.SplashActivityAliasDefault}" drawable="mercado_pago" name="Mercado Pago" />
   <item component="ComponentInfo{it.belloworld.mercurygram/org.telegram.messenger.PremiumIcon}" drawable="mercurygram" name="Mercurygram" />
   <item component="ComponentInfo{it.belloworld.mercurygram/org.telegram.messenger.DefaultIcon}" drawable="mercurygram" name="Mercurygram" />
+  <item component="ComponentInfo{it.belloworld.mercurygram/org.telegram.messenger.VintageIcon}" drawable="mercurygram" name="Mercurygram" />
   <item component="ComponentInfo{com.samsung.android.messaging/com.android.mms.ui.ConversationComposer launchParam=MultiScreenLaunchParams { mDisplayId=0 mFlags=0 }" drawable="samsung_messages" name="Messages" />
   <item component="ComponentInfo{com.samsung.android.messaging/com.android.mms.ui.ConversationComposer VirtualScreenParam=Params{mDisplayId=-1, null, mFlags=0x00000000)}" drawable="samsung_messages" name="Messages" />
   <item component="ComponentInfo{com.samsung.android.messaging/com.android.mms.ui.ConversationComposer}" drawable="samsung_messages" name="Messages" />
@@ -5097,6 +5099,13 @@
   <item component="ComponentInfo{com.spotify.music/com.spotify.music.MainActivityAlias}" drawable="metrolist" name="Metrolist" />
   <item component="ComponentInfo{com.metrolist.music/com.metrolist.android.MainActivityOriginal}" drawable="metrolist" name="Metrolist" />
   <item component="ComponentInfo{com.clarord.miclaro/com.clarord.miclaro.controller.LoginActivity}" drawable="mi_claro" name="Mi Claro" />
+  <item component="ComponentInfo{com.claro.miclaro/com.claro.miclaro.view.SplashKTVC}" drawable="mi_claro" name="Mi Claro" />
+  <item component="ComponentInfo{com.claro.miclaro/com.claro.app.view.SplashKTVC}" drawable="mi_claro" name="Mi Claro" />
+  <item component="ComponentInfo{com.claroecuador.miclaro/com.claroecuador.miclaro.view.SplashKTVC}" drawable="mi_claro" name="Mi Claro" />
+  <item component="ComponentInfo{com.claroecuador.miclaro/com.claro.app.view.SplashKTVC}" drawable="mi_claro" name="Mi Claro" />
+  <item component="ComponentInfo{ar.com.claro.android/ar.com.claro.android.LauncherActivity}" drawable="mi_claro" name="Mi Claro" />
+  <item component="ComponentInfo{com.claro.pe.miclaro/com.everis.miclaro.view.activity.SplashScreenActivity}" drawable="mi_claro" name="Mi Claro" />
+  <item component="ComponentInfo{py.com.claro.android/ar.com.claro.android.LauncherActivity}" drawable="mi_claro" name="Mi Claro" />
   <item component="ComponentInfo{com.mi.global.bbs/com.mi.global.bbs.ui.SplashActivity}" drawable="mi_community" name="Mi Community" />
   <item component="ComponentInfo{com.mi.global.bbs/com.mi.global.bbslib.headlines.ui.SplashActivity}" drawable="mi_community" name="Mi Community" />
   <item component="ComponentInfo{com.mi.android.globalFileexplorer/com.android.fileexplorer.FileExplorerTabActivity}" drawable="mi_files" name="Mi Files" />
@@ -6386,6 +6395,8 @@
   <item component="ComponentInfo{net.one97.paytm/net.one97.paytm.SplashActivity}" drawable="paytm" name="Paytm" />
   <item component="ComponentInfo{net.one97.paytm/net.one97.paytm.alias_icon_stage2}" drawable="paytm" name="Paytm" />
   <item component="ComponentInfo{net.one97.paytm/net.one97.paytm.alias_icon_stage3}" drawable="paytm" name="Paytm" />
+  <item component="ComponentInfo{ca.pcfinancial.bank/com.pcf.phoenix.deeplink.DeeplinkActivity}" drawable="pc_optimum" name="PC Financial" />
+  <item component="ComponentInfo{com.loblaw.pchealth/com.loblaw.pchealth.main.MainActivity}" drawable="pc_optimum" name="PC Health" />
   <item component="ComponentInfo{com.sap.mdc.loblaw.nativ/com.loblaw.pcoptimum.android.app.view.main.MainActivity}" drawable="pc_optimum" name="PC Optimum" />
   <item component="ComponentInfo{com.sap.mdc.loblaw.nativ/com.loblaw.pcoptimum.android.app.view.main.LauncherActivity}" drawable="pc_optimum" name="PC Optimum" />
   <item component="ComponentInfo{de.pca.pca_kantine/de.pca.pca_kantine.MainActivity}" drawable="generic_silverware" name="PCA Kantine" />
@@ -9094,7 +9105,9 @@
   <item component="ComponentInfo{com.uniqlo.kr.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.DummyLauncherActivity}" drawable="uniqlo" name="UNIQLO" />
   <item component="ComponentInfo{com.veewalabs.unitconverter/com.veewalabs.unitconverter.MainActivity}" drawable="unit_converter" name="Unit Converter" />
   <item component="ComponentInfo{com.sadellie.unitto/com.sadellie.unitto.MainActivity}" drawable="unitto" name="Unitto" />
+  <item component="ComponentInfo{com.raafiya.universalacremotecontrol/com.raafiya.universalacremotecontrol.remotecontrol.SplashActivity}" drawable="generic_power" name="Universal AC Remote Control" />
   <item component="ComponentInfo{app.pwhs.universalinstaller/app.pwhs.universalinstaller.presentation.splash.SplashActivity}" drawable="universal_installer" name="Universal Installer" />
+  <item component="ComponentInfo{com.letscontrol.universalprojectorremotecontrol/com.letscontrol.universalprojectorremotecontrol.remotecontrol.SplashActivity}" drawable="generic_power" name="Universal Projector Remote Control" />
   <item component="ComponentInfo{com.boost.universal.remote/com.boost.universal.remote.ui.SplashActivity}" drawable="android_tv_remote_service" name="Universal TV Remote" />
   <item component="ComponentInfo{codematics.universal.tv.remote.control/codematics.universal.tv.remote.control.activities._LogoScreen}" drawable="android_tv_remote_service" name="Universal TV Remote Control" />
   <item component="ComponentInfo{tv.remote.control.tvremote.alltvremote/ninedtech.android.tv.universal.remotecontrollerapp.MainActivity}" drawable="android_tv_remote_service" name="Universal TV Remote Control" />
