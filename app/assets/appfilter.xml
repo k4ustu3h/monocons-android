@@ -401,6 +401,8 @@
   <item component="ComponentInfo{com.axiel7.anihyou/com.axiel7.anihyou.ui.screens.main.MainActivity}" drawable="anihyou" name="AniHyou" />
   <item component="ComponentInfo{com.axiel7.anihyou/com.axiel7.anihyou.MainActivity}" drawable="anihyou" name="AniHyou" />
   <item component="ComponentInfo{dev.animeplay.app/dev.animeplay.app.SplashActivity}" drawable="generic_player" name="AnimePlay" />
+  <item component="ComponentInfo{com.anisync.android/com.anisync.android.MainActivity}" drawable="anisync" name="AniSync" />
+  <item component="ComponentInfo{com.anisync.android/com.anisync.android.LauncherIconInk}" drawable="anisync" name="AniSync" />
   <item component="ComponentInfo{xyz.jmir.tachiyomi.mi/eu.kanade.tachiyomi.ui.main.MainActivity}" drawable="aniyomi" name="Aniyomi" />
   <item component="ComponentInfo{xyz.jmir.tachiyomi.mi.debug/eu.kanade.tachiyomi.ui.main.MainActivity}" drawable="generic_player_debug" name="Aniyomi Debug" />
   <item component="ComponentInfo{app.anizen/eu.kanade.tachiyomi.ui.main.MainActivity}" drawable="anizen" name="AniZen" />
@@ -828,6 +830,7 @@
   <item component="ComponentInfo{com.minar.birday/com.minar.birday.activities.MainActivity}" drawable="birday" name="Birday" />
   <item component="ComponentInfo{com.minar.birday/com.minar.birday.activities.SplashActivity}" drawable="birday" name="Birday" />
   <item component="ComponentInfo{com.minar.birdayar/com.minar.birday.activities.MainActivity}" drawable="birday" name="Birday Ar" />
+  <item component="ComponentInfo{org.birthdayadapter/fr.heinisch.birthdayadapter.ui.BaseActivity}" drawable="birthday_adapter" name="Birthday Adapter" />
   <item component="ComponentInfo{sk.azet.bistro/ui.Onboarding}" drawable="just_eat" name="Bistro.sk" />
   <item component="ComponentInfo{sk.azet.bistro/com.jet.singleactivity.ui.MainActivity}" drawable="just_eat" name="Bistro.sk" />
   <item component="ComponentInfo{com.kebstudios.calc/com.kebstudios.calc.MainActivity}" drawable="generic_calculator_minus_multi_plus_equal" name="BitCalculator" />
@@ -947,6 +950,7 @@
   <item component="ComponentInfo{com.borrowell.strangelove/com.borrowell.strangelove.MainActivity}" drawable="borrowell" name="Borrowell" />
   <item component="ComponentInfo{com.bpcl.iris/com.bpcl.iris.MainActivity}" drawable="bpcl" name="BPCL - IRIS" />
   <item component="ComponentInfo{com.lma2/com.lma2.MainActivity}" drawable="bpcl" name="BPCL - Operator" />
+  <item component="ComponentInfo{com.inspiredandroid.braincup/com.inspiredandroid.braincup.MainActivity}" drawable="braincup" name="Braincup" />
   <item component="ComponentInfo{com.brand.brand_snapp/com.brand.brand_snapp.MainActivity}" drawable="generic_camera" name="BrandSnap" />
   <item component="ComponentInfo{br.com.brasilbitcoin/br.com.brasilbitcoin.MainActivity}" drawable="brasil_bitcoin" name="Brasil Bitcoin" />
   <item component="ComponentInfo{com.brave.browser/com.google.android.apps.chrome.Main}" drawable="brave_browser" name="Brave" />
@@ -2610,6 +2614,9 @@
   <item component="ComponentInfo{com.nononsenseapps.feeder.play/com.nononsenseapps.feeder.ui.MainActivity}" drawable="feeder" name="Feeder" />
   <item component="ComponentInfo{com.nononsenseapps.feeder/com.nononsenseapps.feeder.ui.FeedActivity}" drawable="feeder" name="Feeder" />
   <item component="ComponentInfo{com.nononsenseapps.feeder/com.nononsenseapps.feeder.ui.MainActivity}" drawable="feeder" name="Feeder" />
+  <item component="ComponentInfo{com.enjoyingfoss.feeel/com.enjoyingfoss.feeel.view.CoverActivity}" drawable="feeel" name="Feeel" />
+  <item component="ComponentInfo{com.enjoyingfoss.feeel/com.enjoyingfoss.feeel.view.OverviewActivity}" drawable="feeel" name="Feeel" />
+  <item component="ComponentInfo{com.enjoyingfoss.feeel/io.flutter.embedding.android.FlutterActivity}" drawable="feeel" name="Feeel" />
   <item component="ComponentInfo{it.feltrinelli/it.feltrinelli.ui.splash.SplashActivity}" drawable="feltrinelli" name="Feltrinelli" />
   <item component="ComponentInfo{org.mozilla.fennec_fdroid/org.mozilla.fennec_fdroid.App}" drawable="fennec" name="Fennec" />
   <item component="ComponentInfo{org.mozilla.fennec_fdroid/org.mozilla.fennec_fdroid.AppSolidLight}" drawable="fennec" name="Fennec" />
@@ -3816,6 +3823,7 @@
   <item component="ComponentInfo{com.getsomeheadspace.android/com.getsomeheadspace.android._oldarchitecture.activities.SplashActivity}" drawable="headspace" name="Headspace" />
   <item component="ComponentInfo{com.getsomeheadspace.android/com.getsomeheadspace.android.splash.SplashActivity}" drawable="headspace" name="Headspace" />
   <item component="ComponentInfo{com.getsomeheadspace.android/com.getsomeheadspace.android.MainActivity}" drawable="headspace" name="Headspace" />
+  <item component="ComponentInfo{com.vayunmathur.health/com.vayunmathur.health.MainActivity}" drawable="generic_ecg_heart" name="Health" />
   <item component="ComponentInfo{nl.appyhapps.healthsync/nl.appyhapps.healthsync.MainActivity}" drawable="health_sync" name="Health Sync" />
   <item component="ComponentInfo{com.healthifyme.basic/com.healthifyme.basic.activities.LaunchActivity}" drawable="healthify" name="Healthfy" />
   <item component="ComponentInfo{com.healthyminds/com.healthyminds.MainActivity}" drawable="healthy_minds" name="Healthy Minds" />
@@ -4244,6 +4252,7 @@
   <item component="ComponentInfo{com.ivoox.app/com.ivoox.app.ui.login.activity.LoginMainActivity}" drawable="ivoox" name="iVoox" />
   <item component="ComponentInfo{com.ixigo/com.ixigo.DefaultSplashScreenActivity}" drawable="ixigo" name="ixigo" />
   <item component="ComponentInfo{com.ixigo.train.ixitrain/com.ixigo.train.ixitrain.SplashScreenActivity}" drawable="ixigo_trains" name="ixigo Trains" />
+  <item component="ComponentInfo{com.iyps/com.iyps.activities.MainActivity}" drawable="generic_lock" name="IYPS" />
   <item component="ComponentInfo{hr.izzi.izziapp/hr.izzi.izziapp.MainActivity}" drawable="izzi" name="IZZI" />
   <item component="ComponentInfo{telecom.televisa.com.izzi/telecom.televisa.com.izzi.MainActivity}" drawable="izzi" name="Izzi" />
   <item component="ComponentInfo{in.sunilpaulmathew.izzyondroid/in.sunilpaulmathew.izzyondroid.MainActivity}" drawable="izzyondroid" name="IzzyOnDroid" />
@@ -4515,6 +4524,7 @@
   <item component="ComponentInfo{org.kustom.wallpaper/org.kustom.lib.editor.WpAdvancedEditorActivity}" drawable="kustom" name="KLWP" />
   <item component="ComponentInfo{org.kustom.wallpaper/org.kustom.lib.settings.SettingsActivity}" drawable="kustom" name="KLWP" />
   <item component="ComponentInfo{org.kustom.wallpaper/org.kustom.lib.settings.WpSettingsActivity}" drawable="kustom" name="KLWP" />
+  <item component="ComponentInfo{app.getknit.knit/app.getknit.knit.MainActivity}" drawable="knit" name="Knit" />
   <item component="ComponentInfo{org.xbmc.kodi/org.xbmc.kodi.Splash}" drawable="kodi" name="Kodi" />
   <item component="ComponentInfo{org.xbmc.kodi/org.xbmc.kodi.Main}" drawable="kodi" name="Kodi" />
   <item component="ComponentInfo{com.chooloo.www.koler/com.chooloo.www.koler.ui.main.MainActivity}" drawable="generic_dialer" name="Koler" />
@@ -5210,6 +5220,7 @@
   <item component="ComponentInfo{app.mihon/eu.kanade.tachiyomi.ui.main.MainActivity}" drawable="mihon" name="Mihon" />
   <item component="ComponentInfo{app.mihon.foss/eu.kanade.tachiyomi.ui.main.MainActivity}" drawable="mihon" name="Mihon" />
   <item component="ComponentInfo{app.mihon.debug/eu.kanade.tachiyomi.ui.main.MainActivity}" drawable="mihon" name="Mihon Debug" />
+  <item component="ComponentInfo{com.prayer_times/com.prayer_times.MainActivity}" drawable="mihrab" name="Mihrab" />
   <item component="ComponentInfo{com.hogeschoolrotterdam.student/com.hogeschoolrotterdam.student.MainActivity}" drawable="mijn_hr" name="Mijn HR" />
   <item component="ComponentInfo{nl.tele2.mytele2/nl.oberon.tmobile.my.activity.LoginActivity}" drawable="tele2" name="Mijn Tele2" />
   <item component="ComponentInfo{com.milieu/com.milieu.MainActivity}" drawable="milieu_surveys" name="Milieu Surveys" />
@@ -6296,6 +6307,7 @@
   <item component="ComponentInfo{app.organicmaps.web/app.organicmaps.DownloadResourcesActivity}" drawable="organic_maps" name="Organic Maps" />
   <item component="ComponentInfo{app.organicmaps/app.organicmaps.DownloadResourcesActivity}" drawable="organic_maps" name="Organic Maps" />
   <item component="ComponentInfo{app.organicmaps/com.mapswithme.maps.DownloadResourcesActivity}" drawable="organic_maps" name="Organic Maps" />
+  <item component="ComponentInfo{com.orgzlyrevived/com.orgzly.android.ui.LauncherActivity}" drawable="orgzly" name="Orgzly Revived" />
   <item component="ComponentInfo{com.orion.store/com.orion.store.MainActivity}" drawable="orion_store" name="Orion Store" />
   <item component="ComponentInfo{com.orion.store/com.orion.store.IconMidnight}" drawable="orion_store" name="Orion Store" />
   <item component="ComponentInfo{com.orion.store/com.orion.store.IconMint}" drawable="orion_store" name="Orion Store" />
@@ -7612,6 +7624,7 @@
   <item component="ComponentInfo{info.dvkr.screenstream/info.dvkr.screenstream.SingleActivity}" drawable="screenstream" name="ScreenStream" />
   <item component="ComponentInfo{info.dvkr.screenstream/info.dvkr.screenstream.ui.activity.AppActivity}" drawable="screenstream" name="ScreenStream" />
   <item component="ComponentInfo{info.dvkr.screenstream/info.dvkr.screenstream.activity.AppActivity}" drawable="screenstream" name="ScreenStream" />
+  <item component="ComponentInfo{org.scrib.transcriber/org.scrib.transcriber.MainActivity}" drawable="scrib" name="Scrib" />
   <item component="ComponentInfo{com.appspot.scruffapp/com.appspot.scruffapp.features.splash.SplashActivity}" drawable="scruff" name="Scruff" />
   <item component="ComponentInfo{com.appspot.scruffapp/com.appspot.scruffapp.features.splash.views.SplashActivity}" drawable="scruff" name="Scruff" />
   <item component="ComponentInfo{com.appspot.scruffapp/com.appspot.scruffapp.ScruffActivity}" drawable="scruff" name="Scruff" />
@@ -7785,6 +7798,7 @@
   <item component="ComponentInfo{cloud.shelly.smartcontrol/cloud.shelly.smartcontrol.activities.MainActivity}" drawable="shelly_smart_control" name="Shelly Smart Control" />
   <item component="ComponentInfo{net.typeblog.shelter/net.typeblog.shelter.ui.DummyActivity}" drawable="shelter" name="Shelter" />
   <item component="ComponentInfo{net.typeblog.shelter/net.typeblog.shelter.ui.MainActivity}" drawable="shelter" name="Shelter" />
+  <item component="ComponentInfo{org.woheller69.ttsengine/com.k2fsa.sherpa.onnx.tts.engine.MainActivity}" drawable="sherpatts" name="SherpaTTS" />
   <item component="ComponentInfo{com.hamondev.shevery/moe.shizuku.manager.MainActivity}" drawable="shevery" name="Shevery" />
   <item component="ComponentInfo{com.net.shine/com.net.shine.MainActivity}" drawable="shine_com" name="Shine.com" />
   <item component="ComponentInfo{moe.shizuku.privileged.api/moe.shizuku.manager.MainActivity}" drawable="shizuku" name="Shizuku" />
@@ -9423,6 +9437,7 @@
   <item component="ComponentInfo{com.weawow/com.weawow.DarkIcon}" drawable="weawow" name="Weawow" />
   <item component="ComponentInfo{com.instantbits.cast.webvideo/com.instantbits.cast.webvideo.SplashActivity}" drawable="web_video_caster" name="Web Video Caster" />
   <item component="ComponentInfo{com.qamar.ide.web/com.alif.app.AppActivity}" drawable="generic_braces" name="WebCode" />
+  <item component="ComponentInfo{eu.weblibre.gecko/eu.weblibre.gecko.MainActivity}" drawable="weblibre" name="WebLibre" />
   <item component="ComponentInfo{com.dergoogler.mmrl.wx/com.dergoogler.mmrl.wx.ui.activity.CrashHandlerActivity}" drawable="webui_x" name="WebUI X" />
   <item component="ComponentInfo{com.dergoogler.mmrl.wx/com.dergoogler.mmrl.wx.ui.activity.MainActivity}" drawable="webui_x" name="WebUI X" />
   <item component="ComponentInfo{com.tencent.mm/com.tencent.mm.ui.LauncherUI}" drawable="wechat" name="WeChat" />
@@ -9623,6 +9638,7 @@
   <item component="ComponentInfo{com.tao.wiz/com.tao.wiz.front.activities.splashscreen.SplashScreenActivity}" drawable="wiz" name="WiZ" />
   <item component="ComponentInfo{com.wizconnected.wiz2/com.wizconnected.wiz_v2.MainActivity}" drawable="wiz" name="WiZ Connected" />
   <item component="ComponentInfo{com.wizconnected.wiz2/com.wizconnected.wiz2.MainActivity}" drawable="wiz" name="WiZ Connected" />
+  <item component="ComponentInfo{com.wasimaster.wmkeyboard/com.wasimaster.wmkeyboard.app.LauncherFullName}" drawable="wm_keyboard" name="WM Keyboard" />
   <item component="ComponentInfo{com.wolt.android/com.wolt.android.activities.MainActivity}" drawable="wolt" name="Wolt" />
   <item component="ComponentInfo{com.wolt.android/com.wolt.android.activities.LauncherActivity}" drawable="wolt" name="Wolt" />
   <item component="ComponentInfo{com.wolt.courierapp/com.wolt.courierapp.MainActivity}" drawable="wolt" name="Wolt Courier Partner" />
