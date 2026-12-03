@@ -2014,6 +2014,7 @@
   <item component="ComponentInfo{com.deliveroo.orderapp/com.deliveroo.orderapp.appicon.default}" drawable="deliveroo" name="Deliveroo" />
   <item component="ComponentInfo{com.b44t.messenger/com.b44t.messenger.LaunchActivity}" drawable="delta_chat" name="Delta Chat" />
   <item component="ComponentInfo{com.b44t.messenger/org.thoughtcrime.securesms.RoutingActivity}" drawable="delta_chat" name="Delta Chat" />
+  <item component="ComponentInfo{chat.delta/org.thoughtcrime.securesms.RoutingActivity}" drawable="delta_chat" name="Delta Chat" />
   <item component="ComponentInfo{website.leifs.delta.fossdc/website.leifs.delta.activities.MainActivity}" drawable="delta_icons" name="Delta Icons" />
   <item component="ComponentInfo{website.leifs.delta/website.leifs.delta.activities.MainActivity}" drawable="delta_icons" name="Delta Icons" />
   <item component="ComponentInfo{website.leifs.delta/website.leifs.delta.activities.MuzeiActivity}" drawable="delta_icons" name="Delta Icons" />
@@ -2850,6 +2851,7 @@
   <item component="ComponentInfo{com.fclash.app/com.follow.clash.MainActivity}" drawable="flclash" name="FlClash" />
   <item component="ComponentInfo{com.follow.clash/com.follow.clash.MainActivity}" drawable="flclash" name="FlClash" />
   <item component="ComponentInfo{com.fleek.app/com.fleek.app.MainActivity}" drawable="fleek" name="Fleek" />
+  <item component="ComponentInfo{com.smartpdf.reader/com.smartpdf.reader.Activities.ActivityOnBoarding}" drawable="generic_pdf_file" name="Flex PDF Reader" />
   <item component="ComponentInfo{mobi.appplus.calculator.plus/appplus.mobi.calcflat.MainActivity}" drawable="generic_calculator_plus_minus_multi_equal" name="FlexCalc" />
   <item component="ComponentInfo{com.flickr.android/com.yahoo.mobile.client.android.flickr.ui.misc.LoginActivity}" drawable="flickr" name="Flickr" />
   <item component="ComponentInfo{com.flickr.android/com.flickr.android.MainActivity}" drawable="flickr" name="Flickr" />
