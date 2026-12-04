@@ -322,6 +322,8 @@
   <item component="ComponentInfo{free.pdf.pdfdocuments.reader.pdfviewer.pdfeditor/com.brian.base_application.start.SplashActivity}" drawable="generic_pdf_file" name="All PDF Reader" />
   <item component="ComponentInfo{com.pdf.editor.viewer.pdfreader.pdfviewer/com.pdf.editor.viewer.pdfreader.pdfviewer.ui.splash.SplashActivity}" drawable="generic_pdf_file" name="All PDF Reader" />
   <item component="ComponentInfo{pdfreader.pdfviewer.free.officetool/pdfreader.pdfviewer.free.officetool.ui.R3WelcomeActivity}" drawable="generic_pdf_file" name="All PDF Reader" />
+  <item component="ComponentInfo{pl.allegro/.Allegro}" drawable="allegro" name="Allegro" />
+  <item component="ComponentInfo{pl.allegro/pl.allegro.Allegro}" drawable="allegro" name="Allegro" />
   <item component="ComponentInfo{org.alliant.mobile/alliantmobile.droid.activities.SplashActivity}" drawable="alliant" name="Alliant" />
   <item component="ComponentInfo{org.alliant.mobile/crc649274b848828b2351.MainActivity}" drawable="alliant" name="Alliant" />
   <item component="ComponentInfo{org.alliant.mobile/org.alliant.mobile.MainActivity}" drawable="alliant" name="Alliant" />
@@ -739,6 +741,7 @@
   <item component="ComponentInfo{ch.bcv.twint/ch.twint.payment.ui.activities.start.StartActivity}" drawable="twint" name="BCV TWINT" />
   <item component="ComponentInfo{ch.bcvs.twint/ch.twint.payment.ui.activities.start.StartActivity}" drawable="twint" name="BCVS TWINT" />
   <item component="ComponentInfo{com.bancodevenezuela.bdvdigital/com.gracaconsultores.bdvdigital.MainActivity}" drawable="bdv" name="BDV" />
+  <item component="ComponentInfo{montafra.beam/montafra.beam.MainActivity}" drawable="montafra_beam" name="Beam" />
   <item component="ComponentInfo{com.beatbridge/com.beatbridge.MainActivity}" drawable="beatbridge" name="BeatBridge" />
   <item component="ComponentInfo{com.plumewifi.plume.iguana/com.plumewifi.plume.presentation.main.MainActivity}" drawable="bell_wifi" name="Bell Wi-Fi" />
   <item component="ComponentInfo{com.plumewifi.plume.iguana/com.plume.residential.ui.main.MainActivity}" drawable="bell_wifi" name="Bell Wi-Fi" />
@@ -3485,6 +3488,7 @@
   <item component="ComponentInfo{li.songe.gkd/li.gkd.app.MainActivity}" drawable="gkd" name="GKD" />
   <item component="ComponentInfo{nl.viter.glider/nl.viter.glider.MainActivity}" drawable="glider" name="Glider" />
   <item component="ComponentInfo{nl.viter.glider.MainActivity/nl.viter.glider.MainActivity}" drawable="glider" name="Glider" />
+  <item component="ComponentInfo{io.github.c4software.gliff/io.github.c4software.gliff.android.MainActivity}" drawable="gliff" name="gliff" />
   <item component="ComponentInfo{ph.com.globe.globeonesuperapp/ph.com.globe.globeonesuperapp.BaseActivity}" drawable="globeone" name="GlobeOne" />
   <item component="ComponentInfo{ph.com.globe.globeonesuperapp/ph.com.globe.globeonesuperapp.BaseActivityDefault}" drawable="globeone" name="GlobeOne" />
   <item component="ComponentInfo{ph.com.globe.globeonesuperapp/ph.com.globe.globeonesuperapp.environment.EnvironmentSelectorActivity}" drawable="globeone" name="GlobeOne" />
@@ -8616,6 +8620,7 @@
   <item component="ComponentInfo{com.swishapp/com.swishapp.SplashActivityDefault}" drawable="swish" name="Swish" />
   <item component="ComponentInfo{com.swisssign.swissid.mobile/crc6412a1d71f8eea03e7.MainActivity}" drawable="swissid" name="SwissID" />
   <item component="ComponentInfo{com.swisssign.swissid.mobile/dev.swisssign.swissid.mobile.MainActivity}" drawable="swissid" name="SwissID" />
+  <item component="ComponentInfo{com.wstxda.switchai/com.wstxda.switchai.activity.MainActivity}" drawable="switchai" name="SwitchAI" />
   <item component="ComponentInfo{com.daydream.sn/com.daydream.sn.ui.ShopMainActivity}" drawable="nintendo_switch" name="switch助手 ~~ Switch Guide" />
   <item component="ComponentInfo{io.swooptelecommunications.mobile/io.swooptelecommunications.mobile.MainActivity}" drawable="swoop" name="Swoop Mobile" />
   <item component="ComponentInfo{io.github.zyrouge.symphony/io.github.zyrouge.symphony.MainActivity}" drawable="symphony" name="Symphony" />
@@ -8830,6 +8835,10 @@
   <item component="ComponentInfo{com.simplemobiletools.thankyou/com.simplemobiletools.thankyou.activities.SplashActivity.Blue_grey}" drawable="generic_heart" name="Thank You" />
   <item component="ComponentInfo{com.simplemobiletools.thankyou/com.simplemobiletools.thankyou.activities.SplashActivity.Blue}" drawable="generic_heart" name="Thank You" />
   <item component="ComponentInfo{com.simplemobiletools.thankyou/com.simplemobiletools.thankyou.activities.SplashActivity.Orange}" drawable="generic_heart" name="Thank You" />
+  <item component="ComponentInfo{github.tornaco.android.thanos/now.fortuitous.thanos.main.NavActivity}" drawable="thanox" name="Thanox" />
+  <item component="ComponentInfo{github.tornaco.android.thanos/github.tornaco.android.thanos.main.NavActivity}" drawable="thanox" name="Thanox" />
+  <item component="ComponentInfo{github.tornaco.android.thanos.pro/now.fortuitous.thanos.main.NavActivity}" drawable="thanox_pro" name="Thanox Pro" />
+  <item component="ComponentInfo{github.tornaco.android.thanos.pro/github.tornaco.android.thanos.main.NavActivity}" drawable="thanox_pro" name="Thanox Pro" />
   <item component="ComponentInfo{com.theathletic/com.theathletic.activity.SplashActivity}" drawable="theathletic" name="The Athletic" />
   <item component="ComponentInfo{com.carl.bible/com.carl.bible.MainActivity}" drawable="generic_bible" name="The Holy Bible" />
   <item component="ComponentInfo{com.ea.gp.simsmobile/com.ea.gp.simsmobile.TSMActivity}" drawable="the_sims" name="The Sims" />
@@ -10027,6 +10036,7 @@
   <item component="ComponentInfo{com.application.services.partner/com.application.services.partner.ui.activities.SplashActivity}" drawable="zomato" name="Zomato Restaurant Partner" />
   <item component="ComponentInfo{us.zoom.videomeetings/com.google.android.archive.ReactivateActivity}" drawable="zoom" name="Zoom" />
   <item component="ComponentInfo{us.zoom.videomeetings/com.zipow.videobox.LauncherActivity}" drawable="zoom" name="Zoom" />
+  <item component="ComponentInfo{org.zotero.android/org.zotero.android.screens.root.RootActivity}" drawable="zotero" name="Zotero" />
   <item component="ComponentInfo{com.zozoplayer/com.zozoplayer.activity.SplashActivity}" drawable="generic_player" name="ZoZo Player" />
   <item component="ComponentInfo{com.zte.cn.compass/com.zte.cn.compass.activity.CompassActivity}" drawable="generic_compass" name="ZTE Compass" />
   <item component="ComponentInfo{cn.zte.recorder/cn.zte.recorder.RecordHomeActivity}" drawable="generic_voice_recorder_waves" name="ZTE Voice Recorder" />
@@ -10047,6 +10057,7 @@
   <item component="ComponentInfo{com.vkontakte.android/com.vk.android.launcher.icons.IconAlias.EventIcon3}" drawable="vkontakte" name="ВКонтакте ~~ VK" />
   <item component="ComponentInfo{com.vkontakte.android/com.vk.android.launcher.icons.IconAlias.StaticIcon3}" drawable="vkontakte" name="ВКонтакте ~~ VK" />
   <item component="ComponentInfo{com.vkontakte.android/com.vk.android.launcher.icons.IconAlias.StaticIcon1}" drawable="vkontakte" name="ВКонтакте ~~ VK" />
+  <item component="ComponentInfo{ru.gdemoideti.parent/org.findmykids.app.activityes.launcher.LauncherActivity}" drawable="where_are_my_kids" name="Где мои дети ~~ Where are my kids" />
   <item component="ComponentInfo{ua.gov.diia.app/ua.gov.diia.app.ui.activities.VendorActivity}" drawable="diya" name="Дія ~~ Diya" />
   <item component="ComponentInfo{ru.megamarket.marketplace/ru.goods.marketplace.SingleActivity}" drawable="megamarket" name="Мегамаркет ~~ Megamarket" />
   <item component="ComponentInfo{ru.goods.marketplace/ru.goods.marketplace.SingleActivity}" drawable="megamarket" name="Мегамаркет ~~ Megamarket" />
