@@ -433,6 +433,7 @@
   <item component="ComponentInfo{com.inwepo.apkinstaller/com.inwepo.apkinstaller.MainActivity}" drawable="generic_shell" name="APK Installer" />
   <item component="ComponentInfo{com.haibison.apksigner/app.activities.MainActivity}" drawable="settings" name="apk-signer" />
   <item component="ComponentInfo{com.apkmirror.helper.prod/com.apkmirror.presentation.start.StartActivity}" drawable="apkmirror_installer" name="APKMirror Installer" />
+  <item component="ComponentInfo{com.apkmirror.helper.prod/com.apkmirror.presentation.MainActivity}" drawable="apkmirror_installer" name="APKMirror Installer (beta)" />
   <item component="ComponentInfo{com.apkupdater/com.apkupdater.ui.activity.MainActivity}" drawable="apkupdater" name="APKUpdater" />
   <item component="ComponentInfo{com.apkupdater/com.apkupdater.activity.MainActivity_}" drawable="apkupdater" name="APKUpdater" />
   <item component="ComponentInfo{com.apkupdater/com.apkupdater.activity.MainActivity}" drawable="apkupdater" name="APKUpdater" />
@@ -2006,6 +2007,7 @@
   <item component="ComponentInfo{deezer.android.app/com.jojoy.delegate.JojoyInstallerActivity}" drawable="deezer" name="Deezer" />
   <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityValentines}" drawable="deezer" name="Deezer" />
   <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityLight}" drawable="deezer" name="Deezer" />
+  <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityTeal}" drawable="deezer" name="Deezer" />
   <item component="ComponentInfo{com.defi.wallet/com.defi.wallet.feature.SplashActivity}" drawable="defi_wallet" name="DeFi Wallet" />
   <item component="ComponentInfo{de.orrs.deliveries/de.orrs.deliveries.LaunchActivity}" drawable="deliveries" name="Deliveries" />
   <item component="ComponentInfo{de.orrs.deliveries/de.orrs.deliveries.DeliveryListActivity}" drawable="deliveries" name="Deliveries" />
@@ -2385,6 +2387,7 @@
   <item component="ComponentInfo{com.duolingo/com.duolingo.app.SeasonalLauncher8}" drawable="duolingo" name="Duolingo" />
   <item component="ComponentInfo{com.duolingo/com.duolingo.app.InactiveDarkLauncherLightBulb}" drawable="duolingo" name="Duolingo" />
   <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSocietyLauncher}" drawable="duolingo_streak" name="Duolingo" />
+  <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4}" drawable="duolingo" name="Duolingo" />
   <item component="ComponentInfo{com.duolingo.literacy/com.duolingo.literacy.LaunchActivity}" drawable="duolingo_abc" name="Duolingo ABC" />
   <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher2ExclamationMarks}" drawable="duolingo" name="Duolingo‼️" />
   <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher3ExclamationMarks}" drawable="duolingo" name="Duolingo‼️" />
@@ -4483,6 +4486,7 @@
   <item component="ComponentInfo{com.yum.kfc/com.yum.kfc.MainActivity}" drawable="kfc" name="KFC" />
   <item component="ComponentInfo{es.kfc.spain/com.kfces.orderserv.SplashImageActivity}" drawable="kfc" name="KFC" />
   <item component="ComponentInfo{es.kfc.spain/com.kfces.orderserv.MainActivity}" drawable="kfc" name="KFC" />
+  <item component="ComponentInfo{fi.kfc.order.app/fi.kfc.order.app.MainActivity}" drawable="kfc" name="KFC" />
   <item component="ComponentInfo{org.khanacademy.android/org.khanacademy.android.ui.library.MainActivity}" drawable="khan_academy" name="Khan Academy" />
   <item component="ComponentInfo{org.khanacademy.android/icon.black}" drawable="khan_academy" name="Khan Academy" />
   <item component="ComponentInfo{org.khanacademy.android/icon.rainbow}" drawable="khan_academy" name="Khan Academy" />
@@ -4795,6 +4799,7 @@
   <item component="ComponentInfo{ch.lunchcheck.android/crc647e624cf1e83f1018.SplashActivity}" drawable="generic_aid" name="Lunch-Check" />
   <item component="ComponentInfo{ch.lunchcheck.android/crc641d3f5ba78457ee8b.MainActivity}" drawable="generic_aid" name="Lunch-Check" />
   <item component="ComponentInfo{com.demonlab.lune/com.demonlab.lune.ui.activities.Lune}" drawable="lune" name="Lune" />
+  <item component="ComponentInfo{com.demonlab.lune/com.demonlab.lune.MainActivityDynamic}" drawable="lune" name="Lune" />
   <item component="ComponentInfo{com.leanbitlab.lwidget/com.leanbitlab.lwidget.MainActivity}" drawable="lwidget" name="Lwidget" />
   <item component="ComponentInfo{me.lyft.android/me.lyft.android.ui.MainActivity}" drawable="lyft" name="Lyft" />
   <item component="ComponentInfo{com.mobond.mindicator/com.mobond.mindicator.SplashUI}" drawable="m_indicator" name="m-Indicator" />
@@ -7006,6 +7011,7 @@
   <item component="ComponentInfo{com.flashsphere.privatednsqs/com.flashsphere.privatednsqs.MainActivity}" drawable="google_cloud" name="Private DNS Quick Setting" />
   <item component="ComponentInfo{com.jpwolfso.privdnsqt/com.jpwolfso.privdnsqt.PrivateDnsConfigActivity}" drawable="google_cloud" name="Private DNS Quick Tile" />
   <item component="ComponentInfo{com.privateinternetaccess.android/com.privateinternetaccess.android.ui.LauncherActivity}" drawable="pia" name="Private Internet Access VPN" />
+  <item component="ComponentInfo{com.privateinternetaccess.android/com.kape.vpn.MainActivity}" drawable="pia" name="Private Internet Access VPN" />
   <item component="ComponentInfo{de.zalando.prive/de.zalando.lounge.ui.splash.SplashActivity}" drawable="zalando" name="Privé" />
   <item component="ComponentInfo{com.Sitio/mx.profuturo.profuturomvil.SplashScreen}" drawable="profuturo_movil" name="Profuturo Móvil" />
   <item component="ComponentInfo{hr.dtakac.prognoza/hr.dtakac.prognoza.ui.MainActivity}" drawable="prognoza" name="Prognoza" />
@@ -8183,6 +8189,7 @@
   <item component="ComponentInfo{com.simplytranslate_mobile/com.simplytranslate_mobile.MainActivity}" drawable="simplytranslate" name="SimplyTranslate" />
   <item component="ComponentInfo{com.maxrave.simpmusic/com.maxrave.simpmusic.ui.MainActivity}" drawable="simpmusic" name="SimpMusic" />
   <item component="ComponentInfo{com.maxrave.simpmusic/com.maxrave.simpmusic.MainActivity}" drawable="simpmusic" name="SimpMusic" />
+  <item component="ComponentInfo{com.maxrave.simpmusic/com.maxrave.simpmusic.AppIconLiquidGlass}" drawable="simpmusic" name="SimpMusic" />
   <item component="ComponentInfo{com.ea.games.simsfreeplay_na/com.ea.games.simsfreeplay.GameActivity}" drawable="the_sims" name="Sims FreePlay" />
   <item component="ComponentInfo{io.nekohasekai.sfa/io.nekohasekai.sfa.ui.MainActivity}" drawable="sing_box" name="sing-box" />
   <item component="ComponentInfo{io.nekohasekai.sfa/io.nekohasekai.sfa.compose.MainActivity}" drawable="sing_box" name="sing-box" />
@@ -8197,6 +8204,7 @@
   <item component="ComponentInfo{com.delco.courier/com.delco.courier.MainActivity}" drawable="just_eat" name="Skip" />
   <item component="ComponentInfo{com.pavelrekun.skit/com.pavelrekun.skit.base.BaseActivity}" drawable="skit" name="Skit" />
   <item component="ComponentInfo{com.pavelrekun.skit/com.pavelrekun.skit.containers.PrimaryContainerActivity}" drawable="skit" name="Skit" />
+  <item component="ComponentInfo{com.pavelrekun.skit/com.pavelrekun.skit.navigation.NavigationActivity}" drawable="skit" name="Skit" />
   <item component="ComponentInfo{com.pavelrekun.skit.premium/com.pavelrekun.skit.base.BaseActivity}" drawable="skit_premium" name="Skit Premium" />
   <item component="ComponentInfo{com.pavelrekun.skit.premium/com.pavelrekun.skit.containers.PrimaryContainerActivity}" drawable="skit_premium" name="Skit Premium" />
   <item component="ComponentInfo{com.pavelrekun.skit.premium/com.pavelrekun.skit.navigation.NavigationActivity}" drawable="skit_premium" name="Skit Premium" />
@@ -8384,6 +8392,7 @@
   <item component="ComponentInfo{com.readdle.spark/com.readdle.spark.app.MainActivity}" drawable="spark_email" name="Spark Email" />
   <item component="ComponentInfo{com.readdle.spark/com.readdle.spark.ui.launch.LaunchActivity}" drawable="spark_email" name="Spark Email" />
   <item component="ComponentInfo{com.readdle.spark/com.readdle.spark.ui.MainActivity}" drawable="spark_email" name="Spark Email" />
+  <item component="ComponentInfo{com.codetrio.spatialflow/com.codetrio.spatialflow.MainActivity}" drawable="spatialflow" name="SpatialFlow" />
   <item component="ComponentInfo{com.codetrio.spatialflow/com.codetrio.spatialflow.MainActivityAliasDefault}" drawable="spatialflow" name="SpatialFlow" />
   <item component="ComponentInfo{dev.thomasbuilds.spectre/dev.thomasbuilds.spectre.MainActivity}" drawable="spectre" name="Spectre" />
   <item component="ComponentInfo{com.TWCableTV/com.twc.android.ui.login.SpectrumLoginActivity}" drawable="generic_player" name="Spectrum TV" />
