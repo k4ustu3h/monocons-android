@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Track icons that the review bot would flag.
 
-The review bot includes every FAIL finding and the REVIEW findings for Q02
-and Q04.  Naming issues are handled by a separate checker and are excluded
-here.  This script mirrors that filter and stores the result in a single
+The review bot includes every FAIL finding and REVIEW findings for Q04.
+Naming issues are handled by a separate checker and are excluded here.
+This script mirrors that filter and stores the result in a single
 ``low-quality-icons.json`` file at the repository root.
 
 The file contains only currently problematic icons, content hashes for
@@ -46,7 +46,7 @@ ACTION_MAX_BATCH = 100
 
 CRITERIA = (
     "Same as the review bot: every FAIL finding, plus REVIEW findings for "
-    "Q02 and Q04. Naming issues are excluded."
+    "Q04. Naming issues are excluded."
 )
 
 PREFIX_ORDER = {"C": 0, "Q": 1, "O": 2, "ERROR": 3}
@@ -55,10 +55,10 @@ PREFIX_ORDER = {"C": 0, "Q": 1, "O": 2, "ERROR": 3}
 # .github/scripts/name_checker.py.
 # Keep IDs as stable machine keys; names are for dashboard filters/UI.
 PROBLEM_NAMES = {
-    "C01": "Canvas",
+    "C01": "Canvas size",
     "C02": "Icon size",
     "C03": "Outside content",
-    "C04": "Square icons",
+    "C04": "Square icon size",
     "C05": "Effects",
     "C07": "Color",
     "C10": "Rounded corners",
@@ -72,6 +72,10 @@ PROBLEM_NAMES = {
     "NR03": "Naming mismatch",
     "ERROR": "Lint error",
 }
+
+
+def problem_names_for(problems: List[str]) -> List[str]:
+    return [PROBLEM_NAMES.get(rule, rule) for rule in problems]
 
 class UserError(RuntimeError):
     """An error that should be shown without a traceback."""
@@ -143,7 +147,7 @@ def is_bot_issue(result: Any) -> bool:
         return True
     return (
         result.status == lint_icons.Status.REVIEW
-        and getattr(result, "id", "") in {"Q02", "Q04"}
+        and getattr(result, "id", "") == "Q04"
     )
 
 
@@ -185,7 +189,7 @@ def icon_from_report(report: Any, source: Path) -> Optional[Dict[str, Any]]:
         "file": source.name,
         "group": "".join(problems),
         "problems": problems,
-        "problem_names": [PROBLEM_NAMES.get(rule, rule) for rule in problems],
+        "problem_names": problem_names_for(problems),
         "feedback": [text for _, text in items],
     }
 
@@ -339,10 +343,6 @@ def load_data(path: Path) -> Dict[str, Any]:
     data["version"] = DATA_VERSION
     data["criteria"] = CRITERIA
     return data
-
-
-def problem_names_for(problems: List[str]) -> List[str]:
-    return [PROBLEM_NAMES.get(rule, rule) for rule in problems]
 
 
 def normalize_icon(icon: Dict[str, Any]) -> Dict[str, Any]:
