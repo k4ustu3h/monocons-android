@@ -51,6 +51,27 @@ CRITERIA = (
 
 PREFIX_ORDER = {"C": 0, "Q": 1, "O": 2, "ERROR": 3}
 
+# Rule names matched with docs/design_guidelines.md, lint_icons.py, and
+# .github/scripts/name_checker.py.
+# Keep IDs as stable machine keys; names are for dashboard filters/UI.
+PROBLEM_NAMES = {
+    "C01": "Canvas",
+    "C02": "Icon size",
+    "C03": "Outside content",
+    "C04": "Square icons",
+    "C05": "Effects",
+    "C07": "Color",
+    "C10": "Rounded corners",
+    "C11": "Disallow style",
+    "Q01": "Visual balance",
+    "Q03": "Excessive density",
+    "Q04": "Alignment",
+    "O01": "SVG size",
+    "NR01": "Orphaned file",
+    "NR02": "Missing file",
+    "NR03": "Naming mismatch",
+    "ERROR": "Lint error",
+}
 
 class UserError(RuntimeError):
     """An error that should be shown without a traceback."""
@@ -164,6 +185,7 @@ def icon_from_report(report: Any, source: Path) -> Optional[Dict[str, Any]]:
         "file": source.name,
         "group": "".join(problems),
         "problems": problems,
+        "problem_names": [PROBLEM_NAMES.get(rule, rule) for rule in problems],
         "feedback": [text for _, text in items],
     }
 
@@ -290,7 +312,7 @@ def load_data(path: Path) -> Dict[str, Any]:
     if not isinstance(icons, list):
         raise UserError(f"Invalid icons list in {path}")
     data["icons"] = [
-        icon
+        normalize_icon(icon)
         for icon in icons
         if isinstance(icon, dict) and isinstance(icon.get("file"), str)
     ]
@@ -319,8 +341,20 @@ def load_data(path: Path) -> Dict[str, Any]:
     return data
 
 
+def problem_names_for(problems: List[str]) -> List[str]:
+    return [PROBLEM_NAMES.get(rule, rule) for rule in problems]
+
+
+def normalize_icon(icon: Dict[str, Any]) -> Dict[str, Any]:
+    problems = icon.get("problems")
+    if isinstance(problems, list):
+        icon["problems"] = [p for p in problems if isinstance(p, str)]
+        icon["problem_names"] = problem_names_for(icon["problems"])
+    return icon
+
+
 def icons_by_file(data: Dict[str, Any]) -> Dict[str, Dict[str, Any]]:
-    return {icon["file"]: icon for icon in data["icons"]}
+    return {icon["file"]: normalize_icon(icon) for icon in data["icons"]}
 
 
 def set_summary(
