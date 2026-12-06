@@ -1,8 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T11:59:06Z",
-  "criteria": "Same as the review bot: every FAIL finding, plus REVIEW findings for Q02 and Q04. Naming issues are excluded.",
-  "linter_sha256": "f88a5004dc3ec58b5df5d749e6278e35680c3881ed78fb957065d3d3047b35f9",
+  "updated_at": "2026-12-07T12:25:05Z",
+  "criteria": "Same as the review bot: every FAIL finding, plus REVIEW findings for Q04. Naming issues are excluded.",
   "summary": {
     "total_icons": 2305,
     "checked_icons": 2305,
@@ -27,6 +26,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153.9 px"
       ]
@@ -36,6 +38,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×152.2 px"
@@ -48,6 +53,10 @@
         "C02",
         "Q04"
       ],
+      "problem_names": [
+        "Icon size",
+        "Alignment"
+      ],
       "feedback": [
         "icon size: 108×99 px",
         "alignment: off"
@@ -59,6 +68,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×152.1 px"
       ]
@@ -69,6 +81,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×137.1 px"
       ]
@@ -78,6 +93,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×151.8 px"
@@ -90,6 +108,10 @@
         "C02",
         "Q04"
       ],
+      "problem_names": [
+        "Icon size",
+        "Alignment"
+      ],
       "feedback": [
         "icon size: 85.5×62.6 px",
         "alignment: off"
@@ -100,6 +122,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×123.2 px"
@@ -112,6 +137,10 @@
         "C02",
         "Q04"
       ],
+      "problem_names": [
+        "Icon size",
+        "Alignment"
+      ],
       "feedback": [
         "icon size: 141.5×139.4 px",
         "alignment: off"
@@ -122,6 +151,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×153.9 px"
@@ -134,6 +166,10 @@
         "C02",
         "Q04"
       ],
+      "problem_names": [
+        "Icon size",
+        "Alignment"
+      ],
       "feedback": [
         "icon size: 116.1×44.1 px",
         "alignment: off"
@@ -145,6 +181,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153.8 px"
       ]
@@ -154,6 +193,9 @@
       "group": "Q04",
       "problems": [
         "Q04"
+      ],
+      "problem_names": [
+        "Alignment"
       ],
       "feedback": [
         "alignment: off"
@@ -165,6 +207,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×152 px"
       ]
@@ -174,6 +219,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×153.7 px"
@@ -185,6 +233,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×151.1 px"
       ]
@@ -194,6 +245,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×151.4 px"
@@ -205,6 +259,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154.1×152.6 px"
       ]
@@ -214,6 +271,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×152.9 px"
@@ -225,6 +285,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×151.4 px"
       ]
@@ -234,6 +297,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×152.3 px"
@@ -245,6 +311,9 @@
       "problems": [
         "Q04"
       ],
+      "problem_names": [
+        "Alignment"
+      ],
       "feedback": [
         "alignment: off"
       ]
@@ -254,6 +323,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×137.4 px"
@@ -265,6 +337,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153.7 px"
       ]
@@ -274,6 +349,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×150.4 px"
@@ -285,6 +363,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×152.9 px"
       ]
@@ -294,6 +375,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×152 px"
@@ -305,6 +389,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×134.1 px"
       ]
@@ -314,6 +401,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×134.7 px"
@@ -325,6 +415,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 156.9×153.5 px"
       ]
@@ -334,6 +427,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 155.6×155.3 px"
@@ -345,6 +441,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153.7 px"
       ]
@@ -354,6 +453,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×152.4 px"
@@ -365,6 +467,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153 px"
       ]
@@ -374,6 +479,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×151 px"
@@ -385,6 +493,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×147.1 px"
       ]
@@ -394,6 +505,9 @@
       "group": "Q04",
       "problems": [
         "Q04"
+      ],
+      "problem_names": [
+        "Alignment"
       ],
       "feedback": [
         "alignment: off"
@@ -405,6 +519,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×152.8 px"
       ]
@@ -414,6 +531,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 155.9×153.1 px"
@@ -426,6 +546,10 @@
         "C02",
         "Q04"
       ],
+      "problem_names": [
+        "Icon size",
+        "Alignment"
+      ],
       "feedback": [
         "icon size: 68×67.4 px",
         "alignment: off"
@@ -437,6 +561,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×150 px"
       ]
@@ -446,6 +573,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×151.2 px"
@@ -457,6 +587,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×152.5 px"
       ]
@@ -466,6 +599,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×151.8 px"
@@ -477,6 +613,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153.1 px"
       ]
@@ -486,6 +625,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×149.3 px"
@@ -497,6 +639,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×151.2 px"
       ]
@@ -506,6 +651,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 160.5×107.8 px"
@@ -517,6 +665,9 @@
       "problems": [
         "Q04"
       ],
+      "problem_names": [
+        "Alignment"
+      ],
       "feedback": [
         "alignment: off"
       ]
@@ -526,6 +677,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×143.3 px"
@@ -537,6 +691,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×145.5 px"
       ]
@@ -546,6 +703,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×123.2 px"
@@ -557,6 +717,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×123.2 px"
       ]
@@ -567,6 +730,9 @@
       "problems": [
         "C04"
       ],
+      "problem_names": [
+        "Square icon size"
+      ],
       "feedback": [
         "square icon size: 160×160 px"
       ]
@@ -576,6 +742,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 160.5×160 px"
@@ -588,6 +757,10 @@
         "C02",
         "Q04"
       ],
+      "problem_names": [
+        "Icon size",
+        "Alignment"
+      ],
       "feedback": [
         "icon size: 134.2×128.7 px",
         "alignment: off"
@@ -599,6 +772,9 @@
       "problems": [
         "C07"
       ],
+      "problem_names": [
+        "Color"
+      ],
       "feedback": [
         "<path> has unauthorized stroke 'geotag_video_camera.svg'. Must be monochrome (black, none, or gradients)."
       ]
@@ -608,6 +784,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×150.2 px"
@@ -619,6 +798,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 159.9×151.4 px"
       ]
@@ -628,6 +810,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×123.4 px"
@@ -639,6 +824,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 142.7×119.9 px"
       ]
@@ -648,6 +836,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×123.2 px"
@@ -659,6 +850,9 @@
       "problems": [
         "Q04"
       ],
+      "problem_names": [
+        "Alignment"
+      ],
       "feedback": [
         "alignment: off"
       ]
@@ -668,6 +862,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×123.2 px"
@@ -679,6 +876,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×123.2 px"
       ]
@@ -688,6 +888,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×152 px"
@@ -699,6 +902,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×152.9 px"
       ]
@@ -708,6 +914,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×148.4 px"
@@ -719,6 +928,9 @@
       "problems": [
         "Q04"
       ],
+      "problem_names": [
+        "Alignment"
+      ],
       "feedback": [
         "alignment: off"
       ]
@@ -728,6 +940,9 @@
       "group": "Q04",
       "problems": [
         "Q04"
+      ],
+      "problem_names": [
+        "Alignment"
       ],
       "feedback": [
         "alignment: off"
@@ -739,6 +954,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×132.6 px"
       ]
@@ -748,6 +966,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×150.3 px"
@@ -759,6 +980,9 @@
       "problems": [
         "O01"
       ],
+      "problem_names": [
+        "SVG size"
+      ],
       "feedback": [
         "size: 17.2 KB"
       ]
@@ -768,6 +992,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×153.8 px"
@@ -779,6 +1006,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×151.6 px"
       ]
@@ -788,6 +1018,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×150.9 px"
@@ -799,6 +1032,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×150.8 px"
       ]
@@ -808,6 +1044,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×153.8 px"
@@ -819,6 +1058,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×152.1 px"
       ]
@@ -828,6 +1070,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×153.7 px"
@@ -839,6 +1084,9 @@
       "problems": [
         "C04"
       ],
+      "problem_names": [
+        "Square icon size"
+      ],
       "feedback": [
         "square icon size: 160×160 px"
       ]
@@ -848,6 +1096,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×132.8 px"
@@ -859,6 +1110,9 @@
       "problems": [
         "O01"
       ],
+      "problem_names": [
+        "SVG size"
+      ],
       "feedback": [
         "size: 12.3 KB"
       ]
@@ -868,6 +1122,9 @@
       "group": "O01",
       "problems": [
         "O01"
+      ],
+      "problem_names": [
+        "SVG size"
       ],
       "feedback": [
         "size: 10.0 KB"
@@ -879,6 +1136,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 160.4×149.6 px"
       ]
@@ -888,6 +1148,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×153.5 px"
@@ -899,6 +1162,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153.9 px"
       ]
@@ -908,6 +1174,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×153.7 px"
@@ -919,6 +1188,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 159.9×159.9 px"
       ]
@@ -928,6 +1200,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×150.2 px"
@@ -939,6 +1214,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×148.1 px"
       ]
@@ -948,6 +1226,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×133.5 px"
@@ -959,6 +1240,9 @@
       "problems": [
         "Q04"
       ],
+      "problem_names": [
+        "Alignment"
+      ],
       "feedback": [
         "alignment: off"
       ]
@@ -968,6 +1252,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×153.7 px"
@@ -979,6 +1266,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×141.5 px"
       ]
@@ -988,6 +1278,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×141.5 px"
@@ -999,6 +1292,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×152.8 px"
       ]
@@ -1008,6 +1304,9 @@
       "group": "O01",
       "problems": [
         "O01"
+      ],
+      "problem_names": [
+        "SVG size"
       ],
       "feedback": [
         "size: 19.0 KB"
@@ -1019,6 +1318,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×152.9 px"
       ]
@@ -1028,6 +1330,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×152.5 px"
@@ -1039,6 +1344,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×152 px"
       ]
@@ -1048,6 +1356,9 @@
       "group": "Q04",
       "problems": [
         "Q04"
+      ],
+      "problem_names": [
+        "Alignment"
       ],
       "feedback": [
         "alignment: off"
@@ -1060,6 +1371,10 @@
         "C02",
         "Q04"
       ],
+      "problem_names": [
+        "Icon size",
+        "Alignment"
+      ],
       "feedback": [
         "icon size: 819.1×696.7 px",
         "alignment: off"
@@ -1071,6 +1386,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153.9 px"
       ]
@@ -1080,6 +1398,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×153.6 px"
@@ -1091,6 +1412,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×151.9 px"
       ]
@@ -1100,6 +1424,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×153.2 px"
@@ -1111,6 +1438,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153.8 px"
       ]
@@ -1120,6 +1450,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×152.1 px"
@@ -1131,6 +1464,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153.3 px"
       ]
@@ -1140,6 +1476,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×151.5 px"
@@ -1151,6 +1490,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 161.2×160 px"
       ]
@@ -1160,6 +1502,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×139.3 px"
@@ -1171,6 +1516,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153.8 px"
       ]
@@ -1180,6 +1528,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×153.6 px"
@@ -1191,6 +1542,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153 px"
       ]
@@ -1200,6 +1554,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×153.1 px"
@@ -1211,6 +1568,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 139.4×139.2 px"
       ]
@@ -1220,6 +1580,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×126.2 px"
@@ -1231,6 +1594,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153.4 px"
       ]
@@ -1240,6 +1606,9 @@
       "group": "Q04",
       "problems": [
         "Q04"
+      ],
+      "problem_names": [
+        "Alignment"
       ],
       "feedback": [
         "alignment: off"
@@ -1251,6 +1620,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153.4 px"
       ]
@@ -1261,6 +1633,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153.9 px"
       ]
@@ -1270,6 +1645,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×153.9 px"
@@ -1282,6 +1660,10 @@
         "C02",
         "O01"
       ],
+      "problem_names": [
+        "Icon size",
+        "SVG size"
+      ],
       "feedback": [
         "icon size: 154×153.8 px",
         "size: 17.7 KB"
@@ -1293,6 +1675,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×123 px"
       ]
@@ -1302,6 +1687,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×145.9 px"
@@ -1313,6 +1701,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153.7 px"
       ]
@@ -1322,6 +1713,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×153.9 px"
@@ -1333,6 +1727,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×152 px"
       ]
@@ -1343,6 +1740,9 @@
       "problems": [
         "C04"
       ],
+      "problem_names": [
+        "Square icon size"
+      ],
       "feedback": [
         "square icon size: 160×160 px"
       ]
@@ -1352,6 +1752,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×152.9 px"
@@ -1364,6 +1767,10 @@
         "C02",
         "Q04"
       ],
+      "problem_names": [
+        "Icon size",
+        "Alignment"
+      ],
       "feedback": [
         "icon size: 112.5×102.7 px",
         "alignment: off"
@@ -1375,6 +1782,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153.9 px"
       ]
@@ -1384,6 +1794,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×140.8 px"
@@ -1395,6 +1808,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×151 px"
       ]
@@ -1404,6 +1820,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×153.5 px"
@@ -1415,6 +1834,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153.2 px"
       ]
@@ -1424,6 +1846,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×152.3 px"
@@ -1435,6 +1860,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153.9 px"
       ]
@@ -1444,6 +1872,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×152.6 px"
@@ -1455,6 +1886,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 159.7×129 px"
       ]
@@ -1464,6 +1898,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×152.8 px"
@@ -1475,6 +1912,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153.7 px"
       ]
@@ -1484,6 +1924,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×153.7 px"
@@ -1495,6 +1938,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×151.1 px"
       ]
@@ -1504,6 +1950,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×153.6 px"
@@ -1516,6 +1965,10 @@
         "C02",
         "O01"
       ],
+      "problem_names": [
+        "Icon size",
+        "SVG size"
+      ],
       "feedback": [
         "icon size: 154×150.8 px",
         "size: 12.8 KB"
@@ -1527,6 +1980,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×152.8 px"
       ]
@@ -1536,6 +1992,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×150.2 px"
@@ -1547,6 +2006,9 @@
       "problems": [
         "O01"
       ],
+      "problem_names": [
+        "SVG size"
+      ],
       "feedback": [
         "size: 11.4 KB"
       ]
@@ -1556,6 +2018,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×151 px"
@@ -1567,6 +2032,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×150 px"
       ]
@@ -1576,6 +2044,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×153.2 px"
@@ -1587,6 +2058,9 @@
       "problems": [
         "Q04"
       ],
+      "problem_names": [
+        "Alignment"
+      ],
       "feedback": [
         "alignment: off"
       ]
@@ -1596,6 +2070,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×153.8 px"
@@ -1607,6 +2084,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153.2 px"
       ]
@@ -1616,6 +2096,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×153.3 px"
@@ -1627,6 +2110,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153.3 px"
       ]
@@ -1636,6 +2122,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×151 px"
@@ -1647,6 +2136,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×152.6 px"
       ]
@@ -1656,6 +2148,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×153.7 px"
@@ -1667,6 +2162,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153.8 px"
       ]
@@ -1676,6 +2174,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×153.5 px"
@@ -1687,6 +2188,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153.4 px"
       ]
@@ -1696,6 +2200,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×153.9 px"
@@ -1707,6 +2214,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153.5 px"
       ]
@@ -1717,6 +2227,9 @@
       "problems": [
         "C02"
       ],
+      "problem_names": [
+        "Icon size"
+      ],
       "feedback": [
         "icon size: 154×153.9 px"
       ]
@@ -1726,6 +2239,9 @@
       "group": "C02",
       "problems": [
         "C02"
+      ],
+      "problem_names": [
+        "Icon size"
       ],
       "feedback": [
         "icon size: 154×152 px"
