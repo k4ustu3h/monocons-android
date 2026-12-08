@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T16:51:31Z",
+  "updated_at": "2026-12-08T17:17:12Z",
   "criteria": "Same as the review bot: every FAIL finding, plus REVIEW findings for Q04. Naming issues are excluded.",
   "summary": {
     "total_icons": 2350,
     "checked_icons": 2350,
-    "problem_icons": 161,
+    "problem_icons": 154,
     "groups": {
-      "C02": 132,
+      "C02": 125,
       "C02O01": 2,
       "C02Q04": 7,
       "C04": 3,
@@ -488,19 +488,6 @@
       ]
     },
     {
-      "file": "ente_auth.svg",
-      "group": "C02",
-      "problems": [
-        "C02"
-      ],
-      "problem_names": [
-        "Icon size"
-      ],
-      "feedback": [
-        "icon size: 155.9×153.1 px"
-      ]
-    },
-    {
       "file": "ewelink.svg",
       "group": "C02Q04",
       "problems": [
@@ -699,19 +686,6 @@
       ]
     },
     {
-      "file": "generic_science.svg",
-      "group": "C02",
-      "problems": [
-        "C02"
-      ],
-      "problem_names": [
-        "Icon size"
-      ],
-      "feedback": [
-        "icon size: 160.5×160 px"
-      ]
-    },
-    {
       "file": "genius.svg",
       "group": "C02Q04",
       "problems": [
@@ -754,19 +728,6 @@
       ]
     },
     {
-      "file": "glider.svg",
-      "group": "C02",
-      "problems": [
-        "C02"
-      ],
-      "problem_names": [
-        "Icon size"
-      ],
-      "feedback": [
-        "icon size: 159.9×151.4 px"
-      ]
-    },
-    {
       "file": "gmail.svg",
       "group": "C02",
       "problems": [
@@ -777,19 +738,6 @@
       ],
       "feedback": [
         "icon size: 154×123.4 px"
-      ]
-    },
-    {
-      "file": "google_flow.svg",
-      "group": "C02",
-      "problems": [
-        "C02"
-      ],
-      "problem_names": [
-        "Icon size"
-      ],
-      "feedback": [
-        "icon size: 142.7×119.9 px"
       ]
     },
     {
@@ -855,32 +803,6 @@
       ],
       "feedback": [
         "icon size: 154×152 px"
-      ]
-    },
-    {
-      "file": "graphing_calc.svg",
-      "group": "C02",
-      "problems": [
-        "C02"
-      ],
-      "problem_names": [
-        "Icon size"
-      ],
-      "feedback": [
-        "icon size: 154×152.9 px"
-      ]
-    },
-    {
-      "file": "hangman.svg",
-      "group": "C02",
-      "problems": [
-        "C02"
-      ],
-      "problem_names": [
-        "Icon size"
-      ],
-      "feedback": [
-        "icon size: 154×148.4 px"
       ]
     },
     {
@@ -1813,19 +1735,6 @@
       ]
     },
     {
-      "file": "spectre.svg",
-      "group": "C02",
-      "problems": [
-        "C02"
-      ],
-      "problem_names": [
-        "Icon size"
-      ],
-      "feedback": [
-        "icon size: 159.7×129 px"
-      ]
-    },
-    {
       "file": "starbucks.svg",
       "group": "C02",
       "problems": [
@@ -2668,7 +2577,7 @@
     "emoticon_dictionary.svg": "264497024df21d38c037aad843821e1bd1aaf7c1c68d65e3c11624c206d84cef",
     "empty_folder_cleaner.svg": "313021e8039c3b4c034de204b6f2c13e9bb79a4cac16827b6106aaafbd6e44b2",
     "enel.svg": "04149008cd4f2151321c9b845fbc198357818a0abfa578a43486aeaa61df8754",
-    "ente_auth.svg": "6185994ee70ffdbd75a721276ac99b517e8d55268d6e9dd99347bae09b6efd0c",
+    "ente_auth.svg": "9df591cfd28cf036ae91095c08668f24bb084d2307adcebbfeb7eba122acfd04",
     "ente_photos.svg": "d8a9b8ee983df405403c80b17d7bd63b07b56507f61771517053cc8f6abd721d",
     "epassi.svg": "8ae4a18fb774ba6220b3b5216aea2603d38ddc5779a3ae309922e0fdc2cff6fc",
     "epic_games.svg": "54d5ad9f1148a8bdfcc93dedc1b966b0c4949a6749074e94e0dc0aaf43529260",
@@ -2899,7 +2808,7 @@
     "generic_quran.svg": "4585aad96aa7ecddcaf12a32f8789d40573bcb53d802d28c529e59b5e89897e1",
     "generic_rotation.svg": "73f5fd69f91025605f2b173337ecb25e9fec99b7449f3dc1070bc75281fa889e",
     "generic_scanner.svg": "9235edbb926e162e892cb17e6e68cc672f801e9d8a3fc777d403f9842cf0a09c",
-    "generic_science.svg": "e4cb859c8774cf3fa36f53c9a573c1ca4fd940f0ae491ee9897de11b0fa71407",
+    "generic_science.svg": "72cce5861015b949d08fe485f83ebeaaa4b51315d962b7a863983d9b7629a134",
     "generic_search.svg": "c6b13c3444d2f134e24164996981031050697c3d72391a281a71514ff9c548f5",
     "generic_shell.svg": "b826f760339a9a8ab7eb634bf88a1b0052df31087923ff122cbfd6fb83d44d5b",
     "generic_silverware.svg": "7ea4ee31e8a18231f6998fc4aff4159ddbdced005508c6f6d691907f40927caa",
@@ -2925,7 +2834,7 @@
     "github.svg": "df00e45acab8f722932536592a0f5da23d6a7f68b0973bbd0ef6a3e9869ed5e6",
     "github_store.svg": "16330f995e10bd46c082eb20cf72294f1ccd0602d67e740005c0a88b994e4fe5",
     "gkd.svg": "6d3caa1a2eb9fbe9e728b1506830b88e65ce16acd1c0b17564f59fc0da190a30",
-    "glider.svg": "6c6c867cd906b6408c681e3eec24909f66f7322674ee801fd1bc7a36af52cbd5",
+    "glider.svg": "6db399e67792360111d85d748c6a207686ab451adfb5f7f1234e696e372af8a3",
     "gliff.svg": "e17326777a8b3cb838390701340272023f210f904fd39ff57fec7e04d7c161bd",
     "global_icon_pack.svg": "1b29822deec686b1b0250d6dddf2a001ff70a60d5bff5a331d6ca03336000a74",
     "globeone.svg": "062270bc3aa16e352e7e7310829eeaf6ade6193a3ae79ccbf2af1419e6b28cca",
@@ -2959,7 +2868,7 @@
     "google_family_link.svg": "aa654e8dfe9b403910ed72ce7b4322840efcb9e02ed5bf1e56d6df0199bdbe50",
     "google_fi.svg": "23ec7ff500584cfe9a4307d83a961d3b14db243bd5aa494f256b1724167c28e1",
     "google_fit.svg": "74af9b7a3fa29da13aa34d66bdd550e340b33ab3537338394089480293aa00ef",
-    "google_flow.svg": "8ecad22160abe66784aa473439f6ebb11e4bd73c7f68719af8266c7aa23ee340",
+    "google_flow.svg": "429df1038993b11a8cdeabdc1081372e21bc73023b3dbc36f05477a0e2e46cff",
     "google_gemini.svg": "058196cf3636c84464457af5514a5feb7a0f9f3e0778c4f43b24919f85c213b0",
     "google_health.svg": "bb34719de409ff8e739165120a2be06e958abebb026a510545087fba8fa698e6",
     "google_home.svg": "70b4e1cfde267a57328a9bd1ed81bae1f87c13162d9ebdf9bd34e7820ca294cc",
@@ -3005,7 +2914,7 @@
     "grapheneos_auditor.svg": "7c8df48e2dffdd0a1c481ca588613f61f9bc996469d5f319410a3bf3a32e58a9",
     "grapheneos_info.svg": "6aeb169d1cfbc302153cf4fdf64a2bccef4e1cd4732738a22f5eb0d3347a5fe3",
     "graphhopper.svg": "67fb85491e2eeb868d63179a5f105cced4244e0ab88a36514af8a80e8d9f6efd",
-    "graphing_calc.svg": "b87257d37493b1679fdcbe40cf6e67910479fc490643e60a68b22c5dc457d0e8",
+    "graphing_calc.svg": "aeacc4774a5f45d5c2573aea635968147a2308491bd17d659ea979a103675f5f",
     "grasshopper.svg": "195fafc15061f4d016f918f96376b27b75989607b249648ec67ce5af7495bb9e",
     "grayjay.svg": "2dfeeb99b392588c6a6d4383520bfa2137e8354a4f8cc2cfc63464a5348011a0",
     "greenify.svg": "c9c3d1f99332dbf3a604d3e6edd2c59dcc038be7cea3b7a4ce5f99fceb0113e7",
@@ -3018,7 +2927,7 @@
     "gurgle.svg": "8c0048c72235ec93ab11f66c15129692adb58d83da5051d5375fb2c8c4a4df74",
     "h_and_m.svg": "b9f040922bd30f085c775265d3f97a3298882def2342a8ee92034d9c545fbd97",
     "hail.svg": "3bc079993a7f87f31f50d09391acf6821367004503fab9cd259feb1f7701691d",
-    "hangman.svg": "2ed4c1a8d6dd05bd41c6c006ad168e4b81044c8e2c0e0f6a87c51a6d86f018c2",
+    "hangman.svg": "9fafb08fa77f1357c0d055091ea4fd43e46d2db5c18afb034579846d66be3a0b",
     "happn.svg": "43426599bb556413fdd6133339977b0d253e896affeaf4af25ef874a84063492",
     "harmonic.svg": "e41f216935878d93346b1de628710565ea517852e378abd2cc4da4874029390f",
     "harmonoid.svg": "66ffe82726a4289d91861546e008507139ff6c8a1683a389afb1521c08c0aea2",
@@ -3552,7 +3461,7 @@
     "notan_grade_calculator.svg": "8a42b47ff425c518ee223b0497b6acac4db083b1618663e4e660259fc0b72521",
     "notebloc.svg": "376e4a7ef48ed86abb8040bcebbc255a2615128b53a58b5e32c2c8325656cf96",
     "notenapp.svg": "c9fa36ebd93b2ad29a92bd7658101779cfc377aff8bd98ae31a0a23a3c019072",
-    "notesnook.svg": "47aa33b8ff74fb6c99561e9cb6b923d0dc30bf7d132e62b80e4b66c2e084b770",
+    "notesnook.svg": "6dd3e7e51a451e0cc7312a8b6ce08783344467dd5b99a86ab36cd834d26fd5a6",
     "nothing_before_coffee.svg": "6b05ed26c4282320ed5ca5ec02e568ee2522109aaaf7e8aa602a0853c3eb3550",
     "nothing_camera.svg": "65aa19e5d18c3f04ac08ffc2836cafc8bd2751bb6d36a16aec4a253636be1ea4",
     "nothing_gallery.svg": "fd128152990e56ec913133060be7a20f2e33a8df4fb0632aef2cf2c9d9910ea9",
@@ -4059,7 +3968,7 @@
     "spacedesk.svg": "bfe21ba4e9ecdc1308b8977e18862f1287ff13cf641922c6d7962e151b41f3b9",
     "spark_email.svg": "93587b28a8ba85af973587ae65bd63ee80bd3193f2c6cb9626b2c349db204a33",
     "spatialflow.svg": "bfdcca38bba64faf56e402a043b1a6b1f18d8630ea00b3d292a2623d75cd11cf",
-    "spectre.svg": "b7ee756ee89cfabb131bf901cc98c5b8539d0272f5b45eae9e29a6f4732be9a9",
+    "spectre.svg": "6f77cb880d67c1e2a1dd5261ef40d99e2b1b3863822cbffed738f01fe64367fc",
     "speech_recognition_and_synthesis.svg": "4b81e202f2e3500eed65f809d6d68630eb77379de7b3f2d20655b898e8a9bdaf",
     "speedtest_by_ookla.svg": "aaf1c278e70eb3d0a03e8e5dc82bc5b1ee5a0464a441f352c1cf0ee7e0c1120e",
     "spic.svg": "b5ac61aab74e0ade66f142a0d6adc2f38cd994ded540a79821c14d22e74dd766",
