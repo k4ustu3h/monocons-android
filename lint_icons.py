@@ -537,79 +537,19 @@ class C02Outcomes:
     WRONG_SIZE = Outcome("WRONG_SIZE", "Wrong icon size", "icon size: {width}×{height} px")
 
 
-@register_rule(
-    id="C02",
-    name="Icon size",
-    description="Checks visual icon size including stroke-width (valid: 160px max side or 154×154 square).",
-    outcomes=C02Outcomes
-)
-def rule_icon_size(ctx: CheckContext, max_speed: Speed) -> List[Finding]:
-    if max_speed < Speed.SLOW or ctx.svg_doc is None:
-        return []
-
-    dims = _visual_dimensions(ctx.svg_doc)
-    if dims is None:
-        return []
-
-    _, _, max_side, min_side = dims
-
-    is_160 = abs(max_side - 160) < 0.1
-    is_154 = abs(max_side - 154) < 0.1 and abs(min_side - 154) < 0.1
-
-    if is_160 or is_154:
-        return []
-
-    return [Finding(C02Outcomes.WRONG_SIZE, {
-        "width": _fmt_size(max_side),
-        "height": _fmt_size(min_side),
-    })]
-
-
-@register_rule(id="C03", name="Outside content", outcomes={},
-               description="Checks for elements outside the content area.")
-def rule_placeholder_outside_content(ctx: CheckContext, max_speed: Speed) -> List[Finding]:
-    return []
-
-
-class C04Outcomes:
-    SQUARE_TOO_BIG = Outcome("SQUARE_TOO_BIG", "Square icon too large", "square icon size: {size}×{size} px")
-
-
-@register_rule(
-    id="C04",
-    name="Square size",
-    description="Square icons should be 154×154, not 160×160.",
-    outcomes=C04Outcomes
-)
-def rule_square_size(ctx: CheckContext, max_speed: Speed) -> List[Finding]:
-    if max_speed < Speed.SLOW or ctx.svg_doc is None:
-        return []
-
-    svg = ctx.svg_doc
-
-    dims = _visual_dimensions(svg)
-    if dims is None:
-        return []
-
-    total_w, total_h, max_side, min_side = dims
-
-    # Skip icons that are not valid sizes (C02 handles those).
-    is_160 = abs(max_side - 160) < 0.1
-    is_154 = abs(max_side - 154) < 0.1 and abs(min_side - 154) < 0.1
-    if not is_160 and not is_154:
-        return []
-
-    # 154×154 icons are square by definition.
-    if is_154:
-        return []
-
-    # Only check square-looking icons; non-square 160×N are valid abstract icons.
+def _is_square_icon(
+    svg,
+    total_w: float,
+    total_h: float,
+    max_side: float,
+) -> bool:
+    """Return True if an icon is near-square (<= 3px diff) with >= 50% perimeter edge fill."""
     if abs(total_w - total_h) > 3:
-        return []
+        return False
 
     bbox = svg.bbox()
     if not bbox:
-        return []
+        return False
 
     bw = bbox[2] - bbox[0]
     bh = bbox[3] - bbox[1]
@@ -617,7 +557,7 @@ def rule_square_size(ctx: CheckContext, max_speed: Speed) -> List[Finding]:
     content_area = int(round(max_side))
     perimeter = 4 * content_area
     if perimeter <= 0:
-        return []
+        return False
 
     sides_found: set[str] = set()
     total_fill = 0.0
@@ -677,8 +617,74 @@ def rule_square_size(ctx: CheckContext, max_speed: Speed) -> List[Finding]:
                     sides_found.add('right')
 
     pct = total_fill / perimeter * 100
-    if pct >= 50:
-        return [Finding(C04Outcomes.SQUARE_TOO_BIG, {"size": content_area})]
+    return pct >= 50
+
+
+@register_rule(
+    id="C02",
+    name="Icon size",
+    description="Checks visual icon size including stroke-width (valid: 160px max side or 154×154 square).",
+    outcomes=C02Outcomes
+)
+def rule_icon_size(ctx: CheckContext, max_speed: Speed) -> List[Finding]:
+    if max_speed < Speed.SLOW or ctx.svg_doc is None:
+        return []
+
+    dims = _visual_dimensions(ctx.svg_doc)
+    if dims is None:
+        return []
+
+    total_w, total_h, max_side, min_side = dims
+
+    is_160 = abs(max_side - 160) < 0.1
+    is_154 = abs(max_side - 154) < 0.1 and (
+        abs(min_side - 154) < 0.1
+        or _is_square_icon(ctx.svg_doc, total_w, total_h, max_side)
+    )
+
+    if is_160 or is_154:
+        return []
+
+    return [Finding(C02Outcomes.WRONG_SIZE, {
+        "width": _fmt_size(max_side),
+        "height": _fmt_size(min_side),
+    })]
+
+
+@register_rule(id="C03", name="Outside content", outcomes={},
+               description="Checks for elements outside the content area.")
+def rule_placeholder_outside_content(ctx: CheckContext, max_speed: Speed) -> List[Finding]:
+    return []
+
+
+class C04Outcomes:
+    SQUARE_TOO_BIG = Outcome("SQUARE_TOO_BIG", "Square icon too large", "square icon size: {size}×{size} px")
+
+
+@register_rule(
+    id="C04",
+    name="Square size",
+    description="Square icons should be 154×154, not 160×160.",
+    outcomes=C04Outcomes
+)
+def rule_square_size(ctx: CheckContext, max_speed: Speed) -> List[Finding]:
+    if max_speed < Speed.SLOW or ctx.svg_doc is None:
+        return []
+
+    svg = ctx.svg_doc
+
+    dims = _visual_dimensions(svg)
+    if dims is None:
+        return []
+
+    total_w, total_h, max_side, _ = dims
+
+    # Only check 160px icons; 154px square icons are already valid and other sizes fail C02.
+    if abs(max_side - 160) >= 0.1:
+        return []
+
+    if _is_square_icon(svg, total_w, total_h, max_side):
+        return [Finding(C04Outcomes.SQUARE_TOO_BIG, {"size": int(round(max_side))})]
 
     return []
 

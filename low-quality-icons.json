@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T16:37:32Z",
+  "updated_at": "2026-12-08T16:51:31Z",
   "criteria": "Same as the review bot: every FAIL finding, plus REVIEW findings for Q04. Naming issues are excluded.",
   "summary": {
     "total_icons": 2350,
     "checked_icons": 2350,
-    "problem_icons": 168,
+    "problem_icons": 161,
     "groups": {
-      "C02": 139,
+      "C02": 132,
       "C02O01": 2,
       "C02Q04": 7,
       "C04": 3,
@@ -173,19 +173,6 @@
       "feedback": [
         "icon size: 116.1×44.1 px",
         "alignment: off"
-      ]
-    },
-    {
-      "file": "attapoll.svg",
-      "group": "C02",
-      "problems": [
-        "C02"
-      ],
-      "problem_names": [
-        "Icon size"
-      ],
-      "feedback": [
-        "icon size: 154×153.8 px"
       ]
     },
     {
@@ -420,19 +407,6 @@
       ],
       "feedback": [
         "icon size: 156.9×153.5 px"
-      ]
-    },
-    {
-      "file": "domilopment_apk_extractor.svg",
-      "group": "C02",
-      "problems": [
-        "C02"
-      ],
-      "problem_names": [
-        "Icon size"
-      ],
-      "feedback": [
-        "icon size: 154×153.7 px"
       ]
     },
     {
@@ -1534,19 +1508,6 @@
       ]
     },
     {
-      "file": "postcard_creator.svg",
-      "group": "C02",
-      "problems": [
-        "C02"
-      ],
-      "problem_names": [
-        "Icon size"
-      ],
-      "feedback": [
-        "icon size: 154×153.1 px"
-      ]
-    },
-    {
       "file": "prequel.svg",
       "group": "C02",
       "problems": [
@@ -1690,19 +1651,6 @@
       ],
       "feedback": [
         "icon size: 154×153.7 px"
-      ]
-    },
-    {
-      "file": "samsung_keys_cafe.svg",
-      "group": "C02",
-      "problems": [
-        "C02"
-      ],
-      "problem_names": [
-        "Icon size"
-      ],
-      "feedback": [
-        "icon size: 154×153.9 px"
       ]
     },
     {
@@ -1959,19 +1907,6 @@
       ]
     },
     {
-      "file": "sweech.svg",
-      "group": "C02",
-      "problems": [
-        "C02"
-      ],
-      "problem_names": [
-        "Icon size"
-      ],
-      "feedback": [
-        "icon size: 154×152.8 px"
-      ]
-    },
-    {
       "file": "tachiyomi.svg",
       "group": "C02",
       "problems": [
@@ -2050,19 +1985,6 @@
       ]
     },
     {
-      "file": "trello.svg",
-      "group": "C02",
-      "problems": [
-        "C02"
-      ],
-      "problem_names": [
-        "Icon size"
-      ],
-      "feedback": [
-        "icon size: 154×153.8 px"
-      ]
-    },
-    {
       "file": "viper4android.svg",
       "group": "C02",
       "problems": [
@@ -2112,19 +2034,6 @@
       ],
       "feedback": [
         "icon size: 154×151 px"
-      ]
-    },
-    {
-      "file": "xiaomi_scanner.svg",
-      "group": "C02",
-      "problems": [
-        "C02"
-      ],
-      "problem_names": [
-        "Icon size"
-      ],
-      "feedback": [
-        "icon size: 154×152.6 px"
       ]
     },
     {
