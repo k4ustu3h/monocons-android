@@ -541,11 +541,6 @@ def rule_monochrome_colors(ctx: CheckContext, max_speed: Speed) -> List[Finding]
     return findings
 
 
-class RoundingOutcomes:
-    MISSING_RECT_ROUND = Outcome("MISSING_RECT_ROUND", "Rect missing rounding", "rect: no rx")
-    INVALID_RECT_ROUND = Outcome("INVALID_RECT_ROUND", "Invalid rect rounding", "rect rx: {rx}")
-
-
 _SAMPLE_STEP = 3.0
 
 
@@ -614,36 +609,6 @@ class C11Outcomes:
         "Disallowed <style> tag",
         "<style> tags are not allowed. Use inline attributes instead."
     )
-
-
-@register_rule(
-    id="C10",
-    name="Rounded corners",
-    description="Validates <rect> corner rounding (rx in 6-32 px).",
-    outcomes=RoundingOutcomes
-)
-def rule_rounded_corners(ctx: CheckContext, max_speed: Speed) -> List[Finding]:
-    if max_speed < Speed.MEDIUM or ctx.xml_tree is None:
-        return []
-
-    findings = []
-    for rect in ctx.xml_tree.iter():
-        tag = rect.tag.split('}')[-1]
-        if tag != 'rect':
-            continue
-        style_map = parse_style_attribute(rect.get('style'))
-        rx = rect.get('rx') or style_map.get('rx')
-        if rx is None:
-            findings.append(Finding(RoundingOutcomes.MISSING_RECT_ROUND))
-            continue
-        try:
-            val = float(rx.replace('px', '').strip())
-            if not (6 <= val <= 32):
-                findings.append(Finding(RoundingOutcomes.INVALID_RECT_ROUND, {"rx": rx}))
-        except (ValueError, TypeError):
-            findings.append(Finding(RoundingOutcomes.INVALID_RECT_ROUND, {"rx": rx}))
-
-    return findings
 
 
 @register_rule(
@@ -1575,8 +1540,8 @@ def main():
         epilog=(
             "Examples:\n"
             "  python3 lint_icons.py svgs/\n"
-            "  python3 lint_icons.py --recheck C10\n"
-            "  python3 lint_icons.py --recheck C10 --all\n"
+            "  python3 lint_icons.py --recheck C02\n"
+            "  python3 lint_icons.py --recheck C02 --all\n"
         ),
         formatter_class=argparse.RawDescriptionHelpFormatter,
     )

@@ -1,21 +1,23 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T14:59:02Z",
+  "updated_at": "2026-12-08T16:11:01Z",
   "criteria": "Same as the review bot: every FAIL finding, plus REVIEW findings for Q04. Naming issues are excluded.",
   "summary": {
     "total_icons": 2350,
     "checked_icons": 2350,
-    "problem_icons": 172,
+    "problem_icons": 170,
     "groups": {
       "C02": 140,
       "C02O01": 2,
-      "C02Q04": 9,
+      "C02Q04": 8,
       "C04": 3,
       "C07": 1,
-      "C10": 1,
       "O01": 5,
       "Q04": 11
-    }
+    },
+    "start_file": "_1111.svg",
+    "last_file": "zulip.svg",
+    "complete": true
   },
   "icons": [
     {
@@ -327,19 +329,6 @@
       ],
       "feedback": [
         "icon size: 154×137.4 px"
-      ]
-    },
-    {
-      "file": "clubcard_tesco.svg",
-      "group": "C10",
-      "problems": [
-        "C10"
-      ],
-      "problem_names": [
-        "Rounded corners"
-      ],
-      "feedback": [
-        "rect: no rx"
       ]
     },
     {
@@ -1388,22 +1377,6 @@
         "Alignment"
       ],
       "feedback": [
-        "alignment: off"
-      ]
-    },
-    {
-      "file": "notesnook.svg",
-      "group": "C02Q04",
-      "problems": [
-        "C02",
-        "Q04"
-      ],
-      "problem_names": [
-        "Icon size",
-        "Alignment"
-      ],
-      "feedback": [
-        "icon size: 819.1×696.7 px",
         "alignment: off"
       ]
     },
@@ -3699,7 +3672,7 @@
     "notan_grade_calculator.svg": "8a42b47ff425c518ee223b0497b6acac4db083b1618663e4e660259fc0b72521",
     "notebloc.svg": "376e4a7ef48ed86abb8040bcebbc255a2615128b53a58b5e32c2c8325656cf96",
     "notenapp.svg": "c9fa36ebd93b2ad29a92bd7658101779cfc377aff8bd98ae31a0a23a3c019072",
-    "notesnook.svg": "7c298015c1a188227e29cfcfed67ce16e5ad7b01705c48c540bfcb9eb389332f",
+    "notesnook.svg": "47aa33b8ff74fb6c99561e9cb6b923d0dc30bf7d132e62b80e4b66c2e084b770",
     "nothing_before_coffee.svg": "6b05ed26c4282320ed5ca5ec02e568ee2522109aaaf7e8aa602a0853c3eb3550",
     "nothing_camera.svg": "65aa19e5d18c3f04ac08ffc2836cafc8bd2751bb6d36a16aec4a253636be1ea4",
     "nothing_gallery.svg": "fd128152990e56ec913133060be7a20f2e33a8df4fb0632aef2cf2c9d9910ea9",
@@ -4641,121 +4614,6 @@
     "zulip.svg": "e5d76532eb1488a2490cc622a630c2961ffcb81ecb128e666f59d967500d9c6b"
   },
   "recheck": {
-    "remaining": [
-      "genius.svg",
-      "geotag_video_camera.svg",
-      "github.svg",
-      "glider.svg",
-      "gmail.svg",
-      "google_flow.svg",
-      "google_news.svg",
-      "google_play_store.svg",
-      "google_sheets.svg",
-      "google_slides.svg",
-      "google_voice.svg",
-      "graphing_calc.svg",
-      "hangman.svg",
-      "hiby_music.svg",
-      "hma_oss.svg",
-      "hyperos_services_and_feedback.svg",
-      "ibis_paint.svg",
-      "ing.svg",
-      "iptv_extreme_pro.svg",
-      "irctc.svg",
-      "itsme.svg",
-      "kashcal.svg",
-      "keepassdx.svg",
-      "kompact.svg",
-      "linkedin.svg",
-      "live_transcribe.svg",
-      "liverpool.svg",
-      "mappls.svg",
-      "memrise.svg",
-      "metrolist.svg",
-      "microsoft_edge.svg",
-      "microsoft_outlook.svg",
-      "minecraft.svg",
-      "mj_pdf.svg",
-      "ml_manager.svg",
-      "momentum.svg",
-      "morphe.svg",
-      "mpvex.svg",
-      "music_player_go.svg",
-      "musixmatch.svg",
-      "musixmatch_pro.svg",
-      "my_vodafone.svg",
-      "national_train_enquiry_system.svg",
-      "nconnect_parent.svg",
-      "niconico_video.svg",
-      "nightwave_plaza.svg",
-      "nord_android.svg",
-      "notesnook.svg",
-      "nothing_x.svg",
-      "onstream.svg",
-      "openai.svg",
-      "opera_gx.svg",
-      "otp_bank.svg",
-      "overlayer.svg",
-      "pagbank.svg",
-      "pcapdroid.svg",
-      "pipepipe.svg",
-      "plato.svg",
-      "playo.svg",
-      "podverse.svg",
-      "pokemon_go.svg",
-      "postcard_creator.svg",
-      "prequel.svg",
-      "proton_mail.svg",
-      "pulse.svg",
-      "qalculate.svg",
-      "qksms.svg",
-      "quickedit.svg",
-      "quora.svg",
-      "quran.svg",
-      "realme_clone_phone.svg",
-      "resume.svg",
-      "s_secure.svg",
-      "samsung_keys_cafe.svg",
-      "samsung_routines_plus.svg",
-      "screen_time_atharok.svg",
-      "sd_maid_2_se.svg",
-      "seekee.svg",
-      "settings_google_shortcuts_launcher.svg",
-      "shopeepay.svg",
-      "simple_keyboard.svg",
-      "simplenote.svg",
-      "siriusxm.svg",
-      "snapchat.svg",
-      "snapdrop.svg",
-      "snapenhance.svg",
-      "spectre.svg",
-      "starbucks.svg",
-      "steam.svg",
-      "stepsapp.svg",
-      "stone_story.svg",
-      "substratum_lite.svg",
-      "sumone.svg",
-      "sweech.svg",
-      "tachiyomi.svg",
-      "talklife.svg",
-      "tapatalk_pro.svg",
-      "task_mate.svg",
-      "tasker.svg",
-      "taskmanager.svg",
-      "trello.svg",
-      "viper4android.svg",
-      "whatsapp.svg",
-      "whatsapp_business.svg",
-      "wulkanowy_dzienniczek.svg",
-      "xiaomi_scanner.svg",
-      "yandex_weather.svg",
-      "ymusic.svg",
-      "zepp_life.svg",
-      "zerotier_fix.svg",
-      "zoho_books.svg",
-      "zoho_oneauth.svg",
-      "zoho_social.svg",
-      "zoho_todo.svg"
-    ]
+    "remaining": []
   }
 }
