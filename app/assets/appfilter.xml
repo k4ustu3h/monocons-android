@@ -335,6 +335,8 @@
   <item component="ComponentInfo{io.github.vvb2060.magisk/com.topjohnwu.magisk.ui.MainActivity}" drawable="magisk" name="alpha" />
   <item component="ComponentInfo{no.alt.www.twa/no.alt.www.twa.LauncherActivity}" drawable="alt" name="ALT" />
   <item component="ComponentInfo{io.github.domi04151309.alwayson/io.github.domi04151309.alwayson.activities.SplashActivity}" drawable="alwayson" name="AlwaysOn" />
+  <item component="ComponentInfo{cz.alza.eshop/cz.alza.base.android.setup.ui.activity.MainActivity}" drawable="alza" name="Alza" />
+  <item component="ComponentInfo{cz.alza.eshop/cz.alza.base.android.setup.ui.Launcher}" drawable="alza" name="Alza" />
   <item component="ComponentInfo{com.theinnerhour.b2b/com.theinnerhour.b2b.components.splash.activity.SplashScreenActivity}" drawable="amaha" name="Amaha" />
   <item component="ComponentInfo{deltazero.amarok.foss/deltazero.amarok.launcher.default}" drawable="amarok" name="Amarok" />
   <item component="ComponentInfo{deltazero.amarok.foss/deltazero.amarok.ui.MainActivity}" drawable="amarok" name="Amarok" />
@@ -2536,6 +2538,7 @@
   <item component="ComponentInfo{epson.print/epson.print.WellcomeScreenActivity}" drawable="generic_printer" name="Epson iPrint" />
   <item component="ComponentInfo{com.bearinmind.equalizer314/com.bearinmind.equalizer314.MainActivity}" drawable="equalizer314" name="Equalizer314" />
   <item component="ComponentInfo{com.reecedunn.espeak/com.reecedunn.espeak.eSpeakActivity}" drawable="espeak" name="eSpeak" />
+  <item component="ComponentInfo{com.mobivending.espressohouse/se.espressohouse.app.splash.SplashActivity}" drawable="espresso_house" name="Espresso House" />
   <item component="ComponentInfo{com.sameerasw.essentials/com.sameerasw.essentials.MainActivity}" drawable="essentials" name="Essentials" />
   <item component="ComponentInfo{com.sameerasw.essentials/com.sameerasw.essentials.MainActivityBlack}" drawable="essentials" name="Essentials" />
   <item component="ComponentInfo{com.sameerasw.essentials/com.sameerasw.essentials.MainActivityLegacy}" drawable="essentials" name="Essentials" />
@@ -3867,6 +3870,7 @@
   <item component="ComponentInfo{cs14.pixelperfect.iconpack.heradark/cs14.pixelperfect.iconpack.heradark.MainActivity}" drawable="hera_dark_icons" name="Hera Dark Icons" />
   <item component="ComponentInfo{cs14.pixelperfect.iconpack.heradark/com.candybar.dev.activities.SplashActivity}" drawable="hera_dark_icons" name="Hera Dark Icons" />
   <item component="ComponentInfo{studio14.application.hera/com.candybar.dev.activities.SplashActivity}" drawable="hera_icons" name="Hera Icons" />
+  <item component="ComponentInfo{fi.hesburger.app/fi.hesburger.app.ui.activity.MainActivity}" drawable="hesburger" name="Hesburger" />
   <item component="ComponentInfo{com.hevy/com.hevy.MainActivity}" drawable="hevy" name="Hevy" />
   <item component="ComponentInfo{com.heytap.headset/com.heytap.headset.component.startup.StartupActivity}" drawable="heymelody" name="HeyMelody" />
   <item component="ComponentInfo{com.heytap.headset/com.heytap.headset.activity.StartupActivity}" drawable="heymelody" name="HeyMelody" />
@@ -4820,6 +4824,7 @@
   <item component="ComponentInfo{ch.lunchcheck.android/crc641d3f5ba78457ee8b.MainActivity}" drawable="generic_aid" name="Lunch-Check" />
   <item component="ComponentInfo{com.demonlab.lune/com.demonlab.lune.ui.activities.Lune}" drawable="lune" name="Lune" />
   <item component="ComponentInfo{com.demonlab.lune/com.demonlab.lune.MainActivityDynamic}" drawable="lune" name="Lune" />
+  <item component="ComponentInfo{health.sexology.luneline/health.sexology.luneline.MainActivity}" drawable="luneline" name="LuneLine" />
   <item component="ComponentInfo{com.leanbitlab.lwidget/com.leanbitlab.lwidget.MainActivity}" drawable="lwidget" name="Lwidget" />
   <item component="ComponentInfo{me.lyft.android/me.lyft.android.ui.MainActivity}" drawable="lyft" name="Lyft" />
   <item component="ComponentInfo{com.mobond.mindicator/com.mobond.mindicator.SplashUI}" drawable="m_indicator" name="m-Indicator" />
@@ -4895,6 +4900,7 @@
   <item component="ComponentInfo{me.zhanghai.android.files/me.zhanghai.android.files.filelist.FileListActivity}" drawable="generic_files" name="Material Files" />
   <item component="ComponentInfo{com.fibelatti.photowidget/com.fibelatti.photowidget.home.HomeActivity}" drawable="material_photo_widget" name="Material Photo Widget" />
   <item component="ComponentInfo{com.nemynew.materialsearch/com.nemynew.materialsearch.MainActivity}" drawable="material_search" name="Material Search" />
+  <item component="ComponentInfo{com.kyyti.ride.matkahuolto/com.kyyti.ride.LaunchActivity}" drawable="matkat" name="Matkat" />
   <item component="ComponentInfo{com.pluscubed.matlog/com.pluscubed.logcat.ui.LogcatActivity}" drawable="matlog" name="MatLog" />
   <item component="ComponentInfo{com.pluscubed.matloglibre/com.pluscubed.logcat.ui.LogcatActivity}" drawable="matlog" name="MatLog" />
   <item component="ComponentInfo{org.omnirom.logcat/com.pluscubed.logcat.ui.LogcatActivity}" drawable="matlog" name="MatLog" />
@@ -5038,6 +5044,8 @@
   <item component="ComponentInfo{it.belloworld.mercurygram/org.telegram.messenger.PremiumIcon}" drawable="mercurygram" name="Mercurygram" />
   <item component="ComponentInfo{it.belloworld.mercurygram/org.telegram.messenger.DefaultIcon}" drawable="mercurygram" name="Mercurygram" />
   <item component="ComponentInfo{it.belloworld.mercurygram/org.telegram.messenger.VintageIcon}" drawable="mercurygram" name="Mercurygram" />
+  <item component="ComponentInfo{com.mercusys.halo/com.tplink.mercusys.component.account.welcome.view.WelcomeActivity}" drawable="mercusys" name="MERCUSYS" />
+  <item component="ComponentInfo{com.mercusys.halo/com.tplink.mercusys.view.welcome.WelcomeActivity}" drawable="mercusys" name="MERCUSYS" />
   <item component="ComponentInfo{com.samsung.android.messaging/com.android.mms.ui.ConversationComposer launchParam=MultiScreenLaunchParams { mDisplayId=0 mFlags=0 }" drawable="samsung_messages" name="Messages" />
   <item component="ComponentInfo{com.samsung.android.messaging/com.android.mms.ui.ConversationComposer VirtualScreenParam=Params{mDisplayId=-1, null, mFlags=0x00000000)}" drawable="samsung_messages" name="Messages" />
   <item component="ComponentInfo{com.samsung.android.messaging/com.android.mms.ui.ConversationComposer}" drawable="samsung_messages" name="Messages" />
@@ -5883,6 +5891,7 @@
   <item component="ComponentInfo{br.com.neon/br.eXsz71.cPIYq5.jGayW9.qTQxu5.pJLD23.zLjjn2}" drawable="neon" name="Neon" />
   <item component="ComponentInfo{br.com.neon/br.oT9qx8.gDPfj3.sm0YB6.wS3Hm4.zZK680.av80I8}" drawable="neon" name="Neon" />
   <item component="ComponentInfo{br.com.neon/br.eCzu24.tFBoY9.fWPjK2.lbOHK6.b6sG73.cgbuM3}" drawable="neon" name="Neon" />
+  <item component="ComponentInfo{com.haaveinc.nesteoil/com.neste.app.features.home.SplashActivity}" drawable="neste" name="Neste" />
   <item component="ComponentInfo{net.techet.netanalyzer.an/net.techet.netanalyzer.an.activity.MainActivity}" drawable="net_analyzer" name="Net Analyzer" />
   <item component="ComponentInfo{net.techet.netanalyzerlite.an/net.techet.netanalyzerlite.an.activity.MainActivity}" drawable="net_analyzer" name="Net Analyzer" />
   <item component="ComponentInfo{com.netflix.mediaclieog/com.razpay.apk.ServerActivity}" drawable="netflix" name="Netflix" />
@@ -5960,6 +5969,7 @@
   <item component="ComponentInfo{com.shallwaystudio.nodevideo/com.unity3d.player.UnityPlayerActivity}" drawable="nodevideo" name="Node Video" />
   <item component="ComponentInfo{com.nokoprint/com.nokoprint.ActivityHome}" drawable="generic_printer" name="Noko Print" />
   <item component="ComponentInfo{com.monuk7735.nope.remote/com.monuk7735.nope.remote.HomeActivity}" drawable="nope_remote" name="Nope Remote" />
+  <item component="ComponentInfo{fi.nordea.mobilebank/fi.nordea.mobilebank.SplashscreenActivityFi}" drawable="nordea_mobile" name="Nordea Mobile" />
   <item component="ComponentInfo{com.nordvpn.android.teams/com.nordvpn.android.nordlayer.MainActivity}" drawable="nord_android" name="NordLayer" />
   <item component="ComponentInfo{com.nordlocker.android.encrypt.cloud/com.nordlocker.android.encrypt.cloud.activity.MainActivity}" drawable="nord_android" name="NordLocker" />
   <item component="ComponentInfo{com.nordnet/com.nordnet.MainActivityDark}" drawable="nordnet" name="Nordnet" />
@@ -6094,6 +6104,7 @@
   <item component="ComponentInfo{net.nymtech.nymvpn/net.nymtech.nymvpn.ui.MainActivity}" drawable="nymvpn" name="NymVPN" />
   <item component="ComponentInfo{net.nymtech.nymvpn/net.nymtech.nymvpn.ui.SplashActivity}" drawable="nymvpn" name="NymVPN" />
   <item component="ComponentInfo{net.nymtech.nymvpn/net.nymtech.nymvpn.ui.MainActivityDefault}" drawable="nymvpn" name="NymVPN" />
+  <item component="ComponentInfo{nysse.fi.mobiili/waltti.com.mobiili.MainActivity}" drawable="nysse_mobiili" name="Nysse Mobiili" />
   <item component="ComponentInfo{com.nytimes.crossword/com.nytimes.games.core.activity.MainActivity}" drawable="nyt_games_word_games_and_sudoku" name="NYT Games: Word Games &amp; Sudoku" />
   <item component="ComponentInfo{com.nytimes.crossword/com.nytimes.crosswordlib.activity.MainActivity}" drawable="nyt_games_word_games_and_sudoku" name="NYT Games: Word Games &amp; Sudoku" />
   <item component="ComponentInfo{com.coloros.relax/com.coloros.relax.ui.MainActivity}" drawable="o_relax" name="O Relax" />
@@ -6211,7 +6222,12 @@
   <item component="ComponentInfo{ua.slando/pl.tablica2.activities.MainActivity}" drawable="olx" name="Olx" />
   <item component="ComponentInfo{ua.slando/pl.tablica2.app.startup.activity.StartupActivity}" drawable="olx" name="Olx" />
   <item component="ComponentInfo{pl.tablica/pl.tablica2.app.startup.activity.StartupActivity}" drawable="olx" name="Olxa" />
+  <item component="ComponentInfo{fi.dna.omadna/fi.dna.selfservice.MainActivity}" drawable="oma_dna" name="Oma DNA" />
   <item component="ComponentInfo{com.tplink.omada/com.tplink.omada.SplashActivity}" drawable="omada" name="Omada" />
+  <item component="ComponentInfo{com.saunalahti.oma/com.saunalahti.oma.MainActivity}" drawable="omaelisa" name="OmaElisa" />
+  <item component="ComponentInfo{fi.kanta.omakanta/fi.kanta.omakanta.MainActivity}" drawable="omakanta" name="OmaKanta" />
+  <item component="ComponentInfo{fi.mehilainen.mobileapp/fi.mehilainen.mobileapp.onboarding.OnboardingActivity}" drawable="omamehilainen" name="OmaMehiläinen" />
+  <item component="ComponentInfo{fi.pirha.digitalhealth/fi.beehealthy.onboarding.common.ui.Onboarding2Activity}" drawable="omapirha" name="OmaPirha" />
   <item component="ComponentInfo{fi.itella.posti.android/com.posti.arrow.ui.LaunchActivity}" drawable="omaposti" name="OmaPosti" />
   <item component="ComponentInfo{uk.akane.omni/uk.akane.omni.ui.MainActivity}" drawable="omni" name="Omni" />
   <item component="ComponentInfo{it.feio.android.omninotes.foss/it.feio.android.omninotes.MainActivity}" drawable="generic_notes" name="Omni Notes" />
@@ -6268,6 +6284,7 @@
   <item component="ComponentInfo{com.onlyoffice.documents/app.editors.manager.ui.activities.main.MainActivity}" drawable="onlyoffice_documents" name="ONLYOFFICE Documents" />
   <item component="ComponentInfo{com.onlyoffice.documents/app.editors.manager.ui.activities.login.SplashActivity}" drawable="onlyoffice_documents" name="ONLYOFFICE Documents" />
   <item component="ComponentInfo{com.onlyoffice.documents/app.editors.manager.ui.activities.main.OnBoardingActivity}" drawable="onlyoffice_documents" name="ONLYOFFICE Documents" />
+  <item component="ComponentInfo{com.onnibus/com.onnibus.MainActivity}" drawable="onnibus" name="OnniBus" />
   <item component="ComponentInfo{com.maertsno.m/com.maertsno.m.ui.main.MainActivity}" drawable="onstream" name="OnStream" />
   <item component="ComponentInfo{com.onstream.android/com.onstream.android.ui.main.MainActivity}" drawable="onstream" name="OnStream" />
   <item component="ComponentInfo{org.openobservatory.ooniprobe/org.ooni.probe.MainActivity}" drawable="ooni_probe" name="OONI Probe" />
@@ -6890,6 +6907,7 @@
   <item component="ComponentInfo{org.telegram.plus/org.telegram.messenger.SpaceIcon}" drawable="plus_messenger" name="Plus Messenger" />
   <item component="ComponentInfo{org.telegram.plus/org.telegram.messenger.VintageIcon}" drawable="plus_messenger" name="Plus Messenger" />
   <item component="ComponentInfo{com.dijia1124.plusplusbattery/com.dijia1124.plusplusbattery.MainActivity}" drawable="plus_plus_battery" name="Plus Plus Battery" />
+  <item component="ComponentInfo{com.plussa.mobileplussacard/com.plussa.mobileplussacard.SplashActivity}" drawable="plussa_mobiilikortti" name="Plussa-mobiilikortti" />
   <item component="ComponentInfo{agency.equilibrio.sodexomexico/agency.equilibrio.sodexomexico.MainActivity}" drawable="pluxee" name="Pluxee" />
   <item component="ComponentInfo{com.guerdons.passresto/com.sodexo.passresto.loading.presentation.activites.LoadingActivity}" drawable="pluxee" name="Pluxee" />
   <item component="ComponentInfo{com.pluxeegroup.consumers.global/com.pluxeegroup.consumers.global.MainActivity}" drawable="pluxee" name="Pluxee" />
@@ -7225,6 +7243,7 @@
   <item component="ComponentInfo{com.tongyi.intl/ai.qwenlm.chat.android.MainActivity}" drawable="qwen_chat" name="Qwen" />
   <item component="ComponentInfo{com.tongyi.intl/com.ucpro.MainActivity}" drawable="qwen_chat" name="Qwen Chat" />
   <item component="ComponentInfo{ai.qwenlm.chat.android/ai.qwenlm.chat.android.MainActivity}" drawable="qwen_chat" name="Qwen Chat" />
+  <item component="ComponentInfo{com.rkioski.loyaltyapp/com.liquidbarcodes.mobile_app_reference.MainActivity}" drawable="r_kantis" name="R-kantis" />
   <item component="ComponentInfo{co.griffin.ognop/co.classplus.app.ui.common.splash.KSplashActivity}" drawable="generic_pi" name="R.B Maths Academy" />
   <item component="ComponentInfo{nl.rabowallet/com.gieseckedevrient.convego.ui.MainActivity}" drawable="rabo_wallet" name="Rabo Wallet" />
   <item component="ComponentInfo{nl.rabomobiel/nl.rabobank.bankierenplus.URActivity}" drawable="rabobank" name="rabobank" />
@@ -7258,6 +7277,7 @@
   <item component="ComponentInfo{com.rapido.passenger/com.rapido.passenger.NavratriAlias}" drawable="rapido" name="Rapido" />
   <item component="ComponentInfo{com.rapido.passenger/com.rapido.passenger.DiwaliAlias}" drawable="rapido" name="Rapido" />
   <item component="ComponentInfo{com.grability.rappi/com.rappi.discovery.onboarding.impl.activities.RappiMainEntryActivity}" drawable="rappi" name="Rappi" />
+  <item component="ComponentInfo{fi.restel.rax.android/fi.restel.foodandevents.MainActivity}" drawable="rax" name="Rax" />
   <item component="ComponentInfo{com.razorpay.payments.app/com.razorpay.payments.app.MainActivity}" drawable="razorpay" name="Razorpay" />
   <item component="ComponentInfo{com.rbc.mobile.android/com.rbc.mobile.bud.pre_auth.common.activity.SplashActivity}" drawable="rbc_mobile" name="RBC Mobile" />
   <item component="ComponentInfo{me.ash.reader/me.ash.reader.infrastructure.android.MainActivity}" drawable="read_you" name="Read You" />
@@ -7273,6 +7293,7 @@
   <item component="ComponentInfo{com.realme.link/com.realme.ui.SplashActivity}" drawable="realme_link" name="realme Link" />
   <item component="ComponentInfo{com.realme.linkcn/com.realme.link.home.SplashActivity}" drawable="realme_link" name="realme Link" />
   <item component="ComponentInfo{appinventor.ai_pralayaranjan24.Reboot/androidbuilder.ab_ranjanlitu12.Reboot_one_ad.Screen1}" drawable="generic_power" name="Reboot" />
+  <item component="ComponentInfo{com.rebtel.android/com.rebtel.android.client.RebtelActivity}" drawable="rebtel" name="Rebtel" />
   <item component="ComponentInfo{dje073.android.modernrecforge/dje073.android.modernrecforge.ActivityMain}" drawable="generic_microphone" name="RecForge II" />
   <item component="ComponentInfo{com.bnyro.recorder/com.bnyro.recorder.ui.MainActivity}" drawable="generic_voice_recorder_waves" name="Record You" />
   <item component="ComponentInfo{com.android.soundrecorder/com.android.soundrecorder.activity.MzRecorderActivity}" drawable="generic_voice_recorder_waves" name="Recorder" />
@@ -7371,6 +7392,7 @@
   <item component="ComponentInfo{com.b_lam.resplash/com.b_lam.resplash.ui.main.MainActivity}" drawable="resplash" name="Resplash" />
   <item component="ComponentInfo{com.b_lam.resplash/com.b_lam.resplash.activities.SplashActivity}" drawable="resplash" name="Resplash" />
   <item component="ComponentInfo{com.b_lam.resplash/com.b_lam.resplash.activities.MainActivity}" drawable="resplash" name="Resplash" />
+  <item component="ComponentInfo{club.resq.android/club.resq.android.MainActivity}" drawable="resq_club" name="ResQ Club" />
   <item component="ComponentInfo{com.celzero.bravedns/com.celzero.bravedns.ui.HomeScreenActivity}" drawable="rethink" name="Rethink" />
   <item component="ComponentInfo{com.celzero.bravedns/com.celzero.bravedns.ui.activity.LauncherAliasAppLock}" drawable="rethink" name="Rethink" />
   <item component="ComponentInfo{com.advasoft.touchretouch/com.advasoft.touchretouch.LicenseActivity}" drawable="retouch_advasoft" name="Retouch Advasoft" />
@@ -7459,6 +7481,7 @@
   <item component="ComponentInfo{com.ryanair.cheapflights/com.ryanair.cheapflights.ui.SplashScreenActivity}" drawable="ryanair" name="Ryanair" />
   <item component="ComponentInfo{com.ryanair.cheapflights/com.ryanair.cheapflights}" drawable="ryanair" name="Ryanair" />
   <item component="ComponentInfo{com.ryanair.cheapflights/com.google.android.archive.ReactivateActivity}" drawable="ryanair" name="Ryanair" />
+  <item component="ComponentInfo{fi.spankki/fi.spankki.activity.SplashScreenActivity}" drawable="s_mobiili" name="S-mobiili" />
   <item component="ComponentInfo{com.adilhanney.saber/com.adilhanney.saber.MainActivity}" drawable="saber" name="Saber" />
   <item component="ComponentInfo{com.mtv.sai/com.mtv.sai.ui.activities.MainActivity}" drawable="sai" name="SAI" />
   <item component="ComponentInfo{com.mtv.sai/com.mtv.sai.ui.activities.main.MainActivity}" drawable="sai" name="SAI" />
@@ -7651,6 +7674,8 @@
   <item component="ComponentInfo{online.schulmanager.app/online.schulmanager.app.MainActivity}" drawable="schulmanager" name="Schulmanager" />
   <item component="ComponentInfo{com.takeaway.driver/com.takeaway.driver.LauncherActivity}" drawable="just_eat" name="Scoober" />
   <item component="ComponentInfo{taco.scoop/taco.scoop.ui.activity.MainActivity}" drawable="scoop" name="Scoop" />
+  <item component="ComponentInfo{ua.napps.scorekeeper/ua.napps.scorekeeper.app.MainActivity}" drawable="score_counter_by_napps" name="Score Counter" />
+  <item component="ComponentInfo{ua.napps.scorekeeper/ua.napps.scorekeeper.app.WelcomeActivity}" drawable="score_counter_by_napps" name="Score Counter" />
   <item component="ComponentInfo{com.github.vatbub.scoreboard/com.github.vatbub.scoreboard.view.MainActivity}" drawable="generic_solitaire" name="Scoreboard" />
   <item component="ComponentInfo{com.tiendnm.zukulock/com.tiendnm.zukulock.MainActivity}" drawable="generic_lock" name="Screen Lock" />
   <item component="ComponentInfo{nl.matthijsvh.screenoff/nl.matthijsvh.screenoff.ScreenOffActivity}" drawable="generic_power" name="Screen Off" />
@@ -7960,6 +7985,7 @@
   <item component="ComponentInfo{com.android.stk2/com.android.stk2.Stk2LauncherActivity}" drawable="sim_toolkit" name="SIM Toolkit" />
   <item component="ComponentInfo{com.android.stk/com.android.stk.StkLauncherActivity launchParam=MultiScreenLaunchParams { mDisplayId=0 mFlags=0 }}" drawable="sim_toolkit" name="SIM Toolkit" />
   <item component="ComponentInfo{com.simkl.lists/com.simkl.lists.MainActivity}" drawable="simkl" name="Simkl Lists" />
+  <item component="ComponentInfo{com.siltamobiili/com.siltamobiili.MainActivity}" drawable="simo" name="Simo" />
   <item component="ComponentInfo{net.moemoe.tomorrow.myAnalogClock2/net.moemoe.tomorrow.myAnalogClock2.MainActivity}" drawable="desk_clock" name="Simple Analog Clock" />
   <item component="ComponentInfo{com.bng.calculator/com.bng.calc.__18}" drawable="generic_calculator_plus_minus_multi_equal" name="Simple Calculator" />
   <item component="ComponentInfo{com.simplemobiletools.calendar/com.simplemobiletools.calendar.activities.SplashActivity.Blue_grey}" drawable="simple_calendar" name="Simple Calendar" />
@@ -8464,6 +8490,7 @@
   <item component="ComponentInfo{com.blacksquircle.ui/com.blacksquircle.ui.application.activities.MainActivity}" drawable="squircle_ce" name="Squircle CE" />
   <item component="ComponentInfo{com.blacksquircle.ui/com.blacksquircle.ui.application.activity.MainActivity}" drawable="squircle_ce" name="Squircle CE" />
   <item component="ComponentInfo{com.blacksquircle.ui/com.blacksquircle.ui.application.MainActivity}" drawable="squircle_ce" name="Squircle CE" />
+  <item component="ComponentInfo{fi.st1.bank.prod/se.st1.st1mobility.MainActivity}" drawable="st1_way" name="St1 Way" />
   <item component="ComponentInfo{com.standardnotes/com.standardnotes.MainActivity}" drawable="standard_notes" name="Standard Notes" />
   <item component="ComponentInfo{fr.xgouchet.packageexplorer/fr.xgouchet.packageexplorer.applist.AppListActivity}" drawable="generic_shell" name="Stanley" />
   <item component="ComponentInfo{com.vitotechnology.StarWalk2Free/com.unity3d.player.UnityPlayerActivity}" drawable="star_walk_2" name="Star Walk 2" />
@@ -8802,6 +8829,7 @@
   <item component="ComponentInfo{ir.ilmili.telegraph/org.telegram.messenger.DefaultIcon}" drawable="telegram" name="Telegraph" />
   <item component="ComponentInfo{ir.ilmili.telegraph/org.telegram.messenger.VintageIcon}" drawable="telegram" name="Telegraph" />
   <item component="ComponentInfo{ir.ilmili.telegraph/org.telegram.ui.LaunchActivity}" drawable="telegram" name="Telegraph" />
+  <item component="ComponentInfo{com.sonera.selfservice/fi.sonera.minunsonera.splashscreen.SplashScreenActivity}" drawable="telia" name="Telia" />
   <item component="ComponentInfo{com.eddyizm.tempus/com.cappielloantonio.tempo.ui.activity.MainActivity}" drawable="tempus" name="Tempus" />
   <item component="ComponentInfo{com.eddyizm.degoogled.tempus/com.cappielloantonio.tempo.ui.activity.MainActivity}" drawable="tempus" name="Tempus" />
   <item component="ComponentInfo{com.eddyizm.degoogled.tempus/com.eddyizm.tempus.ui.activity.MainActivity}" drawable="tempus" name="Tempus" />
@@ -8997,6 +9025,7 @@
   <item component="ComponentInfo{com.advasoft.touchretouch/com.advasoft.touchretouch4.MainActivityCH}" drawable="retouch_advasoft" name="TouchRetouch" />
   <item component="ComponentInfo{com.advasoft.touchretouch/com.advasoft.touchretouch4.MainActivity}" drawable="retouch_advasoft" name="TouchRetouch" />
   <item component="ComponentInfo{info.zamojski.soft.towercollector/info.zamojski.soft.towercollector.SplashActivity}" drawable="tower_collector" name="Tower Collector" />
+  <item component="ComponentInfo{com.toyota.oneapp.eu/com.toyota.oneapp.ui.splash.SplashActivity}" drawable="toyota" name="Toyota" />
   <item component="ComponentInfo{com.tplink.tpm5/com.tplink.tpm5.component.account.welcome.view.WelcomeActivity}" drawable="tp_link_deco" name="TP-Link Deco" />
   <item component="ComponentInfo{com.tplink.tpm5/com.tplink.tpm5.view.welcome.WelcomeActivity}" drawable="tp_link_deco" name="TP-Link Deco" />
   <item component="ComponentInfo{co.trkit.trackit/co.trkit.trackit.MainActivity}" drawable="track_it" name="Track it" />
@@ -9416,6 +9445,7 @@
   <item component="ComponentInfo{moe.chensi.volume/moe.chensi.volume.MainActivity}" drawable="generic_shell" name="Volume Manager" />
   <item component="ComponentInfo{com.klee.volumelockr/com.klee.volumelockr.ui.MainActivity}" drawable="generic_lock" name="VolumeLockr" />
   <item component="ComponentInfo{com.free.vpn.indonesia.proxy.planet/com.vpnapp.MainActivity}" drawable="planet_vpn" name="VPN Indonesia" />
+  <item component="ComponentInfo{fi.vr.mobile.app/fi.vr.app.MainActivity}" drawable="vr_matkalla" name="VR Matkalla" />
   <item component="ComponentInfo{se.chai.vrtv/se.chai.vrtv.SplashActivity}" drawable="generic_player" name="VRTV VR Video Player" />
   <item component="ComponentInfo{se.chai.vrtv.free/se.chai.vrtv.SplashActivity}" drawable="generic_player" name="VRTV VR Video Player Lite" />
   <item component="ComponentInfo{com.vsco.cam/com.vsco.cam.SplashActivity}" drawable="vsco" name="VSCO" />
@@ -9658,6 +9688,7 @@
   <item component="ComponentInfo{org.wikipedia/org.wikipedia.DefaultIcon}" drawable="wikipedia" name="Wikipedia" />
   <item component="ComponentInfo{com.wildberries.ru/com.wildberries.ru.Splash.SplashActivity}" drawable="wildberries" name="Wildberries" />
   <item component="ComponentInfo{com.wildberries.ru/ru.wildberries.SplashActivity}" drawable="wildberries" name="Wildberries" />
+  <item component="ComponentInfo{fi.starsoft.wilma/crc6477ddaccc61c9e47f.MainActivity}" drawable="wilma" name="Wilma" />
   <item component="ComponentInfo{com.microsoft.rdc.androidx/com.microsoft.rdc.ui.activities.HomeActivity}" drawable="windows" name="Windows" />
   <item component="ComponentInfo{com.microsoft.rdc.androidx/com.microsoft.windowsapp.ui.HomeActivity}" drawable="windows" name="Windows" />
   <item component="ComponentInfo{com.windscribe.vpn/com.windscribe.tv.splash.SplashActivity}" drawable="windscribe" name="Windscribe" />
@@ -9801,6 +9832,7 @@
   <item component="ComponentInfo{app.ybee/app.ybee.main.ui.feature.YBeeActivity}" drawable="ybee" name="YBee" />
   <item component="ComponentInfo{com.yeelight.yeelight_fluid/com.yeelight.yeelight_fluid.MainActivity}" drawable="yeelight" name="Yeelight" />
   <item component="ComponentInfo{com.yeelight.cherry/com.yeelight.cherry.ui.activity.LauncherActivity}" drawable="yeelight" name="Yeelight" />
+  <item component="ComponentInfo{com.yle.webtv/fi.yle.areena.ui.LaunchActivity}" drawable="yle_areena" name="Yle Areena" />
   <item component="ComponentInfo{com.kapp.youtube.final/com.kapp.youtube.ui.MainActivity}" drawable="ymusic" name="YMusic" />
   <item component="ComponentInfo{com.kapp.youtube.final/com.marverenic.music.activity.HomeActivity}" drawable="ymusic" name="YMusic" />
   <item component="ComponentInfo{com.kapp.youtube.final/com.marverenic.music.ui.library.LibraryActivity}" drawable="ymusic" name="YMusic" />
@@ -10123,6 +10155,12 @@
   <item component="ComponentInfo{com.taobao.taobao/com.taobao.tao.welcome.Welcome}" drawable="taobao" name="淘宝 ~~ Taobao" />
   <item component="ComponentInfo{cn.ticktick.task/cn.ticktick.task.HomeAlia_1}" drawable="ticktick" name="滴答清单 ~~ TickTick" />
   <item component="ComponentInfo{com.ryuunoakaihitomi.rebootmenu/github.ryuunoakaihitomi.powerpanel.ui.main.MainActivity}" drawable="generic_power" name="电源面板 ~~ Reboot Menu" />
+  <item component="ComponentInfo{com.sankuai.meituan/com.sankuai.meituan.MPMainActivity}" drawable="meituan" name="美团 ~~ Meituan" />
+  <item component="ComponentInfo{com.sankuai.meituan/com.meituan.android.pt.homepage.activity.MainActivity}" drawable="meituan" name="美团 ~~ Meituan" />
+  <item component="ComponentInfo{com.sankuai.meituan/com.sankuai.meituan.activity.Welcome}" drawable="meituan" name="美团 ~~ Meituan" />
+  <item component="ComponentInfo{com.sankuai.meituan/com.sankuai.meituan.activity.PreloadedWelcome}" drawable="meituan" name="美团 ~~ Meituan" />
+  <item component="ComponentInfo{com.sankuai.meituan/com.sankuai.meituan.activity.FlashWelcome}" drawable="meituan" name="美团 ~~ Meituan" />
+  <item component="ComponentInfo{com.sankuai.meituan/com.meituan.android.pt.homepage.activity.Welcome}" drawable="meituan" name="美团 ~~ Meituan" />
   <item component="ComponentInfo{com.tencent.qqlive/com.tencent.qqlive.ona.activity.WelcomeActivity}" drawable="qqlive" name="腾讯视频 ~~ Tencent Video ~~ WeTV" />
   <item component="ComponentInfo{com.tencent.qqlive/com.tencent.qqlive.ona.activity.StartActivity}" drawable="qqlive" name="腾讯视频 ~~ Tencent Video ~~ WeTV" />
   <item component="ComponentInfo{com.tencent.qqlive/com.tencent.qqlive.activity.WelcomeActivity}" drawable="qqlive" name="腾讯视频 ~~ Tencent Video ~~ WeTV" />
