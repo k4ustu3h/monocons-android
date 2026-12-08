@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T16:11:01Z",
+  "updated_at": "2026-12-08T16:37:32Z",
   "criteria": "Same as the review bot: every FAIL finding, plus REVIEW findings for Q04. Naming issues are excluded.",
   "summary": {
     "total_icons": 2350,
     "checked_icons": 2350,
-    "problem_icons": 170,
+    "problem_icons": 168,
     "groups": {
-      "C02": 140,
+      "C02": 139,
       "C02O01": 2,
-      "C02Q04": 8,
+      "C02Q04": 7,
       "C04": 3,
       "C07": 1,
       "O01": 5,
@@ -420,19 +420,6 @@
       ],
       "feedback": [
         "icon size: 156.9×153.5 px"
-      ]
-    },
-    {
-      "file": "dnsnet.svg",
-      "group": "C02",
-      "problems": [
-        "C02"
-      ],
-      "problem_names": [
-        "Icon size"
-      ],
-      "feedback": [
-        "icon size: 155.6×155.3 px"
       ]
     },
     {
@@ -1040,22 +1027,6 @@
       ]
     },
     {
-      "file": "kb_plus.svg",
-      "group": "C02Q04",
-      "problems": [
-        "C02",
-        "Q04"
-      ],
-      "problem_names": [
-        "Icon size",
-        "Alignment"
-      ],
-      "feedback": [
-        "icon size: 177×177 px",
-        "alignment: needs check"
-      ]
-    },
-    {
       "file": "keepassdx.svg",
       "group": "C02",
       "problems": [
@@ -1156,7 +1127,7 @@
         "Icon size"
       ],
       "feedback": [
-        "icon size: 160.4×149.6 px"
+        "icon size: 160.4×146.1 px"
       ]
     },
     {

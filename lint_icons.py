@@ -188,6 +188,258 @@ def _has_visible_stroke(el: Any, values: dict) -> float:
     return _effective_stroke_width(el)
 
 
+def _unit_vector(dx: float, dy: float) -> Optional[tuple[float, float]]:
+    length = math.hypot(dx, dy)
+    return (dx / length, dy / length) if length > 1e-9 else None
+
+
+def _quad_roots_01(a: float, b: float, c: float) -> list[float]:
+    roots: list[float] = []
+    if abs(a) < 1e-12:
+        if abs(b) > 1e-12:
+            t = -c / b
+            if 0.0 < t < 1.0:
+                roots.append(t)
+        return roots
+    disc = b * b - 4.0 * a * c
+    if disc < 0.0:
+        return roots
+    root_disc = math.sqrt(disc)
+    for t in ((-b - root_disc) / (2.0 * a), (-b + root_disc) / (2.0 * a)):
+        if 0.0 < t < 1.0:
+            roots.append(t)
+    return roots
+
+
+def _bezier_extrema_ts(seg: Any, cls: str) -> list[float]:
+    ts: list[float] = []
+    if cls == 'CubicBezier':
+        p0, p1, p2, p3 = seg.start, seg.control1, seg.control2, seg.end
+        for coord in ('x', 'y'):
+            v0, v1, v2, v3 = (
+                getattr(p0, coord),
+                getattr(p1, coord),
+                getattr(p2, coord),
+                getattr(p3, coord),
+            )
+            a = -v0 + 3.0 * v1 - 3.0 * v2 + v3
+            b = 2.0 * (v0 - 2.0 * v1 + v2)
+            c = v1 - v0
+            ts.extend(_quad_roots_01(a, b, c))
+    elif cls == 'QuadraticBezier':
+        p0, p1, p2 = seg.start, seg.control, seg.end
+        for coord in ('x', 'y'):
+            v0, v1, v2 = getattr(p0, coord), getattr(p1, coord), getattr(p2, coord)
+            denom = v0 - 2.0 * v1 + v2
+            if abs(denom) > 1e-12:
+                t = (v0 - v1) / denom
+                if 0.0 < t < 1.0:
+                    ts.append(t)
+    return ts
+
+
+def _seg_tangent(seg: Any, t: float) -> Optional[tuple[float, float]]:
+    cls = seg.__class__.__name__
+    if cls == 'Line':
+        return _unit_vector(seg.end.x - seg.start.x, seg.end.y - seg.start.y)
+    if cls == 'CubicBezier':
+        p0, p1, p2, p3 = seg.start, seg.control1, seg.control2, seg.end
+        mt = 1.0 - t
+        dx = 3.0 * (
+            mt * mt * (p1.x - p0.x)
+            + 2.0 * mt * t * (p2.x - p1.x)
+            + t * t * (p3.x - p2.x)
+        )
+        dy = 3.0 * (
+            mt * mt * (p1.y - p0.y)
+            + 2.0 * mt * t * (p2.y - p1.y)
+            + t * t * (p3.y - p2.y)
+        )
+        vec = _unit_vector(dx, dy)
+        if vec is not None:
+            return vec
+    elif cls == 'QuadraticBezier':
+        p0, p1, p2 = seg.start, seg.control, seg.end
+        mt = 1.0 - t
+        dx = 2.0 * (mt * (p1.x - p0.x) + t * (p2.x - p1.x))
+        dy = 2.0 * (mt * (p1.y - p0.y) + t * (p2.y - p1.y))
+        vec = _unit_vector(dx, dy)
+        if vec is not None:
+            return vec
+
+    eps = 1e-4
+    t0, t1 = max(0.0, t - eps), min(1.0, t + eps)
+    if t1 <= t0:
+        return None
+    try:
+        q0, q1 = seg.point(t0), seg.point(t1)
+        return _unit_vector(q1.x - q0.x, q1.y - q0.y)
+    except Exception:
+        return None
+
+
+def _arc_extrema_ts(seg: Any, grid_n: int = 32) -> list[float]:
+    ts: list[float] = []
+    prev_t = 0.0
+    prev_tan = _seg_tangent(seg, prev_t)
+    for k in range(1, grid_n + 1):
+        cur_t = k / grid_n
+        cur_tan = _seg_tangent(seg, cur_t)
+        if prev_tan is not None and cur_tan is not None:
+            for axis in (0, 1):
+                if prev_tan[axis] * cur_tan[axis] < 0.0:
+                    lo, hi, lo_v = prev_t, cur_t, prev_tan[axis]
+                    for _ in range(16):
+                        mid = 0.5 * (lo + hi)
+                        mid_tan = _seg_tangent(seg, mid)
+                        if mid_tan is None:
+                            break
+                        if mid_tan[axis] == 0.0:
+                            lo = hi = mid
+                            break
+                        if (lo_v > 0.0) == (mid_tan[axis] > 0.0):
+                            lo, lo_v = mid, mid_tan[axis]
+                        else:
+                            hi = mid
+                    ts.append(0.5 * (lo + hi))
+        prev_t, prev_tan = cur_t, cur_tan
+    return ts
+
+
+def _stroke_cap_extent(
+    tan: Optional[tuple[float, float]], half: float, cap: str
+) -> tuple[float, float]:
+    if tan is None:
+        return (half, half) if cap != 'butt' else (0.0, 0.0)
+    tx, ty = tan
+    if cap == 'round':
+        return (half, half)
+    if cap == 'square':
+        ext = half * (abs(tx) + abs(ty))
+        return (ext, ext)
+    return (half * abs(ty), half * abs(tx))
+
+
+def _path_visual_bbox(
+    el: Any,
+    half: float,
+    cap: str,
+    fill_bbox: Optional[tuple[float, float, float, float]],
+) -> Optional[tuple[float, float, float, float]]:
+    if fill_bbox is not None:
+        min_x, min_y, max_x, max_y = fill_bbox
+    else:
+        min_x = min_y = float('inf')
+        max_x = max_y = float('-inf')
+
+    def include(x: float, y: float, ex: float, ey: float) -> None:
+        nonlocal min_x, min_y, max_x, max_y
+        min_x = min(min_x, x - ex)
+        min_y = min(min_y, y - ey)
+        max_x = max(max_x, x + ex)
+        max_y = max(max_y, y + ey)
+
+    for segs, closed in _path_subpaths(el):
+        draw_segs = [
+            s for s in segs if s.__class__.__name__ not in ('Move', 'Close')
+        ]
+        for idx, seg in enumerate(draw_segs):
+            cls = seg.__class__.__name__
+            is_first = not closed and idx == 0
+            is_last = not closed and idx == len(draw_segs) - 1
+            if cls == 'Line':
+                tan = _seg_tangent(seg, 0.0)
+                ex0, ey0 = _stroke_cap_extent(tan, half, cap) if is_first else (half, half)
+                ex1, ey1 = _stroke_cap_extent(tan, half, cap) if is_last else (half, half)
+                include(float(seg.start.x), float(seg.start.y), ex0, ey0)
+                include(float(seg.end.x), float(seg.end.y), ex1, ey1)
+            elif not is_first and not is_last:
+                sb = seg.bbox()
+                if sb:
+                    min_x = min(min_x, float(sb[0]) - half)
+                    min_y = min(min_y, float(sb[1]) - half)
+                    max_x = max(max_x, float(sb[2]) + half)
+                    max_y = max(max_y, float(sb[3]) + half)
+            else:
+                ts = [k / 32.0 for k in range(1, 32)]
+                if cls in ('CubicBezier', 'QuadraticBezier'):
+                    ts.extend(_bezier_extrema_ts(seg, cls))
+                elif cls == 'Arc':
+                    ts.extend(_arc_extrema_ts(seg))
+                ex0, ey0 = _stroke_cap_extent(_seg_tangent(seg, 0.0), half, cap) if is_first else (half, half)
+                ex1, ey1 = _stroke_cap_extent(_seg_tangent(seg, 1.0), half, cap) if is_last else (half, half)
+                include(float(seg.start.x), float(seg.start.y), ex0, ey0)
+                include(float(seg.end.x), float(seg.end.y), ex1, ey1)
+                for t in ts:
+                    pt = seg.point(t)
+                    tan = _seg_tangent(seg, t)
+                    ex, ey = _stroke_cap_extent(tan, half, 'butt') if tan is not None else (half, half)
+                    include(float(pt.x), float(pt.y), ex, ey)
+
+    if min_x == float('inf'):
+        return None
+    return (min_x, min_y, max_x, max_y)
+
+
+def _element_visual_bbox(el: Any) -> Optional[tuple[float, float, float, float]]:
+    """Return element bbox accounting for visible fill and stroke-linecap geometry."""
+    values = getattr(el, 'values', {}) or {}
+    sw = _has_visible_stroke(el, values)
+    has_fill = _has_visible_fill(el, values)
+    if sw <= 0.0 and not has_fill:
+        return None
+    try:
+        base_bbox = el.bbox()
+    except (AttributeError, TypeError):
+        return None
+    if not base_bbox:
+        return None
+
+    b0, b1, b2, b3 = float(base_bbox[0]), float(base_bbox[1]), float(base_bbox[2]), float(base_bbox[3])
+    if sw <= 0.0:
+        return (b0, b1, b2, b3)
+
+    half = sw / 2.0
+    cap = str(values.get('stroke-linecap', 'butt') or 'butt').strip().lower()
+    if cap == 'round' or isinstance(el, (Circle, Ellipse, Rect, Polygon)):
+        return (b0 - half, b1 - half, b2 + half, b3 + half)
+
+    fill_bbox = (b0, b1, b2, b3) if has_fill else None
+    if isinstance(el, SimpleLine):
+        ex, ey = _stroke_cap_extent(_unit_vector(el.x2 - el.x1, el.y2 - el.y1), half, cap)
+        x1, y1, x2, y2 = float(el.x1), float(el.y1), float(el.x2), float(el.y2)
+        min_x = min(x1, x2) - ex
+        min_y = min(y1, y2) - ey
+        max_x = max(x1, x2) + ex
+        max_y = max(y1, y2) + ey
+        if fill_bbox is not None:
+            min_x, min_y = min(min_x, b0), min(min_y, b1)
+            max_x, max_y = max(max_x, b2), max(max_y, b3)
+        return (min_x, min_y, max_x, max_y)
+
+    if isinstance(el, Polyline):
+        pts = [(float(p.x), float(p.y)) for p in (getattr(el, 'points', []) or [])]
+        if len(pts) < 2:
+            return (b0 - half, b1 - half, b2 + half, b3 + half)
+        min_x, min_y = (b0, b1) if has_fill else (float('inf'), float('inf'))
+        max_x, max_y = (b2, b3) if has_fill else (float('-inf'), float('-inf'))
+        for i, (px, py) in enumerate(pts):
+            if i == 0:
+                ex, ey = _stroke_cap_extent(_unit_vector(pts[1][0] - px, pts[1][1] - py), half, cap)
+            elif i == len(pts) - 1:
+                ex, ey = _stroke_cap_extent(_unit_vector(px - pts[-2][0], py - pts[-2][1]), half, cap)
+            else:
+                ex, ey = (half, half)
+            min_x, min_y = min(min_x, px - ex), min(min_y, py - ey)
+            max_x, max_y = max(max_x, px + ex), max(max_y, py + ey)
+        return (min_x, min_y, max_x, max_y)
+
+    if isinstance(el, SVGPath):
+        return _path_visual_bbox(el, half, cap, fill_bbox)
+
+    return (b0 - half, b1 - half, b2 + half, b3 + half)
+
+
 def _visual_dimensions(svg) -> Optional[tuple[float, float, float, float]]:
     """Return (total_w, total_h, max_side, min_side) including visible stroke-width."""
     min_x = min_y = float('inf')
@@ -196,17 +448,13 @@ def _visual_dimensions(svg) -> Optional[tuple[float, float, float, float]]:
     for el in svg.elements():
         if isinstance(el, SVG):
             continue
-        values = getattr(el, 'values', {}) or {}
-        sw = _has_visible_stroke(el, values)
-        if sw <= 0.0 and not _has_visible_fill(el, values):
+        eb = _element_visual_bbox(el)
+        if not eb:
             continue
-        el_bbox = el.bbox()
-        if not el_bbox:
-            continue
-        min_x = min(min_x, el_bbox[0] - sw / 2)
-        min_y = min(min_y, el_bbox[1] - sw / 2)
-        max_x = max(max_x, el_bbox[2] + sw / 2)
-        max_y = max(max_y, el_bbox[3] + sw / 2)
+        min_x = min(min_x, eb[0])
+        min_y = min(min_y, eb[1])
+        max_x = max(max_x, eb[2])
+        max_y = max(max_y, eb[3])
 
     if min_x == float('inf'):
         return None
@@ -567,12 +815,15 @@ def _sample_seg_points(seg: Any) -> list[tuple[float, float]]:
     return points if len(points) >= 2 else []
 
 
-def _collect_stroke_segments(el: Any, sw: float) -> list[tuple[list[tuple[float, float]], float]]:
-    """Collect sampled stroke polylines for one SVG element."""
-    segments: list[tuple[list[tuple[float, float]], float]] = []
+def _collect_stroke_segments(
+    el: Any, sw: float
+) -> list[tuple[list[tuple[float, float]], float, bool]]:
+    """Collect sampled stroke polylines (points, stroke_width, is_open) for one SVG element."""
+    segments: list[tuple[list[tuple[float, float]], float, bool]] = []
 
     if isinstance(el, SVGPath):
-        for sub_segs, _closed in _path_subpaths(el):
+        for sub_segs, closed in _path_subpaths(el):
+            combined: list[tuple[float, float]] = []
             for seg in sub_segs:
                 cls = seg.__class__.__name__
                 if cls == 'Move':
@@ -581,23 +832,31 @@ def _collect_stroke_segments(el: Any, sw: float) -> list[tuple[list[tuple[float,
                     if getattr(seg, 'start', None) and getattr(seg, 'end', None):
                         pts = [(float(seg.start.x), float(seg.start.y)),
                                (float(seg.end.x), float(seg.end.y))]
-                        segments.append((pts, sw))
+                        if not combined:
+                            combined.extend(pts)
+                        else:
+                            combined.extend(pts[1:])
                     continue
                 pts = _sample_seg_points(seg)
                 if pts:
-                    segments.append((pts, sw))
+                    if not combined:
+                        combined.extend(pts)
+                    else:
+                        combined.extend(pts[1:])
+            if len(combined) >= 2:
+                segments.append((combined, sw, not closed))
     elif isinstance(el, SimpleLine):
         pts = _sample_seg_points(el)
         if pts:
-            segments.append((pts, sw))
+            segments.append((pts, sw, True))
     elif isinstance(el, Polyline):
         pts = [(float(p.x), float(p.y)) for p in (getattr(el, 'points', []) or [])]
         if len(pts) >= 2:
-            segments.append((pts, sw))
+            segments.append((pts, sw, True))
     elif isinstance(el, (Circle, Ellipse, Rect, Polygon)):
         pts = _sample_seg_points(el)
         if pts:
-            segments.append((pts, sw))
+            segments.append((pts, sw, False))
 
     return segments
 
@@ -778,8 +1037,28 @@ def _rasterize_svg(svg) -> bytearray:
 
         sw = _has_visible_stroke(el, values)
         if sw > 0:
-            offsets = _raster_disk_offsets(sw / 2 * _RASTER_SCALE)
-            for points, _seg_sw in _collect_stroke_segments(el, sw):
+            cap = str(values.get('stroke-linecap', 'butt') or 'butt').strip().lower()
+            half = sw / 2.0
+            offsets = _raster_disk_offsets(half * _RASTER_SCALE)
+            for points, _seg_sw, is_open in _collect_stroke_segments(el, sw):
+                clip_butt = is_open and cap == 'butt'
+                start_plane = None
+                end_plane = None
+                total_len = 0.0
+                if clip_butt:
+                    seg_lens = [
+                        math.hypot(q[0] - p[0], q[1] - p[1])
+                        for p, q in zip(points, points[1:])
+                    ]
+                    total_len = sum(seg_lens)
+                    st = _unit_vector(points[1][0] - points[0][0], points[1][1] - points[0][1])
+                    et = _unit_vector(points[-1][0] - points[-2][0], points[-1][1] - points[-2][1])
+                    if st is not None:
+                        start_plane = (points[0][0], points[0][1], st[0], st[1])
+                    if et is not None:
+                        end_plane = (points[-1][0], points[-1][1], et[0], et[1])
+
+                arc_pos = 0.0
                 for p, q in zip(points, points[1:]):
                     ax, ay = p[0], p[1]
                     bx, by = q[0], q[1]
@@ -787,12 +1066,26 @@ def _rasterize_svg(svg) -> bytearray:
                     n = max(1, math.ceil(dist / _RASTER_SAMPLE_STEP))
                     for k in range(n + 1):
                         t = k / n
-                        x = int(round((ax + (bx - ax) * t) * _RASTER_SCALE))
-                        y = int(round((ay + (by - ay) * t) * _RASTER_SCALE))
+                        fx = ax + (bx - ax) * t
+                        fy = ay + (by - ay) * t
+                        cur_arc = arc_pos + dist * t
+                        use_start = start_plane is not None and cur_arc <= half + _RASTER_SAMPLE_STEP
+                        use_end = end_plane is not None and (total_len - cur_arc) <= half + _RASTER_SAMPLE_STEP
+                        x = int(round(fx * _RASTER_SCALE))
+                        y = int(round(fy * _RASTER_SCALE))
                         for dx, dy in offsets:
                             px, py = x + dx, y + dy
                             if 0 <= px < _RASTER_W and 0 <= py < _RASTER_W:
+                                if use_start:
+                                    sx, sy, stx, sty = start_plane
+                                    if (px / _RASTER_SCALE - sx) * stx + (py / _RASTER_SCALE - sy) * sty < 0.0:
+                                        continue
+                                if use_end:
+                                    ex, ey, etx, ety = end_plane
+                                    if (px / _RASTER_SCALE - ex) * etx + (py / _RASTER_SCALE - ey) * ety > 0.0:
+                                        continue
                                 mask[py * _RASTER_W + px] = 1
+                    arc_pos += dist
 
         if not _is_rasterizable_shape(el) or not _has_visible_fill(el, values):
             continue
@@ -834,7 +1127,7 @@ _Q04_PRIMITIVE_TOL = 0.75       # px: max(|dx|, |dy|) of a dominant primitive
 _Q04_EXCESS_TOL = 6.0           # px: offset beyond the shape's own asymmetry
 _Q04_GROSS_TOL = 14.5           # px: absolute bbox offset that is always wrong
 _Q04_SYMMETRY_NEAR = 0.3        # px: centroid~bbox; the mass justifies no shift
-_Q04_DRIFT_MIN = 0.75           # px: smaller drift is a rasterization artefact
+_Q04_DRIFT_MIN = 2.0            # px: allow subtle shifts up to 2 px
 _Q04_DRIFT_MAX = 2.5            # px: larger drift is no longer a subtle case
 _Q04_TRACK_TOL = 2.1            # px: ink center still follows its own bbox
 _Q04_TRACK_OFFSET = 4.0         # px: bbox offset no longer excused when symmetric
@@ -854,18 +1147,9 @@ class _Q04Box:
 
 
 def _q04_element_bbox(el) -> Optional[_Q04Box]:
-    """Element bbox including half of its visible stroke, in px."""
-    values = getattr(el, 'values', {}) or {}
-    sw = _has_visible_stroke(el, values)
-    if sw <= 0.0 and not _has_visible_fill(el, values):
-        return None
-    try:
-        b = el.bbox()
-    except (AttributeError, TypeError):
-        return None
-    if not b:
-        return None
-    return _Q04Box(b[0] - sw / 2, b[1] - sw / 2, b[2] + sw / 2, b[3] + sw / 2)
+    """Element visual bbox including fill and stroke-linecap geometry, in px."""
+    bbox = _element_visual_bbox(el)
+    return _Q04Box(*bbox) if bbox is not None else None
 
 
 def _q04_overall_bbox(svg) -> Optional[_Q04Box]:
