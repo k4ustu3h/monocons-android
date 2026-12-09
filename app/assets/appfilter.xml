@@ -869,6 +869,7 @@
   <item component="ComponentInfo{com.samsung.android.bixby.agent/com.samsung.android.bixby.assistanthome.AssistantHomeLauncherActivity}" drawable="bixby_voice" name="Bixby Voice" />
   <item component="ComponentInfo{com.samsung.android.bixby.agent/com.samsung.android.bixby.assistanthome.AssistantHomeMainActivity}" drawable="bixby_voice" name="Bixby Voice" />
   <item component="ComponentInfo{black.light.icons.ddt/black.light.icons.ddt.MainActivity}" drawable="black_light_icons" name="Black Light Icons" />
+  <item component="ComponentInfo{com.umutk.blackout/com.umutk.blackout.MainActivity}" drawable="blackout" name="BlackOut" />
   <item component="ComponentInfo{com.immediasemi.android.blink/com.immediasemi.blink.MainActivity}" drawable="blink_home_monitor" name="Blink Home Monitor" />
   <item component="ComponentInfo{com.immediasemi.android.blink/com.immediasemi.blink.activities.MainActivity}" drawable="blink_home_monitor" name="Blink Home Monitor" />
   <item component="ComponentInfo{com.blinkslabs.blinkist.android/com.blinkslabs.blinkist.android.ui.activities.LauncherActivity}" drawable="blinkist" name="Blinkist" />
@@ -1620,6 +1621,8 @@
   <item component="ComponentInfo{com.citymapper.app.release/com.citymapper.app.MainActivity_Goth}" drawable="citymapper" name="Citymapper" />
   <item component="ComponentInfo{org.eu.mumulhl.ciyue/org.eu.mumulhl.ciyue.MainActivity}" drawable="ciyue" name="Ciyue" />
   <item component="ComponentInfo{com.rtve.clan/com.rtve.clan.Screen.SplashScreen_}" drawable="clan" name="Clan" />
+  <item component="ComponentInfo{com.github.metacubex.clash.meta/com.github.kr328.clash.MainActivity}" drawable="clash_meta" name="Clash Meta" />
+  <item component="ComponentInfo{com.github.metacubex.clash.meta/com.github.kr328.clash.MainActivityAlias}" drawable="clash_meta" name="Clash Meta" />
   <item component="ComponentInfo{com.supercell.clashofclans/com.supercell.clashofclans.GameApp}" drawable="clash_of_clans" name="Clash Of Clans" />
   <item component="ComponentInfo{com.supercell.clashofclans/com.supercell.titan.GameApp}" drawable="clash_of_clans" name="Clash Of Clans" />
   <item component="ComponentInfo{com.supercell.clashroyale/com.supercell.clashroyale.GameApp}" drawable="clash_royale" name="Clash Royale" />
@@ -1628,6 +1631,7 @@
   <item component="ComponentInfo{com.kieronquinn.app.classicpowermenu/com.kieronquinn.app.classicpowermenu.ui.activities.MainActivity}" drawable="generic_power" name="Classic Power Menu" />
   <item component="ComponentInfo{com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity}" drawable="claude_by_anthropic" name="Claude by Anthropic" />
   <item component="ComponentInfo{tv.cleanyour.app/tv.cleanyour.app.MainActivity}" drawable="clean_your_tv" name="Clean Your TV" />
+  <item component="ComponentInfo{com.cleanbar.hider/com.cleanbar.hider.MainActivity}" drawable="cleanbar" name="CleanBar" />
   <item component="ComponentInfo{com.cleartrip.android/com.cleartrip.android.activity.common.SplashActivity}" drawable="cleartrip" name="Cleartrip" />
   <item component="ComponentInfo{com.cleartrip.android/com.cleartrip.android.common.activities.DefaultIconAlias}" drawable="cleartrip" name="Cleartrip" />
   <item component="ComponentInfo{com.cleartrip.android/com.cleartrip.android.common.activities.BBDIconAlias}" drawable="cleartrip" name="Cleartrip" />
@@ -1946,6 +1950,8 @@
   <item component="ComponentInfo{com.crunchyroll.crunchyroid/com.crunchyroll.neo.android.activity.DelegatingActivity}" drawable="crunchyroll" name="Crunchyroll" />
   <item component="ComponentInfo{com.crunchyroll.crunchyroid/com.ellation.crunchyroll.presentation.startup.StartupActivity}" drawable="crunchyroll" name="Crunchyroll" />
   <item component="ComponentInfo{com.cruzverde.co.ecommerce/cl.difarma.ecommerce.ui.MainActivity}" drawable="generic_aid" name="Cruz Verde" />
+  <item component="ComponentInfo{org.cryptomator/org.cryptomator.presentation.ui.activity.SplashActivity}" drawable="cryptomator" name="Cryptomator" />
+  <item component="ComponentInfo{org.cryptomator/org.cryptomator.presentation.ui.activity.VaultListActivity}" drawable="cryptomator" name="Cryptomator" />
   <item component="ComponentInfo{com.amazon.csapp/com.amazon.csapp.activity.CSLandingActivity}" drawable="generic_shell" name="CSAppFireTV" />
   <item component="ComponentInfo{cz.lastaapps.menza/cz.lastaapps.menza.MainActivity}" drawable="generic_silverware" name="CTU Menza" />
   <item component="ComponentInfo{air.com.RustyLake.CubeEscapeCollection/air.com.RustyLake.CubeEscapeCollection.AIRAppEntry}" drawable="cube_escape_collection" name="Cube Escape Collection" />
@@ -2054,6 +2060,7 @@
   <item component="ComponentInfo{com.google.android.apps.work.clouddpc/com.google.android.apps.work.clouddpc.ui.preprovisioning.SyncAuthActivity}" drawable="device_policy" name="Device Policy" />
   <item component="ComponentInfo{com.devolo.dlan2/com.devolo.dlan2.MainActivity}" drawable="devolo_home_network" name="Devolo Home Network" />
   <item component="ComponentInfo{io.illescasDaniel.devSnippets/io.illescasDaniel.devSnippets.MainActivity}" drawable="generic_braces" name="DevSnippets" />
+  <item component="ComponentInfo{com.rosan.dhizuku/com.rosan.dhizuku.ui.activity.SettingsActivity}" drawable="dhizuku" name="Dhizuku" />
   <item component="ComponentInfo{com.dhlparcel.nl/com.dhlparcel.MainActivity}" drawable="dhl" name="DHL" />
   <item component="ComponentInfo{com.dhl.frt.mittdhl/com.dhl.frt.mittdhl.MainActivity}" drawable="dhl" name="DHL" />
   <item component="ComponentInfo{com.dhlparcel.consumerapp/com.dhlparcel.consumerapp.MainActivity}" drawable="dhl" name="DHL eCom" />
@@ -3493,6 +3500,7 @@
   <item component="ComponentInfo{com.android.geto/com.android.geto.MainActivity}" drawable="geto" name="Geto" />
   <item component="ComponentInfo{com.android.geto/com.android.geto.activity.main.MainActivity}" drawable="geto" name="Geto" />
   <item component="ComponentInfo{eu.tsoml.graphicssettings/eu.tsoml.graphicssettings.MainActivity}" drawable="gfx_tool" name="GFX Tool" />
+  <item component="ComponentInfo{com.ghostlock.app/com.ghostlock.app.ui.MainActivity}" drawable="ghostlock" name="GhostLock" />
   <item component="ComponentInfo{com.giphy.messenger/com.giphy.messenger.app.MainActivity}" drawable="giphy" name="GIPHY" />
   <item component="ComponentInfo{com.giphy.messenger/com.giphy.messenger.app.OnboardingActivity}" drawable="giphy" name="GIPHY" />
   <item component="ComponentInfo{com.github.android/com.github.android.main.MainActivity}" drawable="github" name="GitHub" />
@@ -3827,6 +3835,7 @@
   <item component="ComponentInfo{com.alexmercerind.harmonoid/com.alexmercerind.harmonoid.MainActivity}" drawable="harmonoid" name="Harmonoid" />
   <item component="ComponentInfo{sh.haven.app/sh.haven.app.MainActivity}" drawable="haven" name="Haven" />
   <item component="ComponentInfo{app.hayase/app.hayase.MainActivity}" drawable="hayase" name="Hayase" />
+  <item component="ComponentInfo{com.hazel.android/com.hazel.android.MainActivity}" drawable="hazel" name="Hazel" />
   <item component="ComponentInfo{com.hbo.hbonow/com.hbo.go.LaunchActivity}" drawable="hbo_max" name="HBO Max" />
   <item component="ComponentInfo{com.hbo.hbonow/com.hbo.hbonow.LaunchActivity}" drawable="hbo_max" name="HBO Max" />
   <item component="ComponentInfo{com.hbo.hbonow/com.hbo.hbonow.MainActivity}" drawable="hbo_max" name="HBO Max" />
@@ -5905,6 +5914,7 @@
   <item component="ComponentInfo{com.offsec.nethunter.store/org.fdroid.fdroid.views.main.MainActivity}" drawable="nethunter_store" name="NetHunter Store" />
   <item component="ComponentInfo{cz.mroczis.netmonster/cz.mroczis.kotlin.presentation.main.MainActivity}" drawable="netmonster" name="NetMonster" />
   <item component="ComponentInfo{cz.mroczis.netmonster/cz.mroczis.comp.MainActivity}" drawable="netmonster" name="NetMonster" />
+  <item component="ComponentInfo{com.networkscanner.app/com.networkscanner.app.ui.MainActivity}" drawable="network_scanner" name="Network Scanner" />
   <item component="ComponentInfo{com.newme.mobile/com.newme.mobile.MainActivity}" drawable="newme" name="NEWME" />
   <item component="ComponentInfo{org.schabi.newpipe.debug.release0252/org.schabi.newpipe.MainActivity}" drawable="newpipe" name="NewPipe" />
   <item component="ComponentInfo{org.schabi.newpipe.morphe/org.schabi.newpipe.MainActivity}" drawable="newpipe" name="NewPipe" />
@@ -6413,6 +6423,7 @@
   <item component="ComponentInfo{com.paisabazaar/com.pb.module.RnApp.activity.RnAppActivity}" drawable="policybazaar" name="Paisabazaar" />
   <item component="ComponentInfo{com.paisabazaar/com.paisabazaar.MainActivityDefault}" drawable="policybazaar" name="Paisabazaar" />
   <item component="ComponentInfo{com.paisabazaar/com.pbNew.modules.app.ui.activity.SplashActivity}" drawable="policybazaar" name="Paisabazaar CreditScore" />
+  <item component="ComponentInfo{com.pandflix.app/com.pandflix.app.MainActivity}" drawable="pandflix" name="PandFlix" />
   <item component="ComponentInfo{com.arn.scrobble/com.arn.scrobble.main.MainActivity}" drawable="pano_scrobbler" name="Pano Scrobbler" />
   <item component="ComponentInfo{com.arn.scrobble/com.arn.scrobble.Main}" drawable="pano_scrobbler" name="Pano Scrobbler" />
   <item component="ComponentInfo{com.arn.scrobble/com.arn.scrobble.MainActivity}" drawable="pano_scrobbler" name="Pano Scrobbler" />
@@ -6758,6 +6769,7 @@
   <item component="ComponentInfo{com.picsart.studio/com.google.android.archive.ReactivateActivity}" drawable="picsart" name="Picsart" />
   <item component="ComponentInfo{io.cloudwalk.pierre/io.cloudwalk.pierre.MainActivity}" drawable="pierre" name="Pierre" />
   <item component="ComponentInfo{com.instagram.android.piko/com.instagram.android.activity.MainTabActivity}" drawable="instagram" name="Piko Instagram" />
+  <item component="ComponentInfo{com.example.piliplus/com.example.piliplus.MainActivity}" drawable="piliplus" name="PiliPlus" />
   <item component="ComponentInfo{tv.danmaku.bili/tv.danmaku.bili.MainActivity}" drawable="bilibili" name="PiliPlusX" />
   <item component="ComponentInfo{net.blumia.pineapple.lockscreen/net.blumia.pineapple.lockscreen.MainActivity}" drawable="generic_lock" name="Pineapple Lock Screen" />
   <item component="ComponentInfo{net.blumia.pineapple.lockscreen.oss/net.blumia.pineapple.lockscreen.MainActivity}" drawable="generic_lock" name="Pineapple Lock Screen" />
@@ -7465,7 +7477,9 @@
   <item component="ComponentInfo{ru.kfc.kfc_delivery/ru.kfc.kfc_delivery.MainActivity}" drawable="kfc" name="Rostic's" />
   <item component="ComponentInfo{com.pranavpandey.rotation/com.pranavpandey.rotation.activity.SplashActivity}" drawable="generic_rotation" name="Rotation" />
   <item component="ComponentInfo{org.crape.rotationcontrol/org.crape.rotationcontrol.RotationControlActivity}" drawable="generic_rotation" name="Rotation Control" />
+  <item component="ComponentInfo{de.felixnuesse.extract/ca.pkay.rcloneexplorer.Activities.MainActivity}" drawable="round_sync" name="Round Sync" />
   <item component="ComponentInfo{com.testbook.tbapp.rrbjeme/com.testbook.tbapp.android.SplashActivity}" drawable="testbook" name="RRB JE ME" />
+  <item component="ComponentInfo{com.chiller3.rsaf/com.chiller3.rsaf.settings.SettingsActivity}" drawable="rsaf" name="RSAF" />
   <item component="ComponentInfo{com.vanniktech.rssreader/com.vanniktech.rssreader.RssReaderMainActivity}" drawable="twine" name="RSS Reader" />
   <item component="ComponentInfo{com.shub39.rush/com.shub39.rush.MainActivity}" drawable="rush" name="Rush" />
   <item component="ComponentInfo{com.shub39.rush/com.shub39.rush.app.MainActivity}" drawable="rush" name="Rush" />
@@ -9168,6 +9182,7 @@
   <item component="ComponentInfo{com.Relmtech.RemotePaid/com.unified.v3.frontend.views.MainActivity}" drawable="unified_remote_full" name="Unified Remote Full" />
   <item component="ComponentInfo{de.unifilm.app/de.unifilm.app.MainActivity}" drawable="unifilm_de" name="unifilm.de" />
   <item component="ComponentInfo{br.com.odontosfera.uniodontojundiai/br.com.odontosfera.uniodontojundiai.MainActivity}" drawable="uniodonto_jundiai" name="Uniodonto Jundiaí" />
+  <item component="ComponentInfo{com.unionpay/com.unionpay.activity.UPActivityMain}" drawable="unionpay" name="UnionPay" />
   <item component="ComponentInfo{org.emunix.unipatcher/org.emunix.unipatcher.ui.activity.MainActivity}" drawable="unipatcher" name="UniPatcher" />
   <item component="ComponentInfo{com.uniqlo.ph.catalogue/com.uniqlo.ja.catalogue.view.mobile.startup.StartupActivity}" drawable="uniqlo" name="UNIQLO" />
   <item component="ComponentInfo{com.uniqlo.ph.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.DummyLauncherActivity}" drawable="uniqlo" name="UNIQLO" />
@@ -9801,6 +9816,7 @@
   <item component="ComponentInfo{com.rk.xededitor/com.rk.xededitor.ui.activities.main.MainActivity}" drawable="xed_editor" name="Xed-Editor" />
   <item component="ComponentInfo{com.rk.xededitor/com.rk.activities.main.MainActivity}" drawable="xed_editor" name="Xed-Editor" />
   <item component="ComponentInfo{cn.xender/cn.xender.ui.activity.SplashActivity}" drawable="xender" name="Xender" />
+  <item component="ComponentInfo{app.local1st.files/app.local1st.files.MainActivity}" drawable="xfiles" name="XFiles" />
   <item component="ComponentInfo{com.xfinity.digitalhome/com.xfinity.digitalhome.features.launch.splash.SplashActivity}" drawable="xfinity" name="Xfinity" />
   <item component="ComponentInfo{com.mi.earphone/com.xiaomi.fitness.login.SplashActivity}" drawable="xiaomi_earbuds" name="Xiaomi Earbuds" />
   <item component="ComponentInfo{com.xiaomi.glgm/com.mig.play.Icon3}" drawable="xiaomi_game_center" name="Xiaomi Game Center" />
@@ -9979,6 +9995,7 @@
   <item component="ComponentInfo{com.yubico.yubioath/com.yubico.yubioath.ui.main.MainActivity}" drawable="yubico_authenticator" name="Yubico Authenticator" />
   <item component="ComponentInfo{io.yuka.android/io.yuka.android.Main.RootActivity}" drawable="yuka" name="Yuka" />
   <item component="ComponentInfo{io.yuka.android/io.yuka.android.main.RootActivity}" drawable="yuka" name="Yuka" />
+  <item component="ComponentInfo{app.yuki/app.yuki.MainActivity}" drawable="yuki" name="Yuki" />
   <item component="ComponentInfo{eu.kanade.tachiyomi.y2k/eu.kanade.tachiyomi.y2k.MainActivityDefaultDummy}" drawable="yokai_y2k" name="Yōkai-Y2K" />
   <item component="ComponentInfo{de.zalando.mobile/de.zalando.mobile.ui.start.SplashActivity}" drawable="zalando" name="Zalando" />
   <item component="ComponentInfo{pl.zabka.apb2c/pl.zabka.b2c.presentation.welcome.WelcomeActivity}" drawable="zappka" name="zappka" />
@@ -10139,6 +10156,7 @@
   <item component="ComponentInfo{jp.dreambrain.adiorama/com.cognizantorderserv.kfcindiadroid.MainActivity}" drawable="kfc" name="ケンタッキーフライドチキン ~~ KFC" />
   <item component="ComponentInfo{numberplace.ohte/com.withprize.numpl.MainActivity}" drawable="generic_sudoku" name="ナンプレde懸賞 ~~ Sudoku de Sweepstakes" />
   <item component="ComponentInfo{jp.nicovideo.android/jp.nicovideo.android.StartupActivity}" drawable="niconico_video" name="ニコニコ動画 ~~ Niconico Video" />
+  <item component="ComponentInfo{com.greenpoint.android.mc10086.activity/com.mc10086.cmcc.base.StartPageActivity}" drawable="china_mobile" name="中国移动 ~~ China Mobile" />
   <item component="ComponentInfo{com.richardluo.globalIconPack/com.richardluo.globalIconPack.ui.MainActivity}" drawable="global_icon_pack" name="全局图标包 ~~ Global Icon Pack" />
   <item component="ComponentInfo{com.lemon.lv/com.vega.main.MainActivity}" drawable="capcut" name="剪映 ~~ CapCut" />
   <item component="ComponentInfo{com.lemon.lv/com.vega.launcher.precondition.PreInstallConfirmActivity}" drawable="capcut" name="剪映 ~~ CapCut" />
