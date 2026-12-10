@@ -1,18 +1,17 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T17:28:04Z",
+  "updated_at": "2026-12-10T19:00:25Z",
   "criteria": "Same as the review bot: every FAIL finding, plus REVIEW findings for Q04. Naming issues are excluded.",
   "summary": {
-    "total_icons": 2366,
-    "checked_icons": 2366,
-    "problem_icons": 162,
+    "total_icons": 2380,
+    "checked_icons": 2380,
+    "problem_icons": 155,
     "groups": {
-      "C02": 131,
+      "C02": 126,
       "C02O01": 2,
-      "C02Q04": 8,
+      "C02Q04": 7,
       "C04": 3,
       "C07": 1,
-      "C10": 1,
       "O01": 5,
       "Q04": 11
     }
@@ -174,19 +173,6 @@
       ]
     },
     {
-      "file": "attapoll.svg",
-      "group": "C02",
-      "problems": [
-        "C02"
-      ],
-      "problem_names": [
-        "Icon size"
-      ],
-      "feedback": [
-        "icon size: 154×153.8 px"
-      ]
-    },
-    {
       "file": "beatbridge.svg",
       "group": "Q04",
       "problems": [
@@ -278,6 +264,19 @@
       ]
     },
     {
+      "file": "catawiki.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×124.2 px"
+      ]
+    },
+    {
       "file": "central_power.svg",
       "group": "C02",
       "problems": [
@@ -327,19 +326,6 @@
       ],
       "feedback": [
         "icon size: 154×137.4 px"
-      ]
-    },
-    {
-      "file": "clubcard_tesco.svg",
-      "group": "C10",
-      "problems": [
-        "C10"
-      ],
-      "problem_names": [
-        "Rounded corners"
-      ],
-      "feedback": [
-        "rect: no rx"
       ]
     },
     {
@@ -431,32 +417,6 @@
       ],
       "feedback": [
         "icon size: 156.9×153.5 px"
-      ]
-    },
-    {
-      "file": "dnsnet.svg",
-      "group": "C02",
-      "problems": [
-        "C02"
-      ],
-      "problem_names": [
-        "Icon size"
-      ],
-      "feedback": [
-        "icon size: 155.6×155.3 px"
-      ]
-    },
-    {
-      "file": "domilopment_apk_extractor.svg",
-      "group": "C02",
-      "problems": [
-        "C02"
-      ],
-      "problem_names": [
-        "Icon size"
-      ],
-      "feedback": [
-        "icon size: 154×153.7 px"
       ]
     },
     {
@@ -970,22 +930,6 @@
       ],
       "feedback": [
         "icon size: 154×150.8 px"
-      ]
-    },
-    {
-      "file": "kb_plus.svg",
-      "group": "C02Q04",
-      "problems": [
-        "C02",
-        "Q04"
-      ],
-      "problem_names": [
-        "Icon size",
-        "Alignment"
-      ],
-      "feedback": [
-        "icon size: 177×177 px",
-        "alignment: needs check"
       ]
     },
     {
@@ -1882,19 +1826,6 @@
       ]
     },
     {
-      "file": "sweech.svg",
-      "group": "C02",
-      "problems": [
-        "C02"
-      ],
-      "problem_names": [
-        "Icon size"
-      ],
-      "feedback": [
-        "icon size: 154×152.8 px"
-      ]
-    },
-    {
       "file": "tachiyomi.svg",
       "group": "C02",
       "problems": [
@@ -1973,19 +1904,6 @@
       ]
     },
     {
-      "file": "trello.svg",
-      "group": "C02",
-      "problems": [
-        "C02"
-      ],
-      "problem_names": [
-        "Icon size"
-      ],
-      "feedback": [
-        "icon size: 154×153.8 px"
-      ]
-    },
-    {
       "file": "viper4android.svg",
       "group": "C02",
       "problems": [
@@ -2035,19 +1953,6 @@
       ],
       "feedback": [
         "icon size: 154×151 px"
-      ]
-    },
-    {
-      "file": "xiaomi_scanner.svg",
-      "group": "C02",
-      "problems": [
-        "C02"
-      ],
-      "problem_names": [
-        "Icon size"
-      ],
-      "feedback": [
-        "icon size: 154×152.6 px"
       ]
     },
     {
@@ -2179,6 +2084,7 @@
     "accrescent.svg": "f05b25c7e7ce3c5ef0f658fe38738bfe64026096abce405fd201036d06eb3ba4",
     "accuweather.svg": "1004101219f3547669830071bca1d3fc447bb2098b62b67265077bbd8f37e09b",
     "acode.svg": "59990e720c458f7b702d1f37dc4f12e77628178794bfb846e4a8da0cdadaa6a5",
+    "action.svg": "fe464ed696d6f846b4188ca990e2f824b3c35ffa4a13823a06cd20473e993b84",
     "activity_launcher.svg": "6dfdd34d18ee7d415df158e6a00bc6056aa8b220766bbf8dca44ae1ad4d533e8",
     "activity_manager.svg": "582fbe7b94c4dd5209106eabd8cc942bb3f765ad4b7b9bb4f5eebe57e7331bba",
     "activity_trace.svg": "9b04a6d330a070a8a709b7757cca933ac853d46f5b7ea8762f12d0158d35556c",
@@ -2187,6 +2093,7 @@
     "adaptive_theme.svg": "159f24c6765811ec2076e5b665718e32c3f5396a8c0d6b9004790a19dfddc37e",
     "adaptive_you_icons.svg": "6351013cf058dbede132766d8d88b877c186ee49d2b41511d6ecef355fa14916",
     "adaway.svg": "3e7bedb1ce05fd5adb5cd4acb0f1ebcd1da71838424d2fff3a0dc8731b6de3f5",
+    "adblock.svg": "ee8bdc21ea67a2f2a6c4d11de846aac99b7e290ea03804c23a535d5b8d5d43ce",
     "addy_io.svg": "c6fd7890cfe7b35cb15063b4c531637d5511b6be9f64d9507dc4f8f8bbc518f7",
     "adguard.svg": "7c54700ff2b0900d31219c2d9bf1c5e3c91940182b38d2489e68086883d6b01d",
     "adidas.svg": "b8193566777a2f71f79fe36a714f27fc351d7e5d2725dfde303e91e12dc59d70",
@@ -2346,6 +2253,7 @@
     "band.svg": "bb26cbec31089e6ac3bee8662614ac6c234c6df7af9192491909dce7d5c2ca0c",
     "bandcamp.svg": "a0e983e124ef8b50f22ecc8b01f1a54f77d9582fb2585fcd7ea4ca93b362caad",
     "bandlab.svg": "e4e5b51f077227be8fd3ec3c0c75a2e005b892e3ca3d3a52ba08ac26cfd9b7d5",
+    "bank_of_china.svg": "cbe00b8a371e8a4acf00278fbe2a8e166ac7139b615ce4eb54f8b96341dc9972",
     "barclays_bank.svg": "f4a9b68e2257cc6b14e5798f91a082863a48d5a839e861a2ced3c1ab938960c0",
     "basic_call_recorder.svg": "971a3f82d50ca043d397da8e7d79d68636969f906eaf7baef21e682ceccc37a4",
     "bati.svg": "0fd3ce9f8a79a001c93900ca02869528aa090c4563cdcf93c009a4009d83b4f6",
@@ -2469,8 +2377,10 @@
     "cashea.svg": "b2f41285230ae041b2508702e74ca718b345ab93f16d9af2077c8464c5b0f7e2",
     "cashiro.svg": "ab1c5690f7b7bb2715ef9dc0b1de375bf366db4d46eebe6d0857f8cde8a83d04",
     "castro.svg": "696d89d93f835650598701bd54911eba67677866f6f6a2e5d7c0eae70de82b56",
+    "catawiki.svg": "eedd40502a2c46f26b839ea911a812aced9c4fd08c2edd1ae35d55e948ed89f5",
     "cats_are_liquid_alits.svg": "0315521398df5bd05e9f6b1e60bf9d375ae6ee9092a5b1b1e613caf99309b000",
     "cats_are_liquid_apb.svg": "fc78b9d8017f5979aad7e5feb1ddd2f8d8169c55e4906ee52c6673bc63b0e42d",
+    "cebbank.svg": "f5c7545862bf390559ebc5fb3ae83277643e4839480173bdea3cabf7c95e0ddd",
     "cent.svg": "b10738943f00008c4dc89bc554a9881d68ef39a189b1220090291c01f679a457",
     "central_power.svg": "752420eb544277a90b720fa524e93816005b8a2a85fac198497c989c47fcd574",
     "cetesdirecto.svg": "a1802ea15494f8dea70c999aff6c070e2d1f3acfbb5fcc1aa081638d1b3de72f",
@@ -2484,6 +2394,8 @@
     "china_mobile.svg": "44c1d2869de719a10c9ad2eef16e12128fc5ed9b2d193aedbcb72cfc5c71d0c9",
     "chompass.svg": "c957bf44232becc2e4eb4917af0fe6ac7ed8370ea72ff017d4dd15217b727fba",
     "chrome_remote_desktop.svg": "e367ea8b49a7a324dc63557e1a3172ef22678601b180d09417733ff65989fab1",
+    "chronal.svg": "7546d1f9790e8f6bb83448060cf9ab29abf48db22e4917947048040472314f84",
+    "cib.svg": "7cac950e78af55713f960426c2786a1ea3a6085dacf0dcc537209be6c872563e",
     "cieid.svg": "db0bc2ab152a2d00266309fdd54bdadbb235efb5883effc864d70c2ee631ab97",
     "cinemex.svg": "645fd079042fb0211f9a8876148b64b501301e73e4533a834ea0dc8ea1081291",
     "cinepolis.svg": "afdf34b6a0a12ade9c5d8c6b4e28452c2050130f4c88b6ad3416c96e7461c08a",
@@ -2534,6 +2446,7 @@
     "connectbot.svg": "f053a4232b74a38549dd8ab9942f396432711aeabae700477b0668314c15370f",
     "connectlife.svg": "e9a0e5e91bf6aeab6a41de2c25aa0abe46c9acdf61a39793b227e4df46dd4b3a",
     "continuum.svg": "62cf796ab4c45638ea365b7a8cbb936fa0e659d172d1c9e11303a14e7a758595",
+    "coolapk.svg": "18c39f959cef0d14d63aa04d3a7792c7ce0851a0ff73db248de7a393cd18391b",
     "copy_sms_code.svg": "fcffa1261c6c50ed7168a4d75d0930deb47fed4412b5ab8d97a5623eaa4e3c22",
     "corona_warn.svg": "0e39a7eb8d8eb218523c4fa3985a8a8d023b871587226326258c374ab0ac6ba8",
     "coronacheck.svg": "0d6dba82052699f149ad67c24cc43c21694ae3f98a4423358eb68965611cbc44",
@@ -2726,6 +2639,7 @@
     "family_tree.svg": "e4a62b22af888060c8921ec19a817322c8a220774ebe7dda6d2b5367aaa3058e",
     "farlight_84.svg": "8491253ba547ec67466207dcb1097ee9492ef9843594adce615032ae220b5725",
     "fast.svg": "35d801814fdb2733724c27b62ab4695dae4893a01ce8c7488620cb6b312eeb04",
+    "fcitx5_for_android.svg": "43ddaea835ece50aacfdc903cc73cfd1553d6cbb3f00d797b8cac3aa884ea0f5",
     "featherline.svg": "2d657c610d4413b5a3606d2b94e5a12d69ccf965e1183b4e426223ef2cfb586e",
     "federal_bank.svg": "ad5737d6565f52a9131b21140f28eb16340f21c2180a868d35200560ea4b37b8",
     "feeder.svg": "f8846263a440763c1f7473195c5a60c7f40694ed9c3680b0dc1860fda5201856",
@@ -3159,6 +3073,7 @@
     "je_bois_local.svg": "91d553355fdba294a77fea51c1b87b6a4a57c898fca068fad83b37d3eb71d657",
     "jeevansathi.svg": "cc596d3d8c196cb552f2191409927007ec581069977ce20eab0d2ae88b3ed31a",
     "jellyfin.svg": "3082df6b83b587fcbede976db52e323fdaa54fde1eca00af0286501c565e5cbf",
+    "jiaowoban.svg": "d13555fcf71ce178830f0888c1b7c87ce35b117bc77b44df8ffbf6602f5118a9",
     "jiffy.svg": "f0378956c0c3365e758aeae28407164175e8501a052761a3a3bcf3004efa485d",
     "jiocinema.svg": "34138a1ff81de1651a49babf3a13cd6816c4c0d2614276bcf5ec50d785be09b3",
     "jiocloud.svg": "0ebf45b631dbf94e20cc3c4a331f0ddd13ea5e2bf8af70a6de485b8a5545089a",
@@ -3190,6 +3105,7 @@
     "kavana.svg": "80e61f832f86d44f6fec8c091bb44759ef978b7a03ab960d2ea4fc8bcaecb8d6",
     "kb_plus.svg": "3fcab7bdc705e61299b19fa57799982ea33d65c373bcd888d169a1feca417b0a",
     "kde_connect.svg": "0717ba201cf96e58b14fffd860667b6added7b046cb4dfcb8df4c4e014381139",
+    "keep_screen_on.svg": "f8270fbc957f2b57d7b2032dc3cb7adf43c7884e48d1d9e4d0ba6257ef35502f",
     "keepass2android.svg": "aac72842f0ba9ab26113c6f430e19d2b75f10976b4e66abfdb3f2d1c8b6c9951",
     "keepassdx.svg": "b14f427d932a42a980ab69271a98b952f64613fe48cbbd4c85e3021521fd35d2",
     "keet.svg": "2b41d89cf27559cdd8d53fb6129c0696274030a48429e2b9459c4085f19dd85a",
@@ -3543,6 +3459,7 @@
     "network_scanner.svg": "45911de0d49bae06abd616c8064d510e8a2c57c62df330a9466c2edd5d4b0b33",
     "newme.svg": "c769446507b159f6a9fcf37dcdf88ff239f0b07f4cd1c00fad5a942716da3b14",
     "newpipe.svg": "e90580b9994b1499c64e952cf70ce58f4c11a8bc25d4bd6d1e1d79107ec1d6c9",
+    "newsnook.svg": "d8fb0c85867a287974b30d4021995cf165563d4b8ef05b938f20d895f36f8fa8",
     "nexo.svg": "7c6b203a17b00521630fd367a0df532a2a9d83ba22f9ef58baa7055adc5fd7f5",
     "next_conta_digital_e_cartao.svg": "d91268a7495864a0cb6850092b1223057eea34ea0e59d362e2ab99c6cc73871a",
     "next_player.svg": "6b31ca7c0b1686c408a2de9ac237016a8eb6fdcf67632a0a3b6b9fdc9cfa4375",
@@ -3981,6 +3898,7 @@
     "score_counter_by_napps.svg": "d38713847bf34167e5ce122416e748e9a86343bad7a39a41e9033c889469062b",
     "screen_recorder.svg": "bd552751788115b8776f14fb7a174df2f7de8f32bf3637ba50ae6b34efbaf794",
     "screen_time_atharok.svg": "87628d6a16726cb3492e4bb594f483f4fba8a29f345f18ad25db7ec06c63744b",
+    "screen_translator.svg": "17e5d8f251e5c1a944f48ec6b1576a99e7047e179a23b298beaeb3f2d3f26bbb",
     "screenstream.svg": "34d03743dca2d7320f369971286258df1b027ae1334867d8d67213679a055835",
     "scrib.svg": "995523b1bc0c1a2f361e3cec3118c633aa5d18268324f0f083d66b7a2c75e75d",
     "scruff.svg": "57d907f182d95edd794cc95dc91278ec7c38dd3545f00c409a2e1ff5446a783e",
@@ -4197,6 +4115,7 @@
     "tft.svg": "9d05330da86bf8a98b6c06878cc06b96046f8733f140b7311619a0c5aa546cfc",
     "thanox.svg": "8d6d8c48f2d748edaac75b228edb40d33d0d0cfcc99242279480c442050b51ba",
     "thanox_pro.svg": "39027542173aa7fdde429ca65b12b4de3e80c2c9ae4842bd4b67b1314f5b4379",
+    "the_last_carrot.svg": "a9659545791c1d037a8c3896440ce761a9bb8075866c6a552830bc0708b8bff0",
     "the_sims.svg": "b32e214fab6f7a604bc133bc25022917520c47a8a1e68d92dd6fb2336eb3cd1d",
     "the_weather_channel.svg": "a665d70a60c7b625d7f82e388b893962408c3e3115ac76984f699e0736257e12",
     "theathletic.svg": "f67eba62d8f8d17b3e8875ec2cdb547be2de83198beb08933a5d5b4de040f734",
@@ -4525,92 +4444,80 @@
   },
   "recheck": {
     "remaining": [
-      "adobe_express.svg",
-      "alt.svg",
-      "ambient_music_mod.svg",
-      "amuse.svg",
-      "android_beta_feedback.svg",
-      "ant_radio_service.svg",
-      "any_do.svg",
-      "app_manager_fm.svg",
-      "arrows.svg",
-      "artflow.svg",
-      "asus_clock.svg",
-      "attapoll.svg",
-      "beatbridge.svg",
-      "bgram.svg",
-      "black_house.svg",
-      "booking.svg",
-      "bookmyshow.svg",
-      "boost.svg",
-      "bubble_notice.svg",
-      "central_power.svg",
-      "cieid.svg",
-      "cinepolis.svg",
-      "cinopsys.svg",
-      "clubcard_tesco.svg",
-      "coinbase.svg",
-      "compose_material_catalog.svg",
-      "crave.svg",
-      "crunchyroll.svg",
-      "cube_escape_collection.svg",
-      "desk_clock.svg",
-      "disky.svg",
-      "dnsnet.svg",
-      "domilopment_apk_extractor.svg",
-      "dominos_pizza.svg",
-      "dronedeploy.svg",
-      "duolingo_abc.svg",
-      "efootball.svg",
-      "emoticon_dictionary.svg",
-      "enel.svg",
-      "ewelink.svg",
-      "exiferaser.svg",
-      "exodus.svg",
-      "exteragram.svg",
-      "firefox_klar.svg",
-      "firefox_lockwise.svg",
-      "flashfood.svg",
-      "flo_period.svg",
-      "flud.svg",
-      "forest.svg",
-      "fossify_messages.svg",
-      "gayosso_contigo.svg",
-      "generic_book.svg",
-      "generic_email.svg",
-      "generic_photo_library.svg",
-      "kb_plus.svg",
-      "plussa_mobiilikortti.svg",
-      "simplenote.svg",
-      "siriusxm.svg",
-      "snapchat.svg",
-      "snapdrop.svg",
-      "snapenhance.svg",
-      "starbucks.svg",
-      "steam.svg",
-      "stepsapp.svg",
-      "stone_story.svg",
-      "substratum_lite.svg",
-      "sumone.svg",
-      "sweech.svg",
-      "tachiyomi.svg",
-      "talklife.svg",
-      "tapatalk_pro.svg",
-      "task_mate.svg",
-      "tasker.svg",
-      "taskmanager.svg",
-      "trello.svg",
-      "viper4android.svg",
-      "whatsapp.svg",
-      "whatsapp_business.svg",
-      "wulkanowy_dzienniczek.svg",
-      "xiaomi_scanner.svg",
-      "yandex_weather.svg",
-      "ymusic.svg",
-      "zepp_life.svg",
-      "zerotier_fix.svg",
-      "zoho_books.svg",
-      "zoho_oneauth.svg",
+      "genius.svg",
+      "geotag_video_camera.svg",
+      "github.svg",
+      "gmail.svg",
+      "google_news.svg",
+      "google_play_store.svg",
+      "google_sheets.svg",
+      "google_slides.svg",
+      "google_voice.svg",
+      "hiby_music.svg",
+      "hma_oss.svg",
+      "hyperos_services_and_feedback.svg",
+      "ibis_paint.svg",
+      "ing.svg",
+      "iptv_extreme_pro.svg",
+      "irctc.svg",
+      "itsme.svg",
+      "kashcal.svg",
+      "keepassdx.svg",
+      "kompact.svg",
+      "linkedin.svg",
+      "live_transcribe.svg",
+      "liverpool.svg",
+      "mappls.svg",
+      "memrise.svg",
+      "metrolist.svg",
+      "microsoft_edge.svg",
+      "microsoft_outlook.svg",
+      "minecraft.svg",
+      "mj_pdf.svg",
+      "ml_manager.svg",
+      "momentum.svg",
+      "morphe.svg",
+      "mpvex.svg",
+      "music_player_go.svg",
+      "musixmatch.svg",
+      "musixmatch_pro.svg",
+      "my_vodafone.svg",
+      "national_train_enquiry_system.svg",
+      "nconnect_parent.svg",
+      "niconico_video.svg",
+      "nightwave_plaza.svg",
+      "nord_android.svg",
+      "nothing_x.svg",
+      "onstream.svg",
+      "openai.svg",
+      "opera_gx.svg",
+      "otp_bank.svg",
+      "overlayer.svg",
+      "pagbank.svg",
+      "pcapdroid.svg",
+      "pipepipe.svg",
+      "plato.svg",
+      "playo.svg",
+      "podverse.svg",
+      "pokemon_go.svg",
+      "prequel.svg",
+      "proton_mail.svg",
+      "pulse.svg",
+      "qalculate.svg",
+      "qksms.svg",
+      "quickedit.svg",
+      "quora.svg",
+      "quran.svg",
+      "realme_clone_phone.svg",
+      "resume.svg",
+      "s_secure.svg",
+      "samsung_routines_plus.svg",
+      "screen_time_atharok.svg",
+      "sd_maid_2_se.svg",
+      "seekee.svg",
+      "settings_google_shortcuts_launcher.svg",
+      "shopeepay.svg",
+      "simple_keyboard.svg",
       "zoho_social.svg",
       "zoho_todo.svg"
     ]
