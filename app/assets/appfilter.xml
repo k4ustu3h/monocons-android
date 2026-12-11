@@ -163,6 +163,7 @@
   <item component="ComponentInfo{com.foxdebug.acode/com.foxdebug.acode.MainActivityIconDefault}" drawable="acode" name="Acode" />
   <item component="ComponentInfo{com.foxdebug.acodefree/com.foxdebug.acodefree.MainActivity}" drawable="acode" name="Acode" />
   <item component="ComponentInfo{com.foxdebug.acodefree/com.foxdebug.acodefree.MainActivityIconDefault}" drawable="acode" name="Acode" />
+  <item component="ComponentInfo{com.foxdebug.acode/com.foxdebug.acode.MainActivityIconPorcelain}" drawable="acode" name="Acode" />
   <item component="ComponentInfo{com.nll.cb/com.nll.cb.DefaultAlias}" drawable="generic_dialer" name="ACR Phone" />
   <item component="ComponentInfo{com.action.consumerapp/com.action.consumerapp.MainActivity}" drawable="action" name="Action" />
   <item component="ComponentInfo{de.szalkowski.activitylauncher/de.szalkowski.activitylauncher.MainActivity}" drawable="activity_launcher" name="Activity Launcher" />
@@ -855,6 +856,7 @@
   <item component="ComponentInfo{com.music.bitchord/com.music.bitchord.LauncherMonochrome}" drawable="bitchord" name="BitChord" />
   <item component="ComponentInfo{com.music.bitchord/com.music.bitchord.LauncherPixelGlass}" drawable="bitchord" name="BitChord" />
   <item component="ComponentInfo{com.music.bitchord/com.music.bitchord.LauncherGlassDark}" drawable="bitchord" name="BitChord" />
+  <item component="ComponentInfo{com.music.bitchord/com.music.bitchord.LauncherGlassLight}" drawable="bitchord" name="BitChord" />
   <item component="ComponentInfo{com.candywriter.bitlife/com.android.support.MainActivity}" drawable="bitlife" name="BitLife" />
   <item component="ComponentInfo{com.candywriter.bitlife/com.unity3d.player.UnityPlayerActivity}" drawable="bitlife" name="BitLife" />
   <item component="ComponentInfo{com.candywriter.bitlife/com.google.firebase.MessagingUnityPlayerActivity}" drawable="bitlife" name="BitLife" />
@@ -2471,6 +2473,8 @@
   <item component="ComponentInfo{iad1tya.echo.music/iad1tya.echo.music.MainActivityLegacy}" drawable="echo_music" name="Echo Music" />
   <item component="ComponentInfo{iad1tya.echo.music/iad1tya.echo.music.MainActivityAlias}" drawable="echo_music" name="Echo Music" />
   <item component="ComponentInfo{iad1tya.echo.music/iad1tya.echo.music.MainActivity}" drawable="echo_music" name="Echo Music" />
+  <item component="ComponentInfo{echo.music.iad1tya/echo.music.iad1tya.MainActivitySky}" drawable="echo_music" name="Echo Music" />
+  <item component="ComponentInfo{echo.music.iad1tya/echo.music.iad1tya.MainActivityEchoCat}" drawable="echo_music" name="Echo Music" />
   <item component="ComponentInfo{com.ecobee.athenamobile/com.ecobee.athenamobile.launcher.LauncherActivity}" drawable="ecobee" name="ecobee" />
   <item component="ComponentInfo{org.quark.dr.canapp/org.quark.dr.canapp.MainActivity}" drawable="generic_engine" name="Ecu Tweaker" />
   <item component="ComponentInfo{com.miHoYo.Yuanshen/org.yuzu.yuzu_emu.ui.main.MainActivity}" drawable="genshin_impact" name="Eden" />
@@ -2771,6 +2775,7 @@
   <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.firefox.AppCool}" drawable="firefox" name="Firefox" />
   <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.firefox.AppCuddling}" drawable="firefox" name="Firefox" />
   <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.firefox.AppMinimal}" drawable="firefox" name="Firefox" />
+  <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.firefox.AppMomo}" drawable="firefox" name="Firefox" />
   <item component="ComponentInfo{org.mozilla.firefox_beta/org.mozilla.firefox_beta.App}" drawable="firefox_beta" name="Firefox Beta" />
   <item component="ComponentInfo{org.mozilla.firefox_beta/org.mozilla.gecko.BrowserApp}" drawable="firefox_beta" name="Firefox Beta" />
   <item component="ComponentInfo{org.mozilla.firefox_beta/org.mozilla.search.SearchActivity}" drawable="firefox_beta" name="Firefox Beta" />
@@ -4368,6 +4373,7 @@
   <item component="ComponentInfo{money.jupiter/money.jupiter.MainActivityDefault}" drawable="jupiter" name="Jupiter" />
   <item component="ComponentInfo{money.jupiter/money.jupiter.MainActivityWorldCup}" drawable="jupiter" name="Jupiter" />
   <item component="ComponentInfo{money.jupiter/money.jupiter.MainActivitySalary}" drawable="jupiter" name="Jupiter" />
+  <item component="ComponentInfo{money.jupiter/money.jupiter.MainActivityNewYear}" drawable="jupiter" name="Jupiter" />
   <item component="ComponentInfo{money.jupiter/money.jupiter.MainActivityPro}" drawable="jupiter" name="Jupiter Pro" />
   <item component="ComponentInfo{com.justeat.app.dk/com.takeaway.android.activity.Splash}" drawable="just_eat" name="Just Eat" />
   <item component="ComponentInfo{com.justeat.app.ie/com.justeat.app.ui.MainActivity}" drawable="just_eat" name="Just Eat" />
@@ -4907,6 +4913,7 @@
   <item component="ComponentInfo{com.mmi.maps/com.mmi.maps.ui.activities.HomeScreenActivity}" drawable="mappls" name="Mappls" />
   <item component="ComponentInfo{ru.yandex.yandexmaps/ru.yandex.yandexmaps.MapActivity}" drawable="yandex_maps" name="Maps" />
   <item component="ComponentInfo{ru.yandex.yandexmaps/ru.yandex.yandexmaps.SplashScreen}" drawable="yandex_maps" name="Maps" />
+  <item component="ComponentInfo{com.zhiliaoapp.musically/cat.narezany.margyt.Icon22}" drawable="tiktok" name="MargyT" />
   <item component="ComponentInfo{online.hisubway.marindeck/io.kodular.shenyusoftware.MarinDeck.Screen1}" drawable="marindeck" name="MarinDeck" />
   <item component="ComponentInfo{com.scoremarks.marks/com.scoremarks.marks.ui.activities.SplashActivity}" drawable="marks" name="MARKS" />
   <item component="ComponentInfo{com.zoundindustries.marshallbt/com.zoundindustries.marshallbt.ui.activity.DeviceSettingsActivity}" drawable="marshall_multi_room" name="Marshall Bluetooth" />
@@ -5450,6 +5457,7 @@
   <item component="ComponentInfo{app.morphe.android.youtube/app.morphe.android.youtube.morphe_dark_1}" drawable="morphe" name="Morphe" />
   <item component="ComponentInfo{app.morphe.android.youtube/app.morphe.android.youtube.morphe_light_1}" drawable="morphe" name="Morphe" />
   <item component="ComponentInfo{app.morphe.android.youtube/app.morphe.android.youtube.morphe_dark_2}" drawable="morphe" name="Morphe" />
+  <item component="ComponentInfo{app.morphe.manager/app.morphe.manager.MainActivity_Dark_2_White}" drawable="morphe" name="Morphe" />
   <item component="ComponentInfo{app.morphe.android.apps.photos/com.google.android.apps.photos.home.HomeActivity}" drawable="google_photos" name="Morphe Google Photos" />
   <item component="ComponentInfo{com.morphpatches.app/com.webtoapp.ui.shell.ShellActivity}" drawable="morphe" name="Morphe Patches" />
   <item component="ComponentInfo{holecek.pavel.MorseCode/crc648bbdc909d4b41b63.MainActivity}" drawable="morse_code" name="Morse Code" />
@@ -6379,6 +6387,7 @@
   <item component="ComponentInfo{com.orion.store/com.orion.store.MainActivity}" drawable="orion_store" name="Orion Store" />
   <item component="ComponentInfo{com.orion.store/com.orion.store.IconMidnight}" drawable="orion_store" name="Orion Store" />
   <item component="ComponentInfo{com.orion.store/com.orion.store.IconMint}" drawable="orion_store" name="Orion Store" />
+  <item component="ComponentInfo{com.orion.store/com.orion.store.IconSunset}" drawable="orion_store" name="Orion Store" />
   <item component="ComponentInfo{com.redteamobile.roaming/com.redteamobile.roaming.activity.MainActivity}" drawable="oroaming" name="ORoaming" />
   <item component="ComponentInfo{com.redteamobile.roaming/com.redteamobile.roaming.MainActivity}" drawable="oroaming" name="ORoaming" />
   <item component="ComponentInfo{osl.fi.mobiili/waltti.com.mobiili.MainActivity}" drawable="osl" name="OSL" />
@@ -9552,8 +9561,6 @@
   <item component="ComponentInfo{com.zaneschepke.wireguardautotunnel/com.zaneschepke.wireguardautotunnel.ui.SplashActivity}" drawable="wg_tunnel" name="WG Tunnel" />
   <item component="ComponentInfo{com.what3words.android/com.what3words.android.ui.splash.SplashActivity}" drawable="what3words" name="what3words" />
   <item component="ComponentInfo{com.what3words.android/com.what3words.android.ui.main.MainActivity}" drawable="what3words" name="what3words" />
-  <item component="ComponentInfo{com.sathwbg.easymessager/com.sathwbg.easymessager.Icon0}" drawable="whatsapp" name="WhatsApp" />
-  <item component="ComponentInfo{com.somessenger.site/com.whatsapp.Main}" drawable="whatsapp" name="WhatsApp" />
   <item component="ComponentInfo{com.whatsapp/com.whatsapp.0}" drawable="whatsapp" name="WhatsApp" />
   <item component="ComponentInfo{com.whatsapp/com.whatsapp.1}" drawable="whatsapp" name="WhatsApp" />
   <item component="ComponentInfo{com.whatsapp/com.whatsapp.10}" drawable="whatsapp" name="WhatsApp" />
@@ -9687,6 +9694,9 @@
   <item component="ComponentInfo{com.whatsapp/com.whatsapp.AppIcon03}" drawable="whatsapp" name="WhatsApp" />
   <item component="ComponentInfo{com.whatsapp/com.whatsapp.AppIcon11}" drawable="whatsapp" name="WhatsApp" />
   <item component="ComponentInfo{com.whatsapp/com.whatsapp.AppIcon09}" drawable="whatsapp" name="WhatsApp" />
+  <item component="ComponentInfo{com.whatsapp/com.whatsapp.AppIcon14}" drawable="whatsapp" name="WhatsApp" />
+  <item component="ComponentInfo{com.sathwbg.easymessager/com.sathwbg.easymessager.Icon0}" drawable="whatsapp" name="WhatsApp" />
+  <item component="ComponentInfo{com.somessenger.site/com.whatsapp.Main}" drawable="whatsapp" name="WhatsApp" />
   <item component="ComponentInfo{com.whatsapp.w4b/com.whatsapp.Main}" drawable="whatsapp_business" name="WhatsApp Business" />
   <item component="ComponentInfo{com.vishnu.whatsappcleaner/com.vishnu.whatsappcleaner.MainActivity}" drawable="whatsappcleaner" name="WhatsAppCleaner" />
   <item component="ComponentInfo{com.gmail.anubhavdas54.whatsdeleted/com.gmail.anubhavdas54.whatsdeleted.MainActivity}" drawable="generic_trash_can" name="WhatsDeleted" />
