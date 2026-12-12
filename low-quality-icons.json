@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T19:00:25Z",
+  "updated_at": "2026-12-12T19:00:57Z",
   "criteria": "Same as the review bot: every FAIL finding, plus REVIEW findings for Q04. Naming issues are excluded.",
   "summary": {
-    "total_icons": 2380,
-    "checked_icons": 2380,
-    "problem_icons": 155,
+    "total_icons": 2400,
+    "checked_icons": 2400,
+    "problem_icons": 156,
     "groups": {
       "C02": 126,
       "C02O01": 2,
@@ -13,7 +13,7 @@
       "C04": 3,
       "C07": 1,
       "O01": 5,
-      "Q04": 11
+      "Q04": 12
     }
   },
   "icons": [
@@ -28,6 +28,19 @@
       ],
       "feedback": [
         "icon size: 154×153.9 px"
+      ]
+    },
+    {
+      "file": "alif_mobi.svg",
+      "group": "Q04",
+      "problems": [
+        "Q04"
+      ],
+      "problem_names": [
+        "Alignment"
+      ],
+      "feedback": [
+        "alignment: off"
       ]
     },
     {
@@ -2131,6 +2144,7 @@
     "aliasvault.svg": "ce4036180b90055a891c9e5a6fc3b836682f9e2bd4c195a19d930351a63fc77a",
     "alibaba_com.svg": "b8cf07b19fcc9d976c5c3c3b6f7d6ad5e9dc57e4aa44052865cc65484d03f5a2",
     "aliexpress.svg": "3582396e6cd717933398a08d80372ed2f14063c1315062305c2d1d207c860d0e",
+    "alif_mobi.svg": "fd3e24bd2f63420eefdd522cde5c11d1b4b1008b13e8b8cf3a5e9555cf596388",
     "alipay.svg": "6e94f2c8c50c8cd69066d7dd23eca4bdbd4f2a5196d166b1fe37d709a6a3509f",
     "aliucord_installer.svg": "3d291382ad5604ce7461e9afc20bcdfcc15ab0d2805f9fbab39e346d6dd2fd09",
     "allegro.svg": "a8c09669dc143271de0fa868ef0f6824ab2e0372f517a2006a32f19eabcaf86d",
@@ -2179,6 +2193,7 @@
     "apatch.svg": "86d43c629c116f035d04073478ab34cbb83ee40bcc5afe8e5037938d6f469844",
     "apkmirror_installer.svg": "58ebfcb31623decf5ac0ba9073f872fd435bca1c7fbf5ceb106de79db8891c15",
     "apkupdater.svg": "93e7f5ab0b7095ed65d11fb49c70a590d82b0ed977b375aa8a2186792833f420",
+    "aplazo.svg": "f21ab11a0e21b623cde8343b1d29f9b1fb7916a2e04ccf86f202b991afef6e0c",
     "apollo.svg": "b8733f14f0c6b1bbb4d7047771d55d5c5b9402a44ebf74e0db315ac4edff9e7d",
     "apollo_247.svg": "ea95ecab5628d2f92b165dcd5eebfc263d7eb8e6c2f744edb657abb8fbc6e504",
     "app_gallery.svg": "96de985f96878b4a5dfdbf8d4406610c2aa292e2779db00d9163ca66c6ded1ea",
@@ -2193,7 +2208,8 @@
     "applist_detector.svg": "cca8e967e986ee2734621eafe1feb50a79c03040c5a2b613c46c7344037a5080",
     "applock_pro.svg": "7ac08a8e3bc137140f08ae1abb8b875dc3440cce1edb28cab6c7ef995786ec95",
     "appsales.svg": "26143cbb99b34bd9a74c22fc071d7be071c912a31dffbf0bf0bf06d525dc1451",
-    "appsend.svg": "9961bbc8fa13df50f1e1e373396ade98e3d35aa5789657ee342e9243b18721ca",
+    "appsend.svg": "f7ce3dfbd5095ebe6276308e0df23017826b9eaee327cc06a764ed6318dac043",
+    "appteka.svg": "9961bbc8fa13df50f1e1e373396ade98e3d35aa5789657ee342e9243b18721ca",
     "appverifier.svg": "906978886561b68b764b181a15848348b8db87c720354b1a1c715a693a4ece4b",
     "aptoide.svg": "38ac6dd2c49f2df2f4c14264033ade36405b390cd926fc4cbe951e729cbc99da",
     "archivetune.svg": "4796be76b2321ca7b8ff0d54fca369771effb8b43c525b1fb36744897d153e88",
@@ -2266,6 +2282,7 @@
     "bdp.svg": "a14d4a8afaf524ecc4010861cf3d8b5ff76aa5dcaca1488a53a8c2b24cae1ea4",
     "bdv.svg": "7918604971d31cb9e223a3a41521603f96cf1060a77b0d048af26423ecdc03f7",
     "beatbridge.svg": "fde4167fa226afef710ad26335e2caf19a53ae6f459a7b70a126f30fb5288ddc",
+    "beeper.svg": "8402e4f050e35fbb37d345d3b51e54130a4c35220a4e90cbb9b4e8487713c388",
     "bell_wifi.svg": "a798a30fc769a9439ff53da8c833bec24af23653bcda9f5491edf5c02827c80f",
     "bereal.svg": "ed79fd47e47d793ba86386b8f1d0828d101874b15b75a62747c423c9b4e553b7",
     "beta_maniac.svg": "5f64b466930efc34680ae5256329828f7ce824bf416aac8d5459664255770413",
@@ -2419,6 +2436,7 @@
     "clickup.svg": "23a30308d5e341733f12a4e9e07b0b85011078c488be046a28b8eb63fe685b38",
     "clock_widget.svg": "f310a9b637c77433f3d1a03e6037ca13eeb1b1bdf542d8c574b1ba926a5bef01",
     "clone_phone.svg": "0699713be020b98dad35ddda42a81e089577ba922a77b71f16db5d7dcac62fe8",
+    "cloud_mail_ru.svg": "6cc64cdadf17d9ba4000d0796919772893ecaf8b1c1942fb101685034ce04a00",
     "cloudstream.svg": "bdf1abdc7263c67eeb6a3bdd1b2e54eccc9e6d2777f6fc4ebae1ff42eaee0028",
     "clubcard_tesco.svg": "b3901f0f2deebc0d19d689459a389dc071ef6c178304926157955af2d8ffdad5",
     "clubhouse.svg": "5b2db7473a9891cd66c364397856c365fa207fa1ef50d7d11a34383ca85b1c05",
@@ -2607,6 +2625,7 @@
     "epic_games.svg": "54d5ad9f1148a8bdfcc93dedc1b966b0c4949a6749074e94e0dc0aaf43529260",
     "episteme.svg": "c9a90e419ba17bf5139ea71a2526356b39695496ee0a19743a604c7997d547b5",
     "equalizer314.svg": "23549b4f5aadf2307fe75fde70a0d61d14f698549ff5efcc557d9eaf3af5ce95",
+    "eskhata_online.svg": "22ce252ab9399dd97ca049fa04583453ff8432171da2c13efabf2851abc36f79",
     "espeak.svg": "24c02f71c4a364c74e2374f33330a539eeb97d8302c159c57bdb75f7ddba8e51",
     "espresso_house.svg": "03c2344baef86125d16b865daa191778a0522cf16c74626171fc0807fded3cbd",
     "essentials.svg": "fcb717704ab8818c6aa32868eba10f6204ad685cef86d7c33b88e7d1aae41ec9",
@@ -2868,6 +2887,7 @@
     "glovo.svg": "571a51bebda7ae8854216053bfd31e04abfa8c0ec024af3f19e80740f2283e95",
     "glyph_composer.svg": "5c189bbd38b51cdd1ffea04b9bf6a685f772906c088dd5a6af0ba2587191e64e",
     "gmail.svg": "5a549c236fd84e209041cc541ae44c02f5b3840bb792531963841430cd5cd587",
+    "gmaps_wv.svg": "dcb741c6edc915ef4efee70c5b21301f705f75f12ecc21b56b25dfc902e44e39",
     "gogo_express.svg": "1a1b6c4176755a1cdf18f88a7f52b671f7d4423d72472717aeab148d26966289",
     "goguma.svg": "31adec3fa5f733725096302cf6d83612220e9885b707755f1cdc9036c0c7e490",
     "goibibo.svg": "a107ad347f9be8739fce4dd10dea5f424abf52f3b82816cc6a54ca0368c7bbe9",
@@ -2901,6 +2921,7 @@
     "google_journal.svg": "b002367369f2ddbd3dc557ffbc9ddaecbb960d2f3493ec40ff748f4d4a22a0fb",
     "google_keep.svg": "4840880d4dfbb461ec6eec0a392cced50d6d6ab0c0843a2c2757a891e3cb333e",
     "google_lens.svg": "1d05007d45e5ca9163584bd0a8ad21ed52911246d09b4cbc3fe355f2061b6a49",
+    "google_maps.svg": "ac55c3b39e89502cb9307e110ff7199c2bf32a1ed3ae3f5b17264ff283e1ddd1",
     "google_meet.svg": "64f085b481fedce49e2f9d7f53871406aa74f9d46e49d384d32776535a7d04b4",
     "google_news.svg": "861fd8ac67a5fcab7b61bb17b83bbcd0171fa25b0e29b593096249d5c37e1c45",
     "google_notebooklm.svg": "0380d2af5b2f08b7bf58f178a030f76d34c367e6822d4064238d36356ba749fb",
@@ -3152,6 +3173,7 @@
     "la_presse.svg": "e7ee6b95738b935b0b68527661d7e9a8a2e01899d0e739cb376630d2f5063f50",
     "labnex.svg": "c99838aeba1919d017287e76ad286390517f3aa28e92d6e5bf777e9aa313f3cf",
     "ladb.svg": "1043003c0950e7ef7947dc8e96c9574a34bd7cd2dcdd4df6f83e3a85b178c852",
+    "laklak.svg": "fed39555e47f8f9da1cdeb914a45dd0fb3d477af41c358279b25fe63b0763095",
     "last_fm.svg": "4a50241735a29e243444bd000c7c529e3c4c8ebfccda9d9aaf744fce4ee0ba0d",
     "lastpass.svg": "dc125b7a17b06c37ec22bb1b8858d13c48525968187950526621c7b0ce8169c4",
     "lawnchair.svg": "206e4f046193c6e82dc60895f66e10e0a90beb23ab317414a0e7abd82bc77ceb",
@@ -3217,11 +3239,11 @@
     "magic_earth.svg": "765babbae2bb00707b96903a1ca54ad5711d77c7480f447fb70775cf3e573c27",
     "magicpin.svg": "b3a4a295bb71a350d88fff4d375c19bbd113963f76c12b13ea8f7cc9a27a184e",
     "magisk.svg": "5d47a495eb056e757598308deca422fffb9fa4b9e7afa455e0e5a26a546a6616",
+    "mail.svg": "1a22f5eca025046307bfcc472de17fd0f90cc008038798d484b30951d8471ba4",
     "makemytrip.svg": "fec35eea2f7f0aadca035d64446358c694369bbc43a05ab507f5f07ec8f9b42b",
     "malwarebytes.svg": "a3a7c9727c6f98bca83b325c162b69c4cca15b2f0e60ed0dc0b47b5fb15763c1",
     "manus.svg": "72ab2267fc6ccae4bb2c1696c3249507ef97a251d1d1d14bc697c1235561744f",
     "mappls.svg": "2a53bd8ac9a5b7aa11bcf5f24f7208ca5456b79c396380e54a06cebd0a905014",
-    "maps.svg": "ac55c3b39e89502cb9307e110ff7199c2bf32a1ed3ae3f5b17264ff283e1ddd1",
     "marindeck.svg": "929443f9fcbfdf68f4acff164a64bf37023398a8b51ac832c7dc720ee96ef3f7",
     "marks.svg": "4f3ed375477a1cd006875312219c539ee1abc9559e1f7054f86d6bd91b47756e",
     "marshall_multi_room.svg": "99753d62513cdc29f430dd77e4c9c0eb49bdb9dbeddcfd1c1ea04849091558d8",
@@ -3626,6 +3648,7 @@
     "pcapdroid.svg": "2d09858de289fa000ea6709b7725aca7de157ab4adcd987c0bc6972e1e218be7",
     "pcloud.svg": "b801683a0a7453a570e9f36a44c9d35c22e2b7ccb1d4258d5937e9cee3a8ac30",
     "pcontacts.svg": "c30456587af007411f5ec5948c72db5f97f491b70ef5bfde8d2996e9ac914f0e",
+    "pcradio.svg": "273d0693cc34210946a691eb5c451178be804a7a73558428debfd8b52c29b028",
     "pdfgear.svg": "1ffdf209e959702524db49ac6b5225c80e637fcbe0042209b18de1e2d9f35462",
     "peacock_tv.svg": "32b2366d98028727d2fd5450d72b8265d53da57c59b2983cc313fe15cdb26050",
     "peeko.svg": "b37ddf9a1857e8dc8242e98a7869a76e64b65aa384584e8364f3179b7892ef94",
@@ -3766,6 +3789,7 @@
     "r_kantis.svg": "ca1bb9f01189ba70901c63b70d029ddb7ad8291e85013fed337ddd07ccc03200",
     "rabo_wallet.svg": "9157e7f644e6ff9320092b578ed00b71ad98f54542bf837d0d34904d9b2f6051",
     "rabobank.svg": "b176f97b10e62a89d0ccba3b007a49954a01216a79c800d6c5b268a802750972",
+    "radio_record.svg": "191f575dd13548195bd1a282c6a7e7fa764ea091f4dd1461aeb2665cc33782b6",
     "radiodroid.svg": "972751933b049757c4964ba245ad80c9be86a02680605e9f9625d5233dd69549",
     "railone.svg": "3edd8c8fa26428001b20818166f5a83c74046944b51c05749e7645a07b45a167",
     "rain.svg": "463c8771467e36570a61091c7b2eaa4f5a2f09d92ef7f25ef225b2e6b8c63b7e",
@@ -3791,6 +3815,7 @@
     "refind.svg": "082e653b5bc359a233ec6cb0179df2428bf3ca4e7ad3b6664a4e7bbb98a4aab5",
     "reflectly.svg": "36e566f2cc75455a740e96aa400a88d76d9dceb0a249b0770c177adea3b7bd58",
     "refra.svg": "6fac074c60836e1b7e50c6294aa069c86ed8bf7f38587f271fd7bf0a88ae9096",
+    "refra_gallery.svg": "19f4ebce9487d38db1d15c9b2758da172f1302721a849c5ec0db79448108d70b",
     "refract.svg": "01100897bc452e79658507278b9915f73be03e0ae2d119578aa2f2a3957b2811",
     "regions.svg": "71935b1ecd0026e6eda35853feb4a50612d76808c08e1b4fac86605354f465e9",
     "reigns.svg": "2b532bb4d0b290e648b7d422a7e01b3638867bdf13941825c97048e77ac821d1",
@@ -3993,6 +4018,7 @@
     "solid_explorer.svg": "87d1acc183a9b7703e368cb1611f5b31e6869add65ba79c6b7a1b294547ecdc5",
     "solitaire.svg": "88bbb004fd6dcc3894e9fdf85b0891efdce022910c6d0b389cffbf66daabfbd8",
     "solve_arena.svg": "d698776587c478740ecc433cc84571e5eea37d312baaadf0e738862eadadd35e",
+    "somon.svg": "82f422109f18db42e98e2d9f74526bc8cd50a846945f310287f0d385fd93ed1d",
     "songsync.svg": "a186ddd59b7c8cd5d241dbb50707aae8f3a5fdbc70cb67eefb1642da4cdec805",
     "sony_headphones_connect.svg": "162bbc7b7f313e9b1d2b1a0c083603d438e09fc22a15b96b665f0957edb194bf",
     "sony_liv.svg": "d10b5deaf84df5e362600c64b2c705795db5d7db01d15a52d63acc8d40b29b7c",
@@ -4288,6 +4314,7 @@
     "vivo.svg": "d14d7ba082130ca53306dff8dd231c4603cd1468dc1e8e54571e8e4c6973c12e",
     "vivo_com.svg": "06111f1a4b907b916460b345cc38ee175e051ebd433b6cbd8f3250df6159d44c",
     "vivo_easy.svg": "7e1d753b3c6c066f9cc68a5331fbd47986d7722801b6db2ae15df6925744862b",
+    "vk_video.svg": "b984fa647ac7e1f54b3fdb816bb57414535581e3215e07e11ea7e5b10abbca83",
     "vkontakte.svg": "82c3b8edfc1324beacabda3a7512b0520505af033c8036d32f6dcd0f298a14c0",
     "vlc.svg": "16612e9a3263d0c0ffa887b688ce8be06ab44bc13968b7121d7742f899febe83",
     "vn.svg": "fdd33c11c1bb938082729a70cfbdc1c00d36c6f524a4f639627d23e8e2067118",
@@ -4304,6 +4331,7 @@
     "walloo.svg": "91d2ea2454563fb1a2677afa812b6e301424920b9938e48270a384bdf8fff961",
     "walmart.svg": "74feec4b7f67d411e6efdacbf5c2ab08afb43f082899057789e31556fe48499b",
     "walpy.svg": "a850a7727d77e059b98af6fe6178d4cddaf08cf45f7ba5aae22926e9f79ed5d2",
+    "walt.svg": "6466da90bf88d54b3c2a7c25a9c60b5072ba328eaa6cde7bd46199285e2048a4",
     "warpinator.svg": "94e8062bdcad4b49f212a93bb8f79b6f04d9eef532a617395c6325f866a546aa",
     "warpshare.svg": "955f4536a7f8b4dccd8067a3150f6b618b8860850d5e4ef9a27fbd30d6d3fdda",
     "watchlist.svg": "d1befab93a5055e8b3d6a588fc4bdc411ce586cf68f16c015fedc5d13b26ae4f",
@@ -4318,6 +4346,7 @@
     "weawow.svg": "7dc9110789a371918c80df625be8212f06f8736fc5dac32bce31f65765b4eb55",
     "web_video_caster.svg": "349578713684ef6c3de925b6a362ab3c01db2bf70bcae9e3d8112c9479c2e5a3",
     "weblibre.svg": "be78c7d3afec44c842dff940e881751ee33241378d886a4de224d6e867bfb06e",
+    "webtoon.svg": "23c12b8746f89ac5e37058364c0d0dd1d46aae54a2fcb5f5548b98c2ec5aa7e9",
     "webui_x.svg": "1d06d77c9dcaee451360af42603383ddc8999c9f9f46129ffac8287ae75a750b",
     "wechat.svg": "2d43f082db08e2db934e713c26285f56d3ae3addfc460067966a3a77831764df",
     "weibo.svg": "5b53f707f6117a7765044b50ec117252ee4a6f76f230accd2bb0e698dce9fc0d",
@@ -4375,8 +4404,11 @@
     "xstream.svg": "b42fa03d4a7a274f488e6a00ee65dfcfcf1cf432d36a2deaa933452ed92f2b66",
     "xtra.svg": "f15a28d8471413321c1e32bce08f4ac52624ed5ef9350a2da85128dc664bb75b",
     "yahoo_mail.svg": "029e94a4c7da4074878fe22362bfbee59f31d6a10effe15ab283f8a25628c157",
+    "yandex_browser.svg": "1cc3d04641e76beb8e3e80f7ea5fbfc78825091a6567e570e8ce95dbf14b55b5",
     "yandex_mail.svg": "98e65a2f63e678bff545c9804a8c628b3d03c5f40abbe36e66ec9488a4e58123",
-    "yandex_maps.svg": "5e130244800513a714f17b7040e446db2c7b3a8cbf3785dc9e0690018498ff38",
+    "yandex_maps.svg": "990e33bfafec1a0d72ab59ebc244f29beff6136069e48e9f4d06fcce8ee8c6fc",
+    "yandex_market.svg": "57174d7e7e7c8014a3109d48f5c7264e6d1473e3629f99c264ef5dbea829be6a",
+    "yandex_music.svg": "64c4460f4efe79dd98b60dc3d7e05b3a00f2f893dfd2fdc7acc46d12d56cd6b8",
     "yandex_start.svg": "f4a5ce9b358824faf01acf4a70b050b925d7aec98c7a956e3488a0a89b640f0e",
     "yandex_weather.svg": "125b1039d89404a6baa4ade2680ce212e7be209a0b76e20c5e3e0c5990cb8288",
     "yango.svg": "8db3281b28bd674c2ab4cef16afb26c3e3df6b84832fadedcbb1457fdf797837",
@@ -4389,6 +4421,7 @@
     "yokai_y2k.svg": "81d132e965b0e30ca1a3619720627c2a51f5b9f01ed91e7ec89ab51f4e0aa760",
     "yono_lite_sbi.svg": "98b7bcb91408b901cd766ecae9eb785129a16b0aebeeb95f56949111af0aa12d",
     "yono_sbi.svg": "5feb5e5304eb730147d888b90fd5f3a7f94f4bbb08538b6e27dfe2df7e22c358",
+    "yoomoney.svg": "31e6ae43dfe0b90989ac4830f4ee4767505a209be8777352f8b4323cda0f81f5",
     "you_icons.svg": "2366f2715b09cb02e03418ddee4527502ca380fe72138aac15c1861246302ea7",
     "yousician.svg": "a145e9e75bb493a6ed8994b6bb1693432f02f205459a8f7ae7c846a3f2f71332",
     "youtube.svg": "4ffc4e293c11d36521219e602216ea11b1125ce9e191a724564775ef8e8c3df8",
@@ -4444,6 +4477,7 @@
   },
   "recheck": {
     "remaining": [
+      "alif_mobi.svg",
       "genius.svg",
       "geotag_video_camera.svg",
       "github.svg",
