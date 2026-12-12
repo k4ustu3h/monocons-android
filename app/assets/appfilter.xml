@@ -451,6 +451,8 @@
   <item component="ComponentInfo{com.apkupdater/com.apkupdater.activity.MainActivity_}" drawable="apkupdater" name="APKUpdater" />
   <item component="ComponentInfo{com.apkupdater/com.apkupdater.activity.MainActivity}" drawable="apkupdater" name="APKUpdater" />
   <item component="ComponentInfo{com.apkupdater.ci/com.apkupdater.ui.activity.MainActivity}" drawable="apkupdater" name="APKUpdater" />
+  <item component="ComponentInfo{mx.aplazo.mobile.customer/mx.aplazo.mobile.customer.MainActivity}" drawable="aplazo" name="Aplazo" />
+  <item component="ComponentInfo{mx.aplazo.mobile.customer/mx.aplazo.mobile.customer.MainActivityDefault}" drawable="aplazo" name="Aplazo" />
   <item component="ComponentInfo{org.nuclearfog.apollo/org.nuclearfog.apollo.ui.activities.HomeActivity}" drawable="apollo" name="Apollo" />
   <item component="ComponentInfo{com.apollo.patientapp/com.apollopatient.MainActivity}" drawable="apollo_247" name="Apollo 247" />
   <item component="ComponentInfo{net.west_hino.app_assist/net.west_hino.app_assist.ui.ActivityAssist}" drawable="ladb" name="App Assist" />
@@ -755,6 +757,8 @@
   <item component="ComponentInfo{com.bancodevenezuela.bdvdigital/com.gracaconsultores.bdvdigital.MainActivity}" drawable="bdv" name="BDV" />
   <item component="ComponentInfo{montafra.beam/montafra.beam.MainActivity}" drawable="montafra_beam" name="Beam" />
   <item component="ComponentInfo{com.beatbridge/com.beatbridge.MainActivity}" drawable="beatbridge" name="BeatBridge" />
+  <item component="ComponentInfo{com.beeper.android/com.beeper.chat.booper.MainActivity}" drawable="beeper" name="Beeper" />
+  <item component="ComponentInfo{com.beeper.android/com.beeper.chat.booper.MainActivity_Default}" drawable="beeper" name="Beeper" />
   <item component="ComponentInfo{com.plumewifi.plume.iguana/com.plumewifi.plume.presentation.main.MainActivity}" drawable="bell_wifi" name="Bell Wi-Fi" />
   <item component="ComponentInfo{com.plumewifi.plume.iguana/com.plume.residential.ui.main.MainActivity}" drawable="bell_wifi" name="Bell Wi-Fi" />
   <item component="ComponentInfo{com.bereal.ft/com.bereal.ft.MainActivity}" drawable="bereal" name="BeReal." />
@@ -4647,6 +4651,7 @@
   <item component="ComponentInfo{it.la7.it/com.tns.NativeScriptActivity}" drawable="la7" name="La7" />
   <item component="ComponentInfo{com.labnex.app/com.labnex.app.activities.MainActivity}" drawable="labnex" name="LabNex" />
   <item component="ComponentInfo{com.draco.ladb/com.draco.ladb.views.MainActivity}" drawable="ladb" name="LADB" />
+  <item component="ComponentInfo{tj.laklakmarket.ecommerce.app/tj.dastras.ecommerce.app.MainActivity}" drawable="laklak" name="LakLak" />
   <item component="ComponentInfo{org.larpgram.cc/org.telegram.messenger.DefaultIcon}" drawable="telegram" name="larpgram" />
   <item component="ComponentInfo{fm.last.android/fm.last.android.LastFm}" drawable="last_fm" name="Last.fm" />
   <item component="ComponentInfo{fm.last.android/fm.last.android.ui.activity.SplashScreen}" drawable="last_fm" name="Last.fm" />
@@ -4907,6 +4912,9 @@
   <item component="ComponentInfo{com.nebula.mahjongtile/com.unity3d.player.UnityPlayerActivity}" drawable="generic_mahjong" name="Mahjong Wonders" />
   <item component="ComponentInfo{foundation.e.mail/com.fsck.k9.activity.MessageList}" drawable="generic_email" name="Mail" />
   <item component="ComponentInfo{foundation.e.mail/foundation.e.mail.activity.Accounts}" drawable="generic_email" name="Mail" />
+  <item component="ComponentInfo{ru.mail.mailapp/ru.mail.gamification.alias.RebrandingLauncherAlias}" drawable="mail" name="Mail" />
+  <item component="ComponentInfo{ru.mail.mailapp/ru.mail.mailapp.SplashScreenActivity}" drawable="mail" name="Mail" />
+  <item component="ComponentInfo{ru.mail.mailapp/ru.mail.gamification.alias.MailLauncherAlias}" drawable="mail" name="Mail" />
   <item component="ComponentInfo{com.makemytrip/com.mmt.travel.app.home.ui.SplashActivity}" drawable="makemytrip" name="MakeMyTrip" />
   <item component="ComponentInfo{com.makemytrip/com.mmt.travel.app.home.ui.SplashActivityPrimary}" drawable="makemytrip" name="MakeMyTrip" />
   <item component="ComponentInfo{org.malwarebytes.antimalware/org.malwarebytes.antimalware.ui.MainActivity}" drawable="malwarebytes" name="Malwarebytes" />
@@ -6502,6 +6510,8 @@
   <item component="ComponentInfo{com.pcapdroid.mitm/com.pcapdroid.mitm.MainActivity}" drawable="pcapdroid" name="PCAPdroid" />
   <item component="ComponentInfo{com.pcloud.pcloud/com.pcloud.screens.Main}" drawable="pcloud" name="pCloud" />
   <item component="ComponentInfo{io.pcontacts.app/io.pcontacts.app.MainActivity}" drawable="pcontacts" name="pcontacts" />
+  <item component="ComponentInfo{com.maxxt.pcradio/com.maxxt.pcradio.SplashActivity}" drawable="pcradio" name="PCRADIO" />
+  <item component="ComponentInfo{com.maxxt.pcradio/com.maxxt.pcradio.MainActivity}" drawable="pcradio" name="PCRADIO" />
   <item component="ComponentInfo{com.vayunmathur.pdf/com.vayunmathur.pdf.MainActivity}" drawable="generic_pdf_square" name="PDF" />
   <item component="ComponentInfo{com.pdfconvertonline.pdfconvert/com.pdfconvertonline.pdfconvert.MainActivityNew}" drawable="generic_pdf_square" name="PDF Converter" />
   <item component="ComponentInfo{com.lonelycatgames.pdf.viewer/com.pdf_reader.ui.SplashActivity}" drawable="generic_pdf_square" name="PDF Document" />
@@ -7286,6 +7296,7 @@
   <item component="ComponentInfo{com.radio.fmradio/com.radio.fmradio.activities.SplashActivity}" drawable="generic_fm_radio" name="Radio FM - Podcast App" />
   <item component="ComponentInfo{com.radio.fmradio/com.radio.fmradio.InitFM}" drawable="generic_fm_radio" name="Radio FM - Podcast App" />
   <item component="ComponentInfo{com.radio.fmradio/com.radio.fmradio.RadioFM}" drawable="generic_fm_radio" name="Radio FM - Podcast App" />
+  <item component="ComponentInfo{com.infoshell.recradio/com.infoshell.recradio.activity.splash.SplashActivity}" drawable="radio_record" name="Radio Record" />
   <item component="ComponentInfo{pl.radioyanosik.radio/pl.radioyanosik.radio.MainActivity}" drawable="generic_player" name="Radio Yanosik" />
   <item component="ComponentInfo{net.programmierecke.radiodroid2/net.programmierecke.radiodroid2.ActivityMain}" drawable="radiodroid" name="RadioDroid" />
   <item component="ComponentInfo{com.atf.radiogalaxy/com.atf.radiogalaxy.main.MainActivity}" drawable="generic_fm_radio" name="RadioG" />
@@ -9456,6 +9467,7 @@
   <item component="ComponentInfo{com.vkontakte.android/com.vkontakte.android.MainActivity}" drawable="vkontakte" name="VK" />
   <item component="ComponentInfo{com.vkontakte.android/com.vkontakte.android.SplashActivity}" drawable="vkontakte" name="VK" />
   <item component="ComponentInfo{com.vkontakte.android/com.vkontakte.android.Standart}" drawable="vkontakte" name="VK" />
+  <item component="ComponentInfo{com.vk.vkvideo/com.vk.video.screens.main.MainActivity}" drawable="vk_video" name="VK Видео ~~ VK Video" />
   <item component="ComponentInfo{org.videolan.vlc/.StartActivity}" drawable="vlc" name="VLC" />
   <item component="ComponentInfo{org.videolan.vlc/org.videolan.vlc.gui.MainActivity}" drawable="vlc" name="VLC" />
   <item component="ComponentInfo{org.videolan.vlc/org.videolan.vlc.gui.SendCrashActivity}" drawable="vlc" name="VLC" />
@@ -9514,6 +9526,7 @@
   <item component="ComponentInfo{com.feresr.walpy/com.feresr.walpy.ui.MainActivity}" drawable="walpy" name="Walpy" />
   <item component="ComponentInfo{com.feresr.walpy/com.feresr.walpy.welcome.WelcomeActivity}" drawable="walpy" name="Walpy" />
   <item component="ComponentInfo{com.feresr.walpy/com.feresr.wallpapers.SplashActivity}" drawable="walpy" name="Walpy" />
+  <item component="ComponentInfo{io.walt.app/team.top.walletwrapper.MainActivity}" drawable="walt" name="Walt" />
   <item component="ComponentInfo{slowscript.warpinator/slowscript.warpinator.MainActivity}" drawable="warpinator" name="Warpinator" />
   <item component="ComponentInfo{com.moseoridev.warpshare/org.mokee.warpshare.MainActivity}" drawable="warpshare" name="WarpShare" />
   <item component="ComponentInfo{org.chromium.webapk.ad4271d7c3be25acb_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity}" drawable="watchlist" name="watchlist" />
@@ -9554,6 +9567,8 @@
   <item component="ComponentInfo{com.instantbits.cast.webvideo/com.instantbits.cast.webvideo.SplashActivity}" drawable="web_video_caster" name="Web Video Caster" />
   <item component="ComponentInfo{com.qamar.ide.web/com.alif.app.AppActivity}" drawable="generic_braces" name="WebCode" />
   <item component="ComponentInfo{eu.weblibre.gecko/eu.weblibre.gecko.MainActivity}" drawable="weblibre" name="WebLibre" />
+  <item component="ComponentInfo{com.naver.linewebtoon/com.google.android.archive.ReactivateActivity}" drawable="webtoon" name="WEBTOON" />
+  <item component="ComponentInfo{com.naver.linewebtoon/com.naver.linewebtoon.splash.SplashActivity}" drawable="webtoon" name="WEBTOON" />
   <item component="ComponentInfo{com.dergoogler.mmrl.wx/com.dergoogler.mmrl.wx.ui.activity.CrashHandlerActivity}" drawable="webui_x" name="WebUI X" />
   <item component="ComponentInfo{com.dergoogler.mmrl.wx/com.dergoogler.mmrl.wx.ui.activity.MainActivity}" drawable="webui_x" name="WebUI X" />
   <item component="ComponentInfo{com.tencent.mm/com.tencent.mm.ui.LauncherUI}" drawable="wechat" name="WeChat" />
@@ -10146,6 +10161,7 @@
   <item component="ComponentInfo{pl.zabka.apb2c/pl.zabka.app.ui.ZappkaActivityTriki}" drawable="zappka" name="żappka" />
   <item component="ComponentInfo{it.mirko.beta/it.mirko.beta.onboarding.OnboardingActivity}" drawable="beta_maniac" name="β-Maniac" />
   <item component="ComponentInfo{ru.apteka/ru.apteka.androidApp.MainActivity}" drawable="generic_aid" name="Аптека.RU ~~ Apteka.RU" />
+  <item component="ComponentInfo{com.vk.vkvideo/com.google.android.archive.ReactivateActivity}" drawable="vk_video" name="ВК Видео ~~ VK Video" />
   <item component="ComponentInfo{com.vkontakte.android/com.vk.android.launcher.icons.IconAlias.EventIcon7}" drawable="vkontakte" name="ВКонтакте ~~ VK" />
   <item component="ComponentInfo{com.vkontakte.android/com.vk.android.launcher.icons.IconAlias.EventIcon3}" drawable="vkontakte" name="ВКонтакте ~~ VK" />
   <item component="ComponentInfo{com.vkontakte.android/com.vk.android.launcher.icons.IconAlias.StaticIcon3}" drawable="vkontakte" name="ВКонтакте ~~ VK" />
@@ -10155,14 +10171,29 @@
   <item component="ComponentInfo{ru.megamarket.marketplace/ru.goods.marketplace.SingleActivity}" drawable="megamarket" name="Мегамаркет ~~ Megamarket" />
   <item component="ComponentInfo{ru.goods.marketplace/ru.goods.marketplace.SingleActivity}" drawable="megamarket" name="Мегамаркет ~~ Megamarket" />
   <item component="ComponentInfo{ru.involta.metro/metro.involta.ru.metro.ui.SplashActivity}" drawable="metro_map_moscow" name="Метро Москвы ~~ Moscow Metro" />
+  <item component="ComponentInfo{ru.mail.cloud/ru.mail.cloud.ui.views.MainActivity}" drawable="cloud_mail_ru" name="Облако Mail.Ru ~~ Cloud Mail.Ru" />
+  <item component="ComponentInfo{ru.mail.cloud/ru.mail.cloud.ui.settingsRedesign.changeIcon.iconAlias.ClassicIcon}" drawable="cloud_mail_ru" name="Облако Mail.Ru ~~ Cloud Mail.Ru" />
+  <item component="ComponentInfo{ru.mail.cloud/ru.mail.cloud.ui.settingsRedesign.changeIcon.iconAlias.BlackIcon}" drawable="cloud_mail_ru" name="Облако Mail.Ru ~~ Cloud Mail.Ru" />
   <item component="ComponentInfo{ua.gov.reserveplus/ua.gov.reserveplus.MainActivity}" drawable="reserve_plus" name="Резерв+ ~~ Reserve+" />
   <item component="ComponentInfo{com.rstgames.checkers/com.rstgames.base.Plugin}" drawable="generic_checkers" name="Сheckers" />
   <item component="ComponentInfo{mindware.minegamespro/mindware.minegamespro.main}" drawable="generic_minesweeper" name="Сапёр ~~ Minesweeper" />
   <item component="ComponentInfo{ru.sberbankmobile/ru.sberbank.mobile.auth.presentation.splash.SplashActivity}" drawable="sber" name="СберБанк ~~ Sberbank" />
   <item component="ComponentInfo{ru.sberbankmobile/ru.sberbankmobile.section.authorization.AuthorizationActivity}" drawable="sber" name="СберБанк ~~ Sberbank" />
   <item component="ComponentInfo{ru.sberbankmobile/ru.sberbankmobile.SplashActivity}" drawable="sber" name="СберБанк ~~ Sberbank" />
+  <item component="ComponentInfo{com.eskhata.online/com.eskhata.online.auth.authentication.view.activity.HelloActivity}" drawable="eskhata_online" name="Эсхата Онлайн ~~ Eskhata Online" />
+  <item component="ComponentInfo{ru.yoo.money/ru.yoo.money.entryPoint.presentation.EntryPointActivity}" drawable="yoomoney" name="ЮMoney ~~ YooMoney" />
+  <item component="ComponentInfo{ru.yoo.money/ru.yoo.money.view.EntryPointActivity}" drawable="yoomoney" name="ЮMoney ~~ YooMoney" />
+  <item component="ComponentInfo{com.yandex.browser/com.yandex.browser.YandexBrowserActivity}" drawable="yandex_browser" name="Яндекс Браузер ~~ Yandex Browser" />
   <item component="ComponentInfo{ru.yandex.yandexmaps/ru.yandex.yandexmaps.MapActivity}" drawable="yandex_maps" name="Яндекс Карты ~~ Yandex Maps" />
   <item component="ComponentInfo{ru.yandex.yandexmaps/ru.yandex.yandexmaps.SplashScreen}" drawable="yandex_maps" name="Яндекс Карты ~~ Yandex Maps" />
+  <item component="ComponentInfo{ru.beru.android/ru.yandex.market.ui.splash.MarketSplashActivity}" drawable="yandex_market" name="Яндекс Маркет ~~ Yandex Market" />
+  <item component="ComponentInfo{ru.beru.android/ru.yandex.market.ui.splash.SplashActivity}" drawable="yandex_market" name="Яндекс Маркет ~~ Yandex Market" />
+  <item component="ComponentInfo{ru.yandex.music/ru.yandex.music.main.RebrandingScreenActivityAlias}" drawable="yandex_music" name="Яндекс Музыка ~~ Yandex Music" />
+  <item component="ComponentInfo{ru.yandex.music/ru.yandex.music.main.MainScreenActivityAlias}" drawable="yandex_music" name="Яндекс Музыка ~~ Yandex Music" />
+  <item component="ComponentInfo{ru.yandex.music/ru.yandex.music.main.MainScreenActivity}" drawable="yandex_music" name="Яндекс Музыка ~~ Yandex Music" />
+  <item component="ComponentInfo{ru.yandex.music/ru.yandex.music.main.SplashActivity}" drawable="yandex_music" name="Яндекс Музыка ~~ Yandex Music" />
+  <item component="ComponentInfo{ru.yandex.music/ru.yandex.music.ui.EntryPointActivity}" drawable="yandex_music" name="Яндекс Музыка ~~ Yandex Music" />
+  <item component="ComponentInfo{ru.yandex.music/ru.yandex.music.ui.MainScreenActivity}" drawable="yandex_music" name="Яндекс Музыка ~~ Yandex Music" />
   <item component="ComponentInfo{ru.yandex.weatherplugin/ru.yandex.weatherplugin.ui.activity.SplashActivity}" drawable="yandex_weather" name="Яндекс Погода ~~ Yandex Weather" />
   <item component="ComponentInfo{ru.yandex.weatherplugin/ru.yandex.weatherplugin.ui.common.activity.SplashActivity}" drawable="yandex_weather" name="Яндекс Погода ~~ Yandex Weather" />
   <item component="ComponentInfo{ru.yandex.weatherplugin/ru.yandex.weatherplugin.ui.activity.SplashActivity.Main}" drawable="yandex_weather" name="Яндекс Погода ~~ Yandex Weather" />
