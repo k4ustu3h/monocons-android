@@ -175,6 +175,7 @@
   <item component="ComponentInfo{com.activitytrace/com.activitytrace.MainActivity}" drawable="activity_trace" name="Activity Trace" />
   <item component="ComponentInfo{wit.android.bcpBankingApp.activoBank/wit.android.bcpBankingApp.ui.activities.SplashScreenActivity}" drawable="activobank" name="ActivoBank" />
   <item component="ComponentInfo{wit.android.bcpBankingApp.activoBank/wit.android.bcpBankingApp.ui.activities.SlidingMenusActivity}" drawable="activobank" name="ActivoBank" />
+  <item component="ComponentInfo{ch.abertschi.adfree/ch.abertschi.adfree.view.MainActivity}" drawable="ad_free" name="ad-free" />
   <item component="ComponentInfo{bluepie.ad_silence/bluepie.ad_silence.AdSilenceActivity}" drawable="ad_silence" name="Ad-silence" />
   <item component="ComponentInfo{dev.lexip.hecate/dev.lexip.hecate.ui.MainActivity}" drawable="adaptive_theme" name="Adaptive Theme" />
   <item component="ComponentInfo{com.jndapp.adaptive.material.you.iconpack/com.jndapp.adaptive.material.you.iconpack.MainActivity}" drawable="adaptive_you_icons" name="Adaptive You Icons" />
@@ -403,6 +404,7 @@
   <item component="ComponentInfo{com.github.digitallyrefined.androidipcamera/com.github.digitallyrefined.androidipcamera.activities.MainActivity}" drawable="android_ip_camera" name="Android IP Camera" />
   <item component="ComponentInfo{com.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.framework.core.LauncherActivity}" drawable="generic_keyboard" name="Android Keyboard (AOSP)" />
   <item component="ComponentInfo{com.android.inputmethod.latin/com.android.inputmethod.latin.setup.SetupActivity}" drawable="generic_keyboard" name="Android Keyboard (AOSP)" />
+  <item component="ComponentInfo{io.github.androidmonitor/io.github.androidmonitor.MainActivity}" drawable="android_monitor" name="Android Monitor" />
   <item component="ComponentInfo{com.frandro.quicksettings/com.common.ad.cmp.CmpMainActivity}" drawable="settings" name="Android Quick Settings" />
   <item component="ComponentInfo{com.google.android.tv.remote/com.google.android.tv.remote.RemoteActivity}" drawable="android_tv_remote_service" name="Android TV Remote Service" />
   <item component="ComponentInfo{com.github.mueller_ma.viewandroidversion/com.github.mueller_ma.viewandroidversion.MainActivity}" drawable="generic_shell" name="Android version" />
@@ -569,6 +571,7 @@
   <item component="ComponentInfo{com.sirnic.atomas/org.cocos2dx.cpp.AppActivity}" drawable="atomas" name="Atomas" />
   <item component="ComponentInfo{com.jlindemann.science/com.jlindemann.science.activities.MainActivity}" drawable="atomic" name="Atomic" />
   <item component="ComponentInfo{com.jlindemann.science/com.jlindemann.science.activities.SplashActivity}" drawable="atomic" name="Atomic" />
+  <item component="ComponentInfo{app.atrium/app.atrium.MainActivity}" drawable="atrium" name="Atrium" />
   <item component="ComponentInfo{com.requapp.requ/com.requapp.requ.SurveysActivity}" drawable="attapoll" name="AttaPoll" />
   <item component="ComponentInfo{com.requapp.requ/com.requapp.requ.features.splash.SplashActivity}" drawable="attapoll" name="AttaPoll" />
   <item component="ComponentInfo{com.requapp.requ/com.requapp.requ.launcher.LauncherActivity}" drawable="attapoll" name="AttaPoll" />
@@ -865,6 +868,8 @@
   <item component="ComponentInfo{com.music.bitchord/com.music.bitchord.LauncherPixelGlass}" drawable="bitchord" name="BitChord" />
   <item component="ComponentInfo{com.music.bitchord/com.music.bitchord.LauncherGlassDark}" drawable="bitchord" name="BitChord" />
   <item component="ComponentInfo{com.music.bitchord/com.music.bitchord.LauncherGlassLight}" drawable="bitchord" name="BitChord" />
+  <item component="ComponentInfo{de.schildbach.wallet/wallet.ui.WalletActivity}" drawable="bitcoin_wallet" name="Bitcoin" />
+  <item component="ComponentInfo{de.schildbach.wallet/de.schildbach.wallet.WalletActivity}" drawable="bitcoin_wallet" name="Bitcoin Wallet" />
   <item component="ComponentInfo{com.candywriter.bitlife/com.android.support.MainActivity}" drawable="bitlife" name="BitLife" />
   <item component="ComponentInfo{com.candywriter.bitlife/com.unity3d.player.UnityPlayerActivity}" drawable="bitlife" name="BitLife" />
   <item component="ComponentInfo{com.candywriter.bitlife/com.google.firebase.MessagingUnityPlayerActivity}" drawable="bitlife" name="BitLife" />
@@ -1172,6 +1177,7 @@
   <item component="ComponentInfo{com.hackerapps.c2k/com.hackerapps.c2k.ui.MainActivity}" drawable="c2k" name="C2K" />
   <item component="ComponentInfo{pl.creditagricole.nmobi/pl.creditagricole.nmobi.MainActivity}" drawable="credit_agricole" name="CA24" />
   <item component="ComponentInfo{ca.caa.coremobileapp/ca.ab.ama.mobileflutterpoc.MainActivity}" drawable="caa_mobile" name="CAA Mobile" />
+  <item component="ComponentInfo{com.hifnawy.caffeinate/com.hifnawy.caffeinate.view.MainActivity}" drawable="caffeinate" name="Caffeinate" />
   <item component="ComponentInfo{br.com.gabba.Caixa/br.com.gabba.Caixa.presentation.SplashActivity}" drawable="caixa" name="CAIXA" />
   <item component="ComponentInfo{br.com.gabba.Caixa/br.com.gabba.Caixa.SplashActivity}" drawable="caixa" name="CAIXA" />
   <item component="ComponentInfo{br.com.gabba.Caixa/br.n3oGO4.g8WUn8.tsSIb4.ui.fPyyF0.xB4QS8}" drawable="caixa" name="CAIXA" />
@@ -1467,6 +1473,7 @@
   <item component="ComponentInfo{com.softwinner.camera/com.softwinner.camera.CameraLauncher}" drawable="generic_camera" name="Camera" />
   <item component="ComponentInfo{com.appmosaic.camerawatch/com.appmosaic.camerawatch.cameraxbasic.MainActivity}" drawable="generic_camera" name="CameraWatch" />
   <item component="ComponentInfo{dev.zwander.cameraxinfo/dev.zwander.cameraxinfo.MainActivity}" drawable="camerax_info" name="CameraX Info" />
+  <item component="ComponentInfo{com.one37view.camescape/com.one37view.camescape.MainActivity}" drawable="camescape" name="CamEscape" />
   <item component="ComponentInfo{com.intsig.camscanner/com.intsig.camscanner.launcher.WelcomeDefaultActivity}" drawable="camscanner" name="CamScanner" />
   <item component="ComponentInfo{com.intsig.camscanner/com.intsig.camscanner.launcher.WelcomePremiumActivity}" drawable="camscanner" name="CamScanner" />
   <item component="ComponentInfo{com.intsig.camscanner/com.intsig.camscanner.MainMenuActivity}" drawable="camscanner" name="CamScanner" />
@@ -1595,6 +1602,9 @@
   <item component="ComponentInfo{com.metallic.chiaki/com.metallic.chiaki.main.MainActivity}" drawable="chiaki" name="Chiaki" />
   <item component="ComponentInfo{com.onedebit.chime/com.onedebit.chime.MainActivity}" drawable="chime" name="Chime" />
   <item component="ComponentInfo{com.onedebit.chime/com.zoontek.rnbootsplash.RNBootSplashActivity}" drawable="chime" name="Chime" />
+  <item component="ComponentInfo{com.sosauce.cutemusic/com.sosauce.chocola.presentation.MainActivity}" drawable="chocola" name="Chocola" />
+  <item component="ComponentInfo{com.sosauce.cutemusic/com.sosauce.chocola.core.MainActivity}" drawable="chocola" name="Chocola" />
+  <item component="ComponentInfo{com.sosauce.cutemusic/com.sosauce.chocola.app.MainActivity}" drawable="chocola" name="Chocola" />
   <item component="ComponentInfo{com.chollometro/com.pepper.apps.android.presentation.MainActivity}" drawable="pepper" name="Chollometro" />
   <item component="ComponentInfo{com.chollometro/com.pepper.apps.android.presentation.MainActivityDarkIcon}" drawable="pepper" name="Chollometro" />
   <item component="ComponentInfo{com.chollometro/com.pepper.apps.android.presentation.MainActivityLightIcon}" drawable="pepper" name="Chollometro" />
@@ -1979,6 +1989,8 @@
   <item component="ComponentInfo{com.imaginecurve.curve.prd/com.imaginecurve.curve.main.MainActivity}" drawable="curve" name="Curve" />
   <item component="ComponentInfo{com.imaginecurve.curve.prd/com.curve.startup.launch.LaunchActivity}" drawable="curve" name="Curve" />
   <item component="ComponentInfo{com.imaginecurve.curve.prd/com.curve.main.MainActivity}" drawable="curve" name="Curve" />
+  <item component="ComponentInfo{com.sosauce.cutemusic/com.sosauce.cutemusic.main.MainActivity}" drawable="chocola" name="CuteMusic" />
+  <item component="ComponentInfo{com.sosauce.cutemusic/com.sosauce.cutemusic.presentation.MainActivity}" drawable="chocola" name="CuteMusic" />
   <item component="ComponentInfo{com.cxinventor.file.explorer/com.alphainventor.filemanager.activity.MainActivity}" drawable="cx_file_explorer" name="Cx File Explorer" />
   <item component="ComponentInfo{com.cyletix.cyime/com.kingzcheung.xime.launcher.IconOriginal}" drawable="cyime" name="CyIME" />
   <item component="ComponentInfo{com.cymath.cymath/com.cymath.cymath.MainActivity}" drawable="cymath" name="Cymath" />
@@ -2010,6 +2022,7 @@
   <item component="ComponentInfo{at.bitfire.davdroid/at.bitfire.davdroid.MainActivity}" drawable="davx5" name="DAVx5" />
   <item component="ComponentInfo{at.bitfire.davdroid/at.bitfire.davdroid.ui.AccountsActivity}" drawable="davx5" name="DAVx5" />
   <item component="ComponentInfo{at.bitfire.davdroid/at.bitfire.davdroid.ui.MainActivity}" drawable="davx5" name="DAVx5" />
+  <item component="ComponentInfo{com.joebywan.daybook/com.joebywan.daybook.MainActivity}" drawable="daybook" name="Daybook" />
   <item component="ComponentInfo{de.hafas.android.db/de.bahn.dbtickets.ui.DBNavLauncherActivity}" drawable="db_navigator" name="DB Navigator" />
   <item component="ComponentInfo{de.hafas.android.db/de.hafas.j2me.Hafas}" drawable="db_navigator" name="DB Navigator" />
   <item component="ComponentInfo{de.hafas.android.db/de.hafas.main.HafasApp}" drawable="db_navigator" name="DB Navigator" />
@@ -2208,6 +2221,7 @@
   <item component="ComponentInfo{word.office.docxviewer.document.docx.reader/word.office.docxviewer.document.docx.reader.ui.WelcomeAct}" drawable="google_docs" name="Docx Reader" />
   <item component="ComponentInfo{com.skydot.docxreader.docx.docxviewer.document.doc.office.viewer.reader.word/com.skydot.docxreader.ui.ActivityMain}" drawable="google_docs" name="Docx Reader" />
   <item component="ComponentInfo{com.skydot.docxreader.docx.docxviewer.document.doc.office.viewer.reader.word/com.zipoapps.premiumhelper.ui.splash.PHSplashActivity}" drawable="google_docs" name="Docx Reader" />
+  <item component="ComponentInfo{org.production.edofe/org.production.edofe.MainActivity}" drawable="dofe" name="DofE" />
   <item component="ComponentInfo{com.candywriter.doglife/com.unity3d.player.UnityPlayerActivity}" drawable="doglife" name="DogLife" />
   <item component="ComponentInfo{app.dogo.com.dogo_android/app.dogo.com.dogo_android.splashscreen.SplashActivity}" drawable="dogo" name="Dogo" />
   <item component="ComponentInfo{com.eniyihekim/com.eniyihekim.MainActivity}" drawable="doctoralia" name="DoktorTakvimi" />
@@ -3500,6 +3514,7 @@
   <item component="ComponentInfo{com.miHoYo.GI.samsung/com.miHoYo.GetMobileInfo.MainActivity}" drawable="genshin_impact" name="Genshin Impact" />
   <item component="ComponentInfo{page.ooooo.geoshare/page.ooooo.geoshare.MainActivity}" drawable="geo_share" name="Geo Share" />
   <item component="ComponentInfo{org.geogebra.android/org.geogebra.android.android.activity.SplashScreenActivity}" drawable="graphing_calc" name="GeoGebra Graphing Calculator" />
+  <item component="ComponentInfo{com.k2040.geojoystick/com.k2040.geojoystick.MainActivity}" drawable="geojoystick" name="GeoJoystick" />
   <item component="ComponentInfo{wangdaye.com.geometricweather/wangdaye.com.geometricweather.main.MainActivity}" drawable="geometric_weather" name="Geometric Weather" />
   <item component="ComponentInfo{wangdaye.com.geometricweather/wangdaye.com.geometricweather.ui.activity.main.MainActivity}" drawable="geometric_weather" name="Geometric Weather" />
   <item component="ComponentInfo{wangdaye.com.geometricweather/wangdaye.com.geometricweather.ui.activity.MainActivity}" drawable="geometric_weather" name="Geometric Weather" />
@@ -3527,6 +3542,7 @@
   <item component="ComponentInfo{com.github.android/com.github.android.main.MainActivity}" drawable="github" name="GitHub" />
   <item component="ComponentInfo{com.github.android/com.github.android.activities.MainActivity}" drawable="github" name="GitHub" />
   <item component="ComponentInfo{zed.rainxch.githubstore/zed.rainxch.githubstore.MainActivity}" drawable="github_store" name="GitHub Store" />
+  <item component="ComponentInfo{org.mian.gitnex/org.mian.gitnex.activities.MainActivity}" drawable="gitnex" name="GitNex" />
   <item component="ComponentInfo{com.gkb.android.twint/ch.twint.payment.ui.activities.start.StartActivity}" drawable="twint" name="GKB TWINT" />
   <item component="ComponentInfo{li.songe.gkd/li.songe.gkd.MainActivity}" drawable="gkd" name="GKD" />
   <item component="ComponentInfo{li.songe.gkd/li.gkd.app.MainActivity}" drawable="gkd" name="GKD" />
@@ -3900,6 +3916,7 @@
   <item component="ComponentInfo{cs14.pixelperfect.iconpack.heradark/cs14.pixelperfect.iconpack.heradark.MainActivity}" drawable="hera_dark_icons" name="Hera Dark Icons" />
   <item component="ComponentInfo{cs14.pixelperfect.iconpack.heradark/com.candybar.dev.activities.SplashActivity}" drawable="hera_dark_icons" name="Hera Dark Icons" />
   <item component="ComponentInfo{studio14.application.hera/com.candybar.dev.activities.SplashActivity}" drawable="hera_icons" name="Hera Icons" />
+  <item component="ComponentInfo{com.m57.hermescontrol/com.m57.hermescontrol.MainActivity}" drawable="hermes_mobile" name="Hermes Mobile" />
   <item component="ComponentInfo{fi.hesburger.app/fi.hesburger.app.ui.activity.MainActivity}" drawable="hesburger" name="Hesburger" />
   <item component="ComponentInfo{com.hevy/com.hevy.MainActivity}" drawable="hevy" name="Hevy" />
   <item component="ComponentInfo{com.heytap.headset/com.heytap.headset.component.startup.StartupActivity}" drawable="heymelody" name="HeyMelody" />
@@ -4779,6 +4796,7 @@
   <item component="ComponentInfo{org.lineageos.recorder/org.lineageos.recorder.RecorderActivity}" drawable="generic_voice_recorder_waves" name="LineageOS Recorder" />
   <item component="ComponentInfo{org.lineageos.recorder/.RecorderActivity}" drawable="generic_voice_recorder_waves" name="LineageOS Recorder" />
   <item component="ComponentInfo{org.lineageos.recorder.dev/org.lineageos.recorder.RecorderActivity}" drawable="generic_voice_recorder_waves_dev" name="LineageOS Recorder Dev" />
+  <item component="ComponentInfo{app.linkclear/app.linkclear.MainActivity}" drawable="link_clear" name="Link Clear" />
   <item component="ComponentInfo{com.microsoft.appmanager/com.microsoft.appmanager.StartUpActivity}" drawable="microsoft_link" name="Link to Windows" />
   <item component="ComponentInfo{com.microsoft.appmanager/com.microsoft.appmanager.StartUpCoreActivity}" drawable="microsoft_link" name="Link to Windows" />
   <item component="ComponentInfo{com.linkedin.android/.authenticator.LaunchActivity}" drawable="linkedin" name="LinkedIn" />
@@ -4927,6 +4945,7 @@
   <item component="ComponentInfo{com.zhiliaoapp.musically/cat.narezany.margyt.Icon22}" drawable="tiktok" name="MargyT" />
   <item component="ComponentInfo{online.hisubway.marindeck/io.kodular.shenyusoftware.MarinDeck.Screen1}" drawable="marindeck" name="MarinDeck" />
   <item component="ComponentInfo{com.scoremarks.marks/com.scoremarks.marks.ui.activities.SplashActivity}" drawable="marks" name="MARKS" />
+  <item component="ComponentInfo{app.marmalade.tts/app.marmalade.tts.MainActivity}" drawable="marmalade_tts" name="Marmalade TTS" />
   <item component="ComponentInfo{com.zoundindustries.marshallbt/com.zoundindustries.marshallbt.ui.activity.DeviceSettingsActivity}" drawable="marshall_multi_room" name="Marshall Bluetooth" />
   <item component="ComponentInfo{com.zoundindustries.marshall/com.zoundindustries.marshall.SplashscreenActivity}" drawable="marshall_multi_room" name="Marshall Multi-Room" />
   <item component="ComponentInfo{com.devmaru.audio/com.devmaru.audio.activity.MainActivity}" drawable="music_player" name="MaruAudio" />
@@ -10201,6 +10220,7 @@
   <item component="ComponentInfo{ru.yandex.mail/ru.yandex.mail.ui.LoginActivity}" drawable="yandex_mail" name="Яндекс Почта ~~ Yandex Mail" />
   <item component="ComponentInfo{ru.yandex.mail/ru.yandex.mail.ui.MailListActivity}" drawable="yandex_mail" name="Яндекс Почта ~~ Yandex Mail" />
   <item component="ComponentInfo{ru.yandex.searchplugin/ru.yandex.searchplugin.MainActivity}" drawable="yandex_start" name="Яндекс Старт ~~ Yandex Start" />
+  <item component="ComponentInfo{com.quran.tj.quranapp/com.quran.tj.quranapp.MainActivity}" drawable="tajik_quran" name="Қуръон ~~ Tajik Quran" />
   <item component="ComponentInfo{com.ideomobile.mercantile/com.discount.ui.MercantileSplashActivity}" drawable="mercantile_discount_bank" name="בנק מרכנתיל  ~~Mercantile Discount Bank" />
   <item component="ComponentInfo{il.co.dominos.android/il.co.dominos.android.MainActivity}" drawable="dominos_pizza" name="דומינוס פיצה ~~ Domino's Pizza" />
   <item component="ComponentInfo{com.tenbis.tbapp/com.tenbis.tbapp.features.home.HomeNavigationActivity}" drawable="just_eat" name="תן ביס ~~ 10bis" />
