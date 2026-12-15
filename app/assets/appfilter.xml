@@ -2028,6 +2028,7 @@
   <item component="ComponentInfo{de.hafas.android.db/de.hafas.main.HafasApp}" drawable="db_navigator" name="DB Navigator" />
   <item component="ComponentInfo{de.hafas.android.db/db.vendo.android.vendigator.view.main.MainActivity}" drawable="db_navigator" name="DB Navigator" />
   <item component="ComponentInfo{com.dbna.app/com.dbna.app.MainActivity}" drawable="dbna" name="DBNA" />
+  <item component="ComponentInfo{tj.dc.next1/tj.dc.next1.MainActivity}" drawable="dc_next" name="DC Next" />
   <item component="ComponentInfo{com.wb.goog.dc.dcwc/com.wb.goog.dc.dcwc.CustomActivity}" drawable="dc_worlds_collide" name="DC Worlds Collide" />
   <item component="ComponentInfo{com.sunilpaulmathew.debloater/com.sunilpaulmathew.debloater.activities.StartActivity}" drawable="de_bloater" name="De-Bloater" />
   <item component="ComponentInfo{com.playdigious.deadcells.mobile/com.fiveplay.mod.RMS.Recovery}" drawable="dead_cells" name="Dead Cells" />
@@ -7296,6 +7297,7 @@
   <item component="ComponentInfo{com.rhmsoft.edit.pro/com.rhmsoft.edit.activity.MainActivity}" drawable="quickedit" name="QuickEdit" />
   <item component="ComponentInfo{com.rhmsoft.edit/com.rhmsoft.edit.activity.MainActivity}" drawable="quickedit" name="QuickEdit" />
   <item component="ComponentInfo{xyz.paphonb.quickstepswitcher/xyz.paphonb.quickstepswitcher.MainActivity}" drawable="quickswitch" name="QuickSwitch" />
+  <item component="ComponentInfo{com.rbn.qtsettings/com.rbn.qtsettings.MainActivity}" drawable="quicktile_settings" name="QuickTile Settings" />
   <item component="ComponentInfo{dev.octoshrimpy.quik/dev.octoshrimpy.quik.feature.main.MainActivity}" drawable="qksms" name="QUIK SMS" />
   <item component="ComponentInfo{dev.octoshrimpy.quik.fdroid/dev.octoshrimpy.quik.feature.main.MainActivity}" drawable="qksms" name="QUIK SMS" />
   <item component="ComponentInfo{io.github.quillpad/org.qosp.notes.ui.MainActivity}" drawable="quillpad" name="Quillpad" />
@@ -7750,6 +7752,7 @@
   <item component="ComponentInfo{ua.napps.scorekeeper/ua.napps.scorekeeper.app.MainActivity}" drawable="score_counter_by_napps" name="Score Counter" />
   <item component="ComponentInfo{ua.napps.scorekeeper/ua.napps.scorekeeper.app.WelcomeActivity}" drawable="score_counter_by_napps" name="Score Counter" />
   <item component="ComponentInfo{com.github.vatbub.scoreboard/com.github.vatbub.scoreboard.view.MainActivity}" drawable="generic_solitaire" name="Scoreboard" />
+  <item component="ComponentInfo{invalid.lena.scrcpy/invalid.lena.scrcpy.Main}" drawable="scrcpy" name="scrcpy" />
   <item component="ComponentInfo{com.tiendnm.zukulock/com.tiendnm.zukulock.MainActivity}" drawable="generic_lock" name="Screen Lock" />
   <item component="ComponentInfo{nl.matthijsvh.screenoff/nl.matthijsvh.screenoff.ScreenOffActivity}" drawable="generic_power" name="Screen Off" />
   <item component="ComponentInfo{app.phhuang.screenoff/app.phhuang.screenoff.SettingsActivity}" drawable="generic_power" name="Screen off" />
@@ -8502,6 +8505,7 @@
   <item component="ComponentInfo{com.oceanwing.soundcore/com.oceanwing.soundcore.activity.WelcomeActivity}" drawable="soundcore" name="Soundcore" />
   <item component="ComponentInfo{com.mvxgreen.downloader4soundcloud/com.mvxgreen.downloader4soundcloud.activity.MainActivity}" drawable="generic_download_arrow" name="SoundLoader" />
   <item component="ComponentInfo{com.leetlab.scloudmate.mp3downloaderfor.soundcloud/com.leetlab.scloudmate.mp3downloaderfor.soundcloud.MainActivity}" drawable="generic_download_shelf" name="SoundLoadMate" />
+  <item component="ComponentInfo{southeastern.travelcompanion.prod/com.travelcompanion.MainActivity}" drawable="southeastern" name="Southeastern" />
   <item component="ComponentInfo{re.sova.five/re.sova.five.OffVkName}" drawable="sova_five" name="SOVA V RE" />
   <item component="ComponentInfo{re.sova.five/re.sova.five.Sova}" drawable="sova_five" name="SOVA V RE" />
   <item component="ComponentInfo{re.sova.five/re.sova.five.OffSova}" drawable="sova_five" name="SOVA V RE" />
@@ -8658,6 +8662,7 @@
   <item component="ComponentInfo{com.google.android.apps.wallpaper/com.google.android.apps.wallpaper.picker.CategoryPickerActivity}" drawable="simple_gallery" name="Styles &amp; Wallpapers" />
   <item component="ComponentInfo{de.simolation.subscriptionmanager/de.simolation.subscriptionmanager.ui.main.MainActivity}" drawable="subscriptions" name="Subscriptions" />
   <item component="ComponentInfo{projekt.substratum.lite/projekt.substratum.lite.activity.SplashScreenActivity}" drawable="substratum_lite" name="substratum Lite" />
+  <item component="ComponentInfo{com.ghenry22.substream2/com.ghenry22.substream2.MainActivity}" drawable="substreamer" name="substreamer" />
   <item component="ComponentInfo{mx.com.suburbia.shoppingapp/mx.com.suburbia.shoppingapp.icon.AppIcon}" drawable="suburbia" name="Suburbia" />
   <item component="ComponentInfo{mx.com.suburbia.shoppingapp/mx.com.suburbia.shoppingapp.splash.SplashActivity}" drawable="suburbia" name="Suburbia" />
   <item component="ComponentInfo{com.subway.mobile.emea.germany/com.subway.mobile.subwayapp03.ui.SplashActivity}" drawable="subway" name="Subway" />
@@ -8782,6 +8787,7 @@
   <item component="ComponentInfo{br.com.metrosp.appmetro/br.com.metrosp.appmetro.MainActivity}" drawable="sao_paulo_metro" name="São Paulo Metro" />
   <item component="ComponentInfo{nl.oberon.tmobile.my/nl.oberon.tmobile.my.activity.LoginActivity}" drawable="tmobile" name="T-Mobile" />
   <item component="ComponentInfo{pl.tmobile.miboa/com.telekom.oneapp.launcher.components.launcher.LauncherActivity}" drawable="tmobile" name="T-Mobile" />
+  <item component="ComponentInfo{io.github.tablechips/io.github.tablechips.app.MainActivity}" drawable="tablechips" name="TableChips" />
   <item component="ComponentInfo{eu.kanade.tachiyomi.debug/eu.kanade.tachiyomi.ui.main.MainActivity}" drawable="tachiyomi" name="Tachiyomi" />
   <item component="ComponentInfo{eu.kanade.tachiyomi.j2k/eu.kanade.tachiyomi.ui.main.MainActivity}" drawable="tachiyomi" name="Tachiyomi" />
   <item component="ComponentInfo{eu.kanade.tachiyomi.sy/eu.kanade.tachiyomi.ui.main.MainActivity}" drawable="tachiyomisy" name="Tachiyomi" />
@@ -9090,6 +9096,7 @@
   <item component="ComponentInfo{org.torproject.torbrowser/org.torproject.torbrowser.App}" drawable="tor_browser" name="Tor Browser" />
   <item component="ComponentInfo{org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.App}" drawable="tor_browser" name="Tor Browser Alpha" />
   <item component="ComponentInfo{org.torproject.vpn/org.torproject.vpn.ui.iconsetting.model.LauncherDefault}" drawable="tor_vpn" name="Tor VPN" />
+  <item component="ComponentInfo{com.torchclient.game/com.torchclient.game.CrashReport}" drawable="torch_client" name="Torch Client" />
   <item component="ComponentInfo{org.prowl.torquefree/org.prowl.torquefree.Torque}" drawable="generic_engine" name="Torque" />
   <item component="ComponentInfo{org.prowl.torque/org.prowl.torque.landing.FrontPage}" drawable="generic_engine_pro" name="Torque Pro" />
   <item component="ComponentInfo{com.prajwalch.torrentsearch/com.prajwalch.torrentsearch.ui.MainActivity}" drawable="torrent_search" name="Torrent Search" />
@@ -9165,6 +9172,7 @@
   <item component="ComponentInfo{com.tuentiargentina/com.tuentiargentina.MainActivity}" drawable="tuenti" name="Tuenti" />
   <item component="ComponentInfo{ec.otecel.tuenti/ec.otecel.tuenti.SplashActivity}" drawable="tuenti" name="Tuenti" />
   <item component="ComponentInfo{ec.otecel.tuenti/ec.otecel.tuenti.MainActivity}" drawable="tuenti" name="Tuenti" />
+  <item component="ComponentInfo{com.omaawr.tuisku/com.omaawr.tuisku.MainActivity}" drawable="tuisku" name="Tuisku" />
   <item component="ComponentInfo{com.tumblr/com.tumblr.ui.activity.JumpoffActivity}" drawable="tumblr" name="Tumblr" />
   <item component="ComponentInfo{com.tumblr/com.tumblr.ui.activity.RootActivity}" drawable="tumblr" name="Tumblr" />
   <item component="ComponentInfo{org.transhelp.bykerr/org.transhelp.bykerr.uiRevamp.ui.activities.SplashActivity}" drawable="tummoc" name="Tummoc" />
@@ -9187,6 +9195,7 @@
   <item component="ComponentInfo{dev.sasikanth.rss.reader/dev.sasikanth.rss.reader.MainActivityDarkJade}" drawable="twine" name="Twine" />
   <item component="ComponentInfo{com.twinndroid/com.twinndroid.LauncherTwinn}" drawable="twinndroid" name="TwinnDroid" />
   <item component="ComponentInfo{com.perflyst.twire/com.perflyst.twire.activities.StartUpActivity}" drawable="twire" name="Twire" />
+  <item component="ComponentInfo{io.github.zk_haunt.twistcubee/app.twistcubee.MainActivity}" drawable="twist_cubee" name="Twist Cubee" />
   <item component="ComponentInfo{tv.twitch.android.app/tv.twitch.android.app.core.LandingActivity}" drawable="twitch" name="Twitch" />
   <item component="ComponentInfo{tv.twitch.android.app/tv.twitch.android.apps.LandingActivity}" drawable="twitch" name="Twitch" />
   <item component="ComponentInfo{tv.twitch.android.app/tv.twitch.android.apps.SplashScreenActivity}" drawable="twitch" name="Twitch" />
@@ -9560,6 +9569,7 @@
   <item component="ComponentInfo{net.waterfox.android.release/net.waterfox.android.release.App}" drawable="waterfox" name="Waterfox" />
   <item component="ComponentInfo{net.waterfox.android.release/net.waterfox.android.release.AppMomo}" drawable="waterfox" name="Waterfox" />
   <item component="ComponentInfo{net.waterfox.android.release/net.waterfox.android.release.AppGradientSunset}" drawable="waterfox" name="Waterfox" />
+  <item component="ComponentInfo{com.parishod.watomatic/com.parishod.watomatic.activity.main.MainActivity}" drawable="watomatic" name="Watomatic" />
   <item component="ComponentInfo{dubrowgn.wattz/dubrowgn.wattz.MainActivity}" drawable="wattz" name="Wattz" />
   <item component="ComponentInfo{me.way_in.proffer/me.way_in.proffer.MainActivity}" drawable="way_in" name="Way in" />
   <item component="ComponentInfo{com.waze/com.waze.FreeMapAppActivity}" drawable="waze" name="Waze" />
