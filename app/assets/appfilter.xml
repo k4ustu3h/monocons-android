@@ -5366,6 +5366,7 @@
   <item component="ComponentInfo{it.docplanner/com.app.MainActivity}" drawable="doctoralia" name="MioDottore" />
   <item component="ComponentInfo{it.docplanner/it.docplanner.MainActivity}" drawable="doctoralia" name="MioDottore" />
   <item component="ComponentInfo{com.panasonic.in.miraie/com.panasonic.in.miraie.login.SplashActivity}" drawable="miraie" name="MirAIe" />
+  <item component="ComponentInfo{io.github.jqssun.displaymirror/io.github.jqssun.displaymirror.MainActivity}" drawable="generic_screen_share_outlined" name="Mirror" />
   <item component="ComponentInfo{dev.rohitverma882.miunlock.account/dev.rohitverma882.miunlock.account.MainActivity}" drawable="generic_shell" name="MiUnlockAccount" />
   <item component="ComponentInfo{com.mixplorer.beta/com.mixplorer.activities.BrowseActivity}" drawable="mixplorer" name="MiXplorer" />
   <item component="ComponentInfo{com.mixplorer.silver/com.mixplorer.activities.BrowseActivity}" drawable="mixplorer" name="MiXplorer" />
@@ -5439,6 +5440,7 @@
   <item component="ComponentInfo{org.telegram.messenger/org.telegram.messenger.NekoTurboIcon}" drawable="telegram" name="Momogram" />
   <item component="ComponentInfo{org.telegram.messenger/org.telegram.messenger.ThemedClassicIcon}" drawable="telegram" name="Momogram" />
   <item component="ComponentInfo{org.telegram.messenger/org.telegram.messenger.ThemedXEyeIcon}" drawable="telegram" name="Momogram" />
+  <item component="ComponentInfo{com.m2049r.xmrwallet/com.m2049r.xmrwallet.MainActivity}" drawable="monerujo" name="Monerujo" />
   <item component="ComponentInfo{com.techbitdata.monitorforndihx/com.techbitdata.monitorforndihx.StartActivity}" drawable="generic_voice_recorder_waves" name="Monitor for NDI HX" />
   <item component="ComponentInfo{com.monnet.social.monnet/com.monnet.social.monnet.MainActivity}" drawable="monnett" name="Monnett" />
   <item component="ComponentInfo{de.monocles.translator/de.monocles.translator.ui.MainActivity}" drawable="monocles_translator" name="monocles translator" />
@@ -5633,6 +5635,7 @@
   <item component="ComponentInfo{com.wstxda.gsl/com.wstxda.gsl.shortcut.MusicSearchActivity}" drawable="google_now_playing" name="Music Search (Google Shortcuts Launcher)" />
   <item component="ComponentInfo{com.wstxda.gsl/com.wstxda.gsl.shortcuts.MusicSearchShortcut}" drawable="google_now_playing" name="Music Search (Google Shortcuts Launcher)" />
   <item component="ComponentInfo{in.krosbits.musicolet/in.krosbits.musicolet.MusicActivity}" drawable="musicolet" name="Musicolet" />
+  <item component="ComponentInfo{io.github.lydavid.musicsearch/ly.david.musicsearch.android.app.MainActivity}" drawable="musicsearch" name="MusicSearch" />
   <item component="ComponentInfo{com.musixmatch.android.lyrify/com.google.android.archive.ReactivateActivity}" drawable="musixmatch" name="Musixmatch" />
   <item component="ComponentInfo{com.musixmatch.android.lyrify/com.musixmatch.android.presentation.activities.SplashActivity}" drawable="musixmatch" name="Musixmatch" />
   <item component="ComponentInfo{com.musixmatch.android.lyrify/com.designfuture.music.ui.phone.DashBoardActivity}" drawable="musixmatch" name="Musixmatch" />
@@ -5734,6 +5737,7 @@
   <item component="ComponentInfo{com.google.android.apps.tips/com.google.android.apps.tips.fortnite.pTablet}" drawable="my_pixel_tablet" name="My Pixel" />
   <item component="ComponentInfo{com.rayadams.myqr/com.rayadams.myqr.MainActivity}" drawable="generic_qr_reader" name="My QR" />
   <item component="ComponentInfo{myradio.radio.fmradio.liveradio.radiostation/radio.fm.onlineradio.views.activity.ActivityMain}" drawable="generic_fm_radio" name="My Radio" />
+  <item component="ComponentInfo{com.bskyb.skyservice/com.bskyb.skyservice.MainActivity}" drawable="my_sky" name="My Sky" />
   <item component="ComponentInfo{com.vttm.vietteldiscovery/com.vttm.myviettelV2.activity.NFirstUserActivity}" drawable="my_viettel" name="My Viettel" />
   <item component="ComponentInfo{za.co.vodacom.android.app/com.myvodacomx.MainActivity}" drawable="my_vodafone" name="My Vodacom" />
   <item component="ComponentInfo{com.vodafone.selfservis/com.vodafone.selfservis.feature.growth.prelogin.ui.dashboard.DashboardActivity}" drawable="my_vodafone" name="My Vodafone" />
@@ -5900,6 +5904,9 @@
   <item component="ComponentInfo{com.naviapp/com.naviapp.home.compose.activity.HomePageActivity}" drawable="navi" name="Navi" />
   <item component="ComponentInfo{com.naviapp/com.naviapp.HomePageActivityDefault}" drawable="navi" name="Navi" />
   <item component="ComponentInfo{com.naviapp/com.naviapp.HomePageActivityDiwali}" drawable="navi" name="Navi" />
+  <item component="ComponentInfo{paige.navic/paige.navic.androidApp.MainActivity}" drawable="navic" name="Navic" />
+  <item component="ComponentInfo{paige.navic/paige.navic.MainActivityDefault}" drawable="navic" name="Navic" />
+  <item component="ComponentInfo{paige.navic/paige.navic.MainActivity}" drawable="navic" name="Navic" />
   <item component="ComponentInfo{com.navyfederal.android/org.navyfederal.android.NFCUActivity}" drawable="navy_federal" name="Navy Federal" />
   <item component="ComponentInfo{com.navyfederal.android/com.navyfederal.android.home.activity.SplashScreenActivity}" drawable="navy_federal" name="Navy Federal" />
   <item component="ComponentInfo{com.mventus.ncell.activity/com.mventus.ncell.activity.MainActivity}" drawable="ncell" name="Ncell App" />
@@ -6375,6 +6382,7 @@
   <item component="ComponentInfo{com.Arturo254.opentune/com.arturo254.opentune.MainActivity}" drawable="opentune" name="OpenTune" />
   <item component="ComponentInfo{com.Arturo254.opentune/com.malopieds.innertune.MainActivity}" drawable="opentune" name="OpenTune" />
   <item component="ComponentInfo{com.insightfy.opentv/com.insightfy.opentv.MainActivity}" drawable="opentv" name="OpenTV" />
+  <item component="ComponentInfo{de.blinkt.openvpn/de.blinkt.openvpn.activities.MainActivity}" drawable="openvpn_for_android" name="OpenVPN for Android" />
   <item component="ComponentInfo{uk.co.openweather/uk.co.openweather.MainActivity}" drawable="openweather" name="OpenWeather" />
   <item component="ComponentInfo{uk.co.openweather/uk.co.openweather.SplashActivity}" drawable="openweather" name="OpenWeather" />
   <item component="ComponentInfo{com.opera.browser/com.opera.Opera}" drawable="opera_browser" name="Opera" />
