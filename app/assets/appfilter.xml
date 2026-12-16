@@ -852,6 +852,7 @@
   <item component="ComponentInfo{com.microsoft.bingintl/com.microsoft.sapphire.app.main.SplashActivity}" drawable="bing" name="Bing International" />
   <item component="ComponentInfo{com.microsoft.android.bingplaces/md5414ae3c27ff7131caef7ef9b90ad5e5b.MainActivity}" drawable="bing" name="Bing places for business" />
   <item component="ComponentInfo{app.bingers/app.bingers.MainActivity}" drawable="bingers" name="Bingers" />
+  <item component="ComponentInfo{hn.cit.gccustomerapp/hn.cit.gccustomerapp.MainActivity}" drawable="bip_bip" name="Bip Bip" />
   <item component="ComponentInfo{com.minar.birday/com.minar.birday.activities.MainActivity}" drawable="birday" name="Birday" />
   <item component="ComponentInfo{com.minar.birday/com.minar.birday.activities.SplashActivity}" drawable="birday" name="Birday" />
   <item component="ComponentInfo{com.minar.birdayar/com.minar.birday.activities.MainActivity}" drawable="birday" name="Birday Ar" />
@@ -2059,6 +2060,7 @@
   <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityLight}" drawable="deezer" name="Deezer" />
   <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityTeal}" drawable="deezer" name="Deezer" />
   <item component="ComponentInfo{com.defi.wallet/com.defi.wallet.feature.SplashActivity}" drawable="defi_wallet" name="DeFi Wallet" />
+  <item component="ComponentInfo{com.je.dejpeg/com.je.dejpeg.MainActivity}" drawable="dejpeg" name="DeJPEG" />
   <item component="ComponentInfo{de.orrs.deliveries/de.orrs.deliveries.LaunchActivity}" drawable="deliveries" name="Deliveries" />
   <item component="ComponentInfo{de.orrs.deliveries/de.orrs.deliveries.DeliveryListActivity}" drawable="deliveries" name="Deliveries" />
   <item component="ComponentInfo{com.deliveroo.orderapp/com.deliveroo.orderapp.appicon.plus}" drawable="deliveroo" name="Deliveroo" />
@@ -2520,6 +2522,7 @@
   <item component="ComponentInfo{io.element.android.x.debug/io.element.android.x.MainActivity}" drawable="element_x" name="Element X" />
   <item component="ComponentInfo{io.elevenlabs.coreapp/io.elevenlabs.coreapp.MainActivity}" drawable="elevenlabs" name="ElevenLabs" />
   <item component="ComponentInfo{io.elevenlabs.readerapp/io.elevenlabs.readerapp.MainActivity}" drawable="elevenreader" name="ElevenReader" />
+  <item component="ComponentInfo{com.ellipsus.app/com.ellipsus.app.MainActivity}" drawable="ellipsus" name="Ellipsus" />
   <item component="ComponentInfo{us.nobarriers.elsa/us.nobarriers.elsa.screens.launcher.LauncherV2Screen}" drawable="elsa_speak" name="ELSA Speak" />
   <item component="ComponentInfo{us.nobarriers.elsa/us.nobarriers.elsa.screens.launcher.AppIconLauncherActivity}" drawable="elsa_speak" name="ELSA Speak" />
   <item component="ComponentInfo{us.nobarriers.elsa/us.nobarriers.elsa.screens.launcher.LauncherActivity}" drawable="elsa_speak" name="ELSA Speak" />
@@ -2765,6 +2768,7 @@
   <item component="ComponentInfo{de.dwins.financeguru/de.dwins.financeguru.MainActivity}" drawable="finanzguru" name="Finanzguru" />
   <item component="ComponentInfo{com.google.android.apps.adm/com.google.android.apps.adm.activities.MainActivity}" drawable="find_my_device" name="Find My Device" />
   <item component="ComponentInfo{com.google.android.apps.adm/com.google.android.apps.adm.MainActivity}" drawable="find_my_device" name="Find My Device" />
+  <item component="ComponentInfo{dev.jdtech.jellyfin/dev.jdtech.jellyfin.MainActivity}" drawable="findroid" name="Findroid" />
   <item component="ComponentInfo{yuh.yuh.finelock/yuh.yuh.finelock.T}" drawable="fine_lock" name="Fine Lock" />
   <item component="ComponentInfo{yuh.yuh.finelock/yuh.yuh.finelock.M}" drawable="fine_lock" name="Fine Lock" />
   <item component="ComponentInfo{com.finnable.customer/com.finnable.customer.activity.SplashActivity}" drawable="finnable" name="Finnable" />
@@ -6189,6 +6193,7 @@
   <item component="ComponentInfo{dev.bikram.obtainx/dev.imranr.obtainium.MainActivity}" drawable="obtainx" name="ObtainX" />
   <item component="ComponentInfo{io.github.subhamtyagi.ocr/io.github.subhamtyagi.ocr.MainActivity}" drawable="ocr" name="OCR" />
   <item component="ComponentInfo{it.octogram.android/org.telegram.messenger.DefaultIcon}" drawable="octogram" name="OctoGram" />
+  <item component="ComponentInfo{octohide.vpn/com.octohide.vpn.MainActivity}" drawable="octohide_vpn" name="Octohide VPN" />
   <item component="ComponentInfo{com.vayunmathur.office/com.vayunmathur.office.MainActivity}" drawable="generic_description" name="Office" />
   <item component="ComponentInfo{com.JindoBlu.OfflineGames/com.unity3d.player.UnityPlayerActivity}" drawable="generic_wifi_off" name="Offline Games" />
   <item component="ComponentInfo{com.offline.games.two.player.games/com.unity3d.player.UnityPlayerActivity}" drawable="generic_wifi_off" name="Offline Games" />
@@ -6578,6 +6583,7 @@
   <item component="ComponentInfo{com.peacocktv.peacockandroid/com.nowtv.startup.StartupActivity}" drawable="peacock_tv" name="Peacock TV" />
   <item component="ComponentInfo{com.peacocktv.peacockandroid/com.nowtv.view.activity.manhattan.MainActivity}" drawable="peacock_tv" name="Peacock TV" />
   <item component="ComponentInfo{com.peacocktv.peacockandroid/com.peacocktv.legacy.monolith.main.MainActivity}" drawable="peacock_tv" name="Peacock TV" />
+  <item component="ComponentInfo{com.pedidosya/com.pedidosya.main.access.initialization.SplashActivity}" drawable="pedidosya" name="PedidosYa" />
   <item component="ComponentInfo{com.peeko.peekoapp/com.peeko.peekoapp.MainActivity}" drawable="peeko" name="Peeko" />
   <item component="ComponentInfo{com.samsung.android.pentastic/com.samsung.android.pentastic.settings.SettingsActivity}" drawable="pentastic" name="Pentastic" />
   <item component="ComponentInfo{softax.pekao.powerpay/com.pekao.peopay.presentation.MainActivity}" drawable="peopay" name="PeoPay" />
@@ -7184,6 +7190,7 @@
   <item component="ComponentInfo{com.tencent.ig/com.epicgames.ue4.SplashActivity}" drawable="pubg" name="PUBG" />
   <item component="ComponentInfo{com.tencent.igxiaomi/com.tencent.igxiaomi.MainActivity}" drawable="pubg" name="PUBG Gift Box" />
   <item component="ComponentInfo{au.gov.vic.ptv/au.gov.vic.ptv.ui.splash.SplashActivity}" drawable="ptv" name="Public Transport Victoria (PTV)" />
+  <item component="ComponentInfo{com.pujie.wristwear.pujieblack/com.pujie.wristwear.pujieblack.PujieIntro}" drawable="pujie_watch_faces" name="Pujie Watch Faces" />
   <item component="ComponentInfo{com.d2l.brightspace.student.android/com.d2l.brightspace.student.android.MainActivity}" drawable="pulse" name="Pulse" />
   <item component="ComponentInfo{dev.pulsewallpaper.app/dev.pulsewallpaper.app.activity.ActivitySplash}" drawable="pulse" name="Pulse" />
   <item component="ComponentInfo{com.puma.ecom.app/com.puma.MainActivity}" drawable="puma" name="Puma" />
@@ -7787,6 +7794,7 @@
   <item component="ComponentInfo{com.companyname.andriodapp1/crc64c9fbd4a1c52464df.MainActivity}" drawable="seeker" name="Seeker" />
   <item component="ComponentInfo{com.byus.seenr/com.byus.seenr.MainActivity}" drawable="seenr" name="Seenr" />
   <item component="ComponentInfo{com.castle.sefirah/com.castle.sefirah.MainActivity}" drawable="sefirah" name="Sefirah" />
+  <item component="ComponentInfo{moe.rgsekai.sekaitune/moe.rgsekai.sekaitune.launcher.DefaultIconAlias}" drawable="sekai_tune" name="Sekai Tune" />
   <item component="ComponentInfo{com.yablio.sendfilestotv/com.yablio.sendfilestotv.ui.MainActivity}" drawable="send_files_to_tv" name="Send Files To TV" />
   <item component="ComponentInfo{br.com.serasaexperian.consumidor/br.com.serasaexperian.consumidor.onboarding.features.splash.view.SplashScreenActivity}" drawable="serasa" name="Serasa" />
   <item component="ComponentInfo{br.com.serasaexperian.consumidor/br.com.serasaexperian.consumidor.ui.view.onboarding.WelcomeActivity}" drawable="serasa" name="Serasa" />
@@ -8792,6 +8800,7 @@
   <item component="ComponentInfo{eu.kanade.tachiyomi.j2k/eu.kanade.tachiyomi.ui.main.MainActivity}" drawable="tachiyomi" name="Tachiyomi" />
   <item component="ComponentInfo{eu.kanade.tachiyomi.sy/eu.kanade.tachiyomi.ui.main.MainActivity}" drawable="tachiyomisy" name="Tachiyomi" />
   <item component="ComponentInfo{eu.kanade.tachiyomi/eu.kanade.tachiyomi.ui.main.MainActivity}" drawable="tachiyomi" name="Tachiyomi" />
+  <item component="ComponentInfo{xyz.zedler.patrick.tack/xyz.zedler.patrick.tack.activity.SplashActivity}" drawable="tack_metronome" name="Tack: Metronome" />
   <item component="ComponentInfo{com.tado/com.tado.startup.ui.StartupActivity}" drawable="tado" name="tado" />
   <item component="ComponentInfo{com.tailscale.ipn/com.tailscale.ipn.MainActivity}" drawable="tailscale" name="Tailscale" />
   <item component="ComponentInfo{com.tailscale.ipn/org.gioui.GioActivity}" drawable="tailscale" name="Tailscale" />
@@ -8807,6 +8816,7 @@
   <item component="ComponentInfo{be.pizza.android/com.takeaway.android.activity.Splash}" drawable="just_eat" name="Takeaway" />
   <item component="ComponentInfo{be.pizza.android/com.takeaway.android.Startup}" drawable="just_eat" name="Takeaway" />
   <item component="ComponentInfo{be.pizza.android/com.jet.singleactivity.ui.MainActivity}" drawable="just_eat" name="Takeaway" />
+  <item component="ComponentInfo{com.takenos/com.takenos.MainActivity}" drawable="takenos" name="Takenos" />
   <item component="ComponentInfo{com.talkatone.android/com.talkatone.vedroid.Loading}" drawable="generic_dialer" name="Talkatone" />
   <item component="ComponentInfo{com.bearpty.talklife/com.bearpty.talklife.alt_icon_2_tl}" drawable="talklife" name="TalkLife" />
   <item component="ComponentInfo{com.klinker.android.twitter_l/com.klinker.android.twitter_l.activities.MainActivity}" drawable="talon" name="Talon for Twitter" />
@@ -8910,10 +8920,12 @@
   <item component="ComponentInfo{ir.ilmili.telegraph/org.telegram.messenger.VintageIcon}" drawable="telegram" name="Telegraph" />
   <item component="ComponentInfo{ir.ilmili.telegraph/org.telegram.ui.LaunchActivity}" drawable="telegram" name="Telegraph" />
   <item component="ComponentInfo{com.sonera.selfservice/fi.sonera.minunsonera.splashscreen.SplashScreenActivity}" drawable="telia" name="Telia" />
+  <item component="ComponentInfo{app.tellyscope/app.tellyscope.MainActivity}" drawable="tellyscope" name="Tellyscope" />
   <item component="ComponentInfo{com.eddyizm.tempus/com.cappielloantonio.tempo.ui.activity.MainActivity}" drawable="tempus" name="Tempus" />
   <item component="ComponentInfo{com.eddyizm.degoogled.tempus/com.cappielloantonio.tempo.ui.activity.MainActivity}" drawable="tempus" name="Tempus" />
   <item component="ComponentInfo{com.eddyizm.degoogled.tempus/com.eddyizm.tempus.ui.activity.MainActivity}" drawable="tempus" name="Tempus" />
   <item component="ComponentInfo{com.einnovation.temu/com.baogong.splash.activity.MainFrameActivity}" drawable="temu" name="Temu" />
+  <item component="ComponentInfo{com.tengohonduras.appastra/com.tengohonduras.appastra.MainActivity}" drawable="tengo" name="TENGO" />
   <item component="ComponentInfo{com.dubox.drive/com.dubox.drive.ui.Logo0LauncherActivity}" drawable="terabox" name="TeraBox" />
   <item component="ComponentInfo{com.dubox.drive/com.dubox.drive.ui.LogoNewLauncherActivity}" drawable="terabox" name="Terabox" />
   <item component="ComponentInfo{com.dubox.drive/com.dubox.drive.ui.Navigate}" drawable="terabox" name="Terabox" />
