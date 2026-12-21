@@ -164,6 +164,7 @@
   <item component="ComponentInfo{com.foxdebug.acodefree/com.foxdebug.acodefree.MainActivity}" drawable="acode" name="Acode" />
   <item component="ComponentInfo{com.foxdebug.acodefree/com.foxdebug.acodefree.MainActivityIconDefault}" drawable="acode" name="Acode" />
   <item component="ComponentInfo{com.foxdebug.acode/com.foxdebug.acode.MainActivityIconPorcelain}" drawable="acode" name="Acode" />
+  <item component="ComponentInfo{com.foxdebug.acodefree/com.foxdebug.acode.MainActivityIconDefault}" drawable="acode" name="Acode" />
   <item component="ComponentInfo{com.nll.cb/com.nll.cb.DefaultAlias}" drawable="generic_dialer" name="ACR Phone" />
   <item component="ComponentInfo{com.action.consumerapp/com.action.consumerapp.MainActivity}" drawable="action" name="Action" />
   <item component="ComponentInfo{de.szalkowski.activitylauncher/de.szalkowski.activitylauncher.MainActivity}" drawable="activity_launcher" name="Activity Launcher" />
@@ -494,6 +495,7 @@
   <item component="ComponentInfo{net.tsapps.appsales/net.tsapps.appsales.ui.main.MainActivity}" drawable="appsales" name="AppSales" />
   <item component="ComponentInfo{com.tomclaw.appsend/com.tomclaw.appsend.screen.home.HomeActivity}" drawable="appsend" name="AppSend" />
   <item component="ComponentInfo{com.tomclaw.appsend/com.tomclaw.appsend.main.home.HomeActivity}" drawable="appsend" name="AppSend" />
+  <item component="ComponentInfo{com.tomclaw.appsend_rb/com.tomclaw.appsend_rb.screen.apps.AppsActivity}" drawable="appsend" name="AppSend" />
   <item component="ComponentInfo{com.fouadmods.appteka/com.tomclaw.appsend.screen.home.HomeActivity}" drawable="appteka" name="Appteka Rebuild" />
   <item component="ComponentInfo{dev.soupslurpr.appverifier/dev.soupslurpr.appverifier.MainActivity}" drawable="appverifier" name="AppVerifier" />
   <item component="ComponentInfo{cm.aptoide.pt/cm.aptoide.pt.MainActivity}" drawable="aptoide" name="Aptoide" />
@@ -517,6 +519,7 @@
   <item component="ComponentInfo{moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAliase48c7256a521b7d6bc1a2866}" drawable="archivetune" name="ArchiveTune" />
   <item component="ComponentInfo{moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAlias31c9b8daccc0313a9210a441}" drawable="archivetune" name="ArchiveTune" />
   <item component="ComponentInfo{moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAlias9e93960b0c46754338571b4f}" drawable="archivetune" name="ArchiveTune" />
+  <item component="ComponentInfo{moe.rukamori.archivetune.car/moe.rukamori.archivetune.launcher.DefaultIconAlias}" drawable="archivetune" name="ArchiveTune (Car)" />
   <item component="ComponentInfo{com.donnnno.arcticons.light/com.donnnno.arcticons.activities.SplashActivity}" drawable="arcticons" name="Arcticons Black Icons" />
   <item component="ComponentInfo{com.donnnno.arcticons.light/com.donnnno.arcticons.activities.MainActivity}" drawable="arcticons" name="Arcticons Black Icons" />
   <item component="ComponentInfo{com.donnnno.arcticons.daynight/com.donnnno.arcticons.activities.MainActivity}" drawable="arcticons" name="Arcticons Day &amp; Night" />
@@ -3442,6 +3445,7 @@
   <item component="ComponentInfo{com.coloros.gallery3d/com.coloros.gallery3d.app.MainActivity}" drawable="generic_gallery" name="Gallery" />
   <item component="ComponentInfo{com.coloros.gallery3d/com.oppo.gallery3d.app.Gallery}" drawable="generic_gallery" name="Gallery" />
   <item component="ComponentInfo{com.dot.gallery/com.dot.gallery.Launcher_Gallery_GalleryLogo}" drawable="refra_gallery" name="Gallery" />
+  <item component="ComponentInfo{com.google.android.apps.photosgo/com.google.android.archive.ReactivateActivity}" drawable="gallery_go" name="Gallery" />
   <item component="ComponentInfo{com.google.android.apps.photosgo/com.google.android.apps.photosgo.home.HomeActivity}" drawable="gallery_go" name="Gallery Go" />
   <item component="ComponentInfo{com.nearme.gamecenter/com.nearme.gamecenter.DefaultAlias}" drawable="game_center" name="Game Center" />
   <item component="ComponentInfo{com.nearme.gamecenter/com.nearme.gamecenter.DynamicAliasTwo}" drawable="game_center" name="Game Center" />
@@ -4237,6 +4241,7 @@
   <item component="ComponentInfo{com.instagram.android/com.instagram.android.activity.MainTabActivity2}" drawable="instagram" name="Instagram" />
   <item component="ComponentInfo{com.instagram.android/com.instagram.android.activity.MainTabActivity15}" drawable="instagram" name="Instagram" />
   <item component="ComponentInfo{com.instagram.android/com.instagram.android.activity.MainTabActivity.throwback}" drawable="instagram" name="Instagram" />
+  <item component="ComponentInfo{com.instagram.android.car/com.instagram.android.activity.MainTabActivity}" drawable="instagram" name="Instagram (Car)" />
   <item component="ComponentInfo{an1.Roblox.installer/com.aefyr.sai.ui.activities.MainActivity}" drawable="roblox" name="Installer Roblox" />
   <item component="ComponentInfo{com.rosan.installer.x/com.rosan.installer.ui.activity.SettingsActivity}" drawable="installerx" name="InstallerX" />
   <item component="ComponentInfo{com.android.packageinstaller/com.rosan.installer.ui.activity.LauncherAlias}" drawable="installerx" name="InstallerX Revived" />
@@ -5357,6 +5362,7 @@
   <item component="ComponentInfo{com.mojang.minecraftpx/com.mojang.minecraftpe.MainActivity}" drawable="minecraft" name="Minecraft" />
   <item component="ComponentInfo{com.mojang.minecraftqf/com.mojang.minecraftpe.MainActivity}" drawable="minecraft" name="Minecraft" />
   <item component="ComponentInfo{sdevtech.original/com.mojang.minecraftpe.MainActivity}" drawable="minecraft" name="Minecraft" />
+  <item component="ComponentInfo{com.mojang.v126443xxxx/com.mojang.minecraftpe.MainActivity}" drawable="minecraft" name="Minecraft" />
   <item component="ComponentInfo{com.mojang.minecraftpet/com.mojang.minecraftpe.MainActivity}" drawable="minecraft" name="Minecraft PE" />
   <item component="ComponentInfo{com.mojang.minecrafttrialpe/com.mojang.minecraftpe.MainActivity}" drawable="minecraft" name="Minecraft Trial" />
   <item component="ComponentInfo{com.panu/com.panu.SplashScreenActivity}" drawable="generic_minesweeper" name="Minesweeper" />
@@ -5567,6 +5573,7 @@
   <item component="ComponentInfo{com.community.mbox.ke/com.transsion.subroom.activity.SplashActivity}" drawable="moviebox" name="MovieBox" />
   <item component="ComponentInfo{com.community.mbox.ng/com.transsion.subroom.activity.SplashActivity}" drawable="moviebox" name="MovieBox" />
   <item component="ComponentInfo{com.quint.turne/com.quint.turne.module_home.HomeActivityNew}" drawable="moviebox" name="MovieBox" />
+  <item component="ComponentInfo{com.community.newroom/com.mymovie.activity.MySplashActivity}" drawable="moviebox" name="MovieBox" />
   <item component="ComponentInfo{com.gargan.abismo/com.gargan.abismo.module_home.HomeActivityNew}" drawable="moviebox" name="MovieBox HD" />
   <item component="ComponentInfo{com.community.mbox.tv/com.transsion.subroom.activity.SplashActivity}" drawable="moviebox" name="MovieBoxTV" />
   <item component="ComponentInfo{com.movistar.android.mimovistar.es/com.movistar.android.mimovistar.es.MainActivity}" drawable="movistar" name="Movistar" />
@@ -6164,6 +6171,7 @@
   <item component="ComponentInfo{com.fsn.nykaa/com.fsn.nykaa.SplashScreenActivity}" drawable="nykaa" name="Nykaa" />
   <item component="ComponentInfo{com.fsn.nykaa/com.fsn.nykaa.default}" drawable="nykaa" name="Nykaa" />
   <item component="ComponentInfo{com.fsn.nykaa/com.fsn.nykaa.SplashScreenActivityV2}" drawable="nykaa" name="Nykaa" />
+  <item component="ComponentInfo{com.fsn.nykaa/com.fsn.nykaa.firstIcon}" drawable="nykaa" name="Nykaa" />
   <item component="ComponentInfo{com.fsn.nds/com.fsn.nds.app.splash.SplashScreenActivityV2}" drawable="nykaa_fashion" name="Nykaa Fashion" />
   <item component="ComponentInfo{com.fsn.nds/com.fsn.nds.defaultIcon}" drawable="nykaa_fashion" name="Nykaa Fashion" />
   <item component="ComponentInfo{com.fsn.nds/com.fsn.nds.festiveIcon}" drawable="nykaa_fashion" name="Nykaa Fashion" />
@@ -7787,6 +7795,7 @@
   <item component="ComponentInfo{com.seca.phone/com.seca.phone.MainActivity}" drawable="generic_call_filled" name="Seca Phone" />
   <item component="ComponentInfo{com.fast.free.unblock.secure.vpn/com.signallab.secure.activity.SplashActivity}" drawable="secure_vpn" name="Secure VPN" />
   <item component="ComponentInfo{io.github.rabehx.securify/io.github.rabehx.securify.ui.activity.MainActivity}" drawable="securify" name="Securify" />
+  <item component="ComponentInfo{io.github.rabehx.securify/io.github.rabehx.securify.MainActivity}" drawable="securify" name="Securify" />
   <item component="ComponentInfo{au.com.seek/seek.base.deeplink.presentation.DeeplinkActivity}" drawable="jobstreet" name="SEEK" />
   <item component="ComponentInfo{com.certsy.app/com.certsy.app.MainActivity}" drawable="seek_pass" name="SEEK Pass" />
   <item component="ComponentInfo{com.enzo.paulo/com.enzo.model_home.MainActivity}" drawable="seekee" name="Seekee" />
