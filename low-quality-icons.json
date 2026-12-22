@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T11:17:25Z",
+  "updated_at": "2026-12-22T10:52:57Z",
   "criteria": "Same as the review bot: every FAIL finding, plus REVIEW findings for Q04. Naming issues are excluded.",
   "summary": {
-    "total_icons": 2443,
-    "checked_icons": 2443,
-    "problem_icons": 162,
+    "total_icons": 2454,
+    "checked_icons": 2454,
+    "problem_icons": 163,
     "groups": {
-      "C02": 129,
+      "C02": 130,
       "C02O01": 2,
-      "C02Q04": 8,
+      "C02Q04": 9,
       "C04": 3,
       "C07": 1,
-      "O01": 5,
-      "Q04": 14
+      "O01": 3,
+      "Q04": 15
     }
   },
   "icons": [
@@ -459,6 +459,19 @@
       ]
     },
     {
+      "file": "djezzy.svg",
+      "group": "Q04",
+      "problems": [
+        "Q04"
+      ],
+      "problem_names": [
+        "Alignment"
+      ],
+      "feedback": [
+        "alignment: off"
+      ]
+    },
+    {
       "file": "dominos_pizza.svg",
       "group": "C02",
       "problems": [
@@ -881,6 +894,19 @@
       ]
     },
     {
+      "file": "hyperisland.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154.1×148.7 px"
+      ]
+    },
+    {
       "file": "hyperos_services_and_feedback.svg",
       "group": "C02",
       "problems": [
@@ -908,15 +934,18 @@
     },
     {
       "file": "ing.svg",
-      "group": "O01",
+      "group": "C02Q04",
       "problems": [
-        "O01"
+        "C02",
+        "Q04"
       ],
       "problem_names": [
-        "SVG size"
+        "Icon size",
+        "Alignment"
       ],
       "feedback": [
-        "size: 17.2 KB"
+        "icon size: 154×120.5 px",
+        "alignment: off"
       ]
     },
     {
@@ -1047,19 +1076,6 @@
       ],
       "feedback": [
         "size: 12.3 KB"
-      ]
-    },
-    {
-      "file": "memrise.svg",
-      "group": "O01",
-      "problems": [
-        "O01"
-      ],
-      "problem_names": [
-        "SVG size"
-      ],
-      "feedback": [
-        "size: 10.0 KB"
       ]
     },
     {
@@ -2378,6 +2394,7 @@
     "bigbasket.svg": "1d4b911c97189e41e35a19986918c8587154ef6c062d5998671563076582d941",
     "biglybt.svg": "2554b04472ad79607d3b2a9da7818003a1b416f2c13305baf9b6e582866576e3",
     "bikewale.svg": "2fb3147227af1a6125cbf9b8add9368f697000b3706bcf82496432219aef2559",
+    "bikroy.svg": "c2ae34ff688d33995b1a939b2422d70ce0b8a75828e42f47da165f6c17efc0d2",
     "bilibili.svg": "6eb881d59e10b729c0e41c5465bb5c7860e42d190e1a00bb7f814e41bfc8f247",
     "billa.svg": "36c145d5654f5388a4e8d07dbe34a230a7e719396cd4449dce8d2ff5f970dfaa",
     "biltema.svg": "06f38f1a1fac5c72968b8eb5c12bf64fcae83f81333f414855365dfcf760408e",
@@ -2489,6 +2506,7 @@
     "cent.svg": "b10738943f00008c4dc89bc554a9881d68ef39a189b1220090291c01f679a457",
     "central_power.svg": "752420eb544277a90b720fa524e93816005b8a2a85fac198497c989c47fcd574",
     "cetesdirecto.svg": "a1802ea15494f8dea70c999aff6c070e2d1f3acfbb5fcc1aa081638d1b3de72f",
+    "champions_league.svg": "bc91efeb4954e8661d481f9b11947561684a09c3f2d212bdba67f19bf7bc82fb",
     "cheogram.svg": "b947724d88077814106a2880718f6257aff197e3f526adaa9a18fb0f4ee58b53",
     "cherrygram.svg": "0eefc6f9a9609cbb85de4ba77284f1b546c2d5a07bf7c3c70a393896bd3e8b89",
     "cherrygram_bra.svg": "12dc42a19d62dc7099c8478c337bc57117c9ee4eef775957c9961a35672f3092",
@@ -2639,6 +2657,7 @@
     "district.svg": "532469ff565c61899689501467fc63623be7eecde8fa335a7d59333cfb17759a",
     "dito.svg": "62dbced30feb45f8705a7e3daae84f7268f889aed22438c0ba888362983c0568",
     "diya.svg": "b14af362571c5eaa05733369e89520f2c2fe2ceb47aba1db2ed637479d128aeb",
+    "djezzy.svg": "74e54d54aeb075c0c1e98e9e4a0e4ced0e04ef953193764baa0a8bdfdbd36f35",
     "dji.svg": "1a081e6a5ee6c3330f401121a37ee878877f9d3a124d8ade89b611dba4875478",
     "dm.svg": "38d3ca56750eb82654d309890c001c63f529a0c5dcac85e4e61679526e54afc1",
     "dmart_ready.svg": "9ffb5adc35830a17c2ea82cdb7f7249be44b1d875d4003d6f7392696cc690d24",
@@ -2998,6 +3017,7 @@
     "google_assistant_go.svg": "ab06a27e85d595a1008a97dfc548b862cb6c63a1b8b6cc71825bffb7545aa93e",
     "google_authenticator.svg": "dc32e58e7601d1a0666b556217b7f6a8765377f2f77097b6a82a29da5e7de8b3",
     "google_calculator.svg": "1545f2ca789e30541727b677f80dc04f5852e22d203cecb811a2de982ac1d03a",
+    "google_calendar.svg": "99615622ec54f73c30a4fe807137808929aaf89f090ee1c2cb0771a63afc07ff",
     "google_chat.svg": "ebaf887d1c980c98823dc68406e1b3e12e0b789b0117c7ea82f77e33560fb0ce",
     "google_chrome.svg": "cd416299d543bc264f43d1a355c34b779e7c0f087d952a965195c8239064e779",
     "google_chrome_beta.svg": "425874c22712da47388bfdb993d3f9696794eea5b362c39098c128c92df76b4f",
@@ -3112,6 +3132,7 @@
     "hulu.svg": "aced99324b0b88f0a244f7634fc81b2c68ec13e0869d512903a7599f1d4f4344",
     "hype.svg": "c344d01897f0c03823917704c601b3058aab1c1f540fc3c8c4364acaf4367821",
     "hyperion.svg": "13500e42fd6071dc83de1eb80b92c452511340c9e3fec5998580c1cfbc2ef44a",
+    "hyperisland.svg": "a35c771c7dcfff53ba494bffc88bb151d2e9a1fd03338d512b1293d0d06419db",
     "hyperos_services_and_feedback.svg": "1f452e0a1258274aa8b8a153ca3b102ebe3bae3eeaf682a23292b88aeb85a830",
     "i2pd.svg": "cb157ea22a5135f58e59c6d420e815052d0e866f204f23e3dbe8ff4f71686644",
     "i_am.svg": "c25a62a72a9b781faff7698db89c3fbf59672a02c23465c55a2707e91e7bf808",
@@ -3152,7 +3173,7 @@
     "infinity_loop.svg": "45f2ba677d39f758140769f9ea73cf8cd75db932c1097de316c1144e4eb40757",
     "infomaniak_mail.svg": "7e28feb78dd359b077245a671fbd8ce41f16fcef148e1f0048c5c021a0dc9e88",
     "infosys_springboard.svg": "7944e930fd36038a813579baea0b9740410c5f8ef992909c51d6b641dc0975e7",
-    "ing.svg": "24d6fb0f94607b782969ac421dd57e98af531ed2aa5530970cec8a541e7f7b78",
+    "ing.svg": "22063cd9880c2e91fc92e11eaff8d47f09d9e3bc46f5dd78afca9261c7b3fe5e",
     "innertune.svg": "2f8f4ee3db613bb93304d1b553cea49cbd92ced24bea172fab2438db55e3d6ae",
     "inoreader.svg": "ba5fdb5210cfbef18427c8917c84a5395c7a20ea7c212cbf784069d56a163eb0",
     "inpost.svg": "1f5e9ea997f261d3047deafcaa07a8e59bba62871ec8de90c41361de76a33426",
@@ -3273,6 +3294,7 @@
     "labnex.svg": "c99838aeba1919d017287e76ad286390517f3aa28e92d6e5bf777e9aa313f3cf",
     "ladb.svg": "1043003c0950e7ef7947dc8e96c9574a34bd7cd2dcdd4df6f83e3a85b178c852",
     "laklak.svg": "fed39555e47f8f9da1cdeb914a45dd0fb3d477af41c358279b25fe63b0763095",
+    "laliga.svg": "06b9ab757ec10465ad87e21da6b5d699b3fd2eb1b193bb6ef5df0589d3a65098",
     "last_fm.svg": "4a50241735a29e243444bd000c7c529e3c4c8ebfccda9d9aaf744fce4ee0ba0d",
     "lastpass.svg": "dc125b7a17b06c37ec22bb1b8858d13c48525968187950526621c7b0ce8169c4",
     "lawnchair.svg": "206e4f046193c6e82dc60895f66e10e0a90beb23ab317414a0e7abd82bc77ceb",
@@ -3377,7 +3399,7 @@
     "meme_generator.svg": "92b89f07c8abdced45e88ac181664c7a6be4d2560263ec74a73c569802e9554c",
     "meme_generator_pro.svg": "91ef98971eda52833ca2f36d719ca09b753676287cd8536c0b035b0765488022",
     "memories.svg": "f2ba8e339f2f79aacfc9599fdaf06b765c3013dd91c9c3e881fd599bbc6ac052",
-    "memrise.svg": "4ba194d443db92022f3e4b5d408e75a702a012c1d23bf5bd15cdbc56e097247e",
+    "memrise.svg": "5fbbceb39c51666ee4f0a27190162effaecb93f66e6d88361e0424b484edbb29",
     "mercado_pago.svg": "eeff1aded216c036ff34eaa39b22b432c74e4b2a1f03e4f1f99ed3141869f123",
     "mercantile_discount_bank.svg": "68c147e941bc7c5262ca46840d878169cdd06b8f7e416ca609256143b057e3e4",
     "mercurygram.svg": "4a79d19899a94405e209080f10b1c45ae9a0d064380df837b1025e72233ee687",
@@ -3577,6 +3599,7 @@
     "neo_launcher.svg": "b72895e3c9835b5cc1770201a5218a6ac369e4fd2fb6a5d069608a21793c6d7f",
     "neo_store.svg": "fe53cfea20dc93dd1a681372b48d135970f52d57d7552c86638275969beff130",
     "neon.svg": "e470a43eaa3d57a8efc4402b5efa74ea230b1a4ee6b4662969922c80a269889d",
+    "nequi.svg": "c1bce432b9ef6bb1ee4dc4e079146ae378c900df882be695a5cb0a2161cc3932",
     "neste.svg": "0edb4cd1c75670811620b643224365336aace44f6cf99bdb7370129b706c6af8",
     "net_analyzer.svg": "a92e1c7a1e574836660164e314f06075ad61ae0cc8aa8299de613aa4b47a7e22",
     "netflix.svg": "548e14057dc7c8f70ba8a09a1d921614433fa742f43cdbcec8263a407ca7cab9",
@@ -3720,6 +3743,7 @@
     "oto_music.svg": "f79f38ed0f82ebc17f351d2f0e94e84c0b664ae3fff47d38973aaff1537df35f",
     "otp_bank.svg": "ac60274c562794c4c78e7ea4332d9be21e05b52c2b86a49fe7f1e1ac05983c34",
     "otp_szep_card.svg": "bf102291078d47d4f4b78e7523c24a8fffc9e3f7875155ea2737e328b8e032fc",
+    "otree_pro.svg": "3d8f82d0be8e0a719a36cb993757c3c5eaf4fb1c830cf169f998c83696012a7f",
     "ottplay.svg": "f0c36d2c11b86fbd0c07ec149497f1b3213b0b694daea883aa50f72fec8b3f51",
     "outertune.svg": "0af08d57f452b8179cd08cd542089487b355cc7da62330e9977534221f77c2e7",
     "overlayer.svg": "0df3a3d9e9bfaea2cc9c1350e4b1773a1b0cc02b867e0fa71542c810017e8d3e",
@@ -4058,6 +4082,7 @@
     "service_nsw.svg": "1325f29ce3d48fdc7a39d15cbdfbe4b1a789dba2f75afa7735be201a13379135",
     "sesame.svg": "69e19d82a470b3a791fd777f50a416e22ba45d8c0ad06fed343b2b66d5aff916",
     "session.svg": "dbd313a699502cc33e4db24280e5b3e8b588f9b15cad6ca9321a67567e195e99",
+    "setedit.svg": "50d03a3484ca599c5a7464418d109e749ab14bd307506eabf72cebb77c550b84",
     "settings.svg": "eaf32ceb9acffa157c7540dc13561c7fa0bbffabf68c2a171980e7fb3949dc31",
     "settings_google_shortcuts_launcher.svg": "db0b2448dbc5e368c87830249783f284cbcd9662fba1f2c70af9c4ff1ef34f9d",
     "shaadi.svg": "7761bdae08bc98be091cf798be49343e31014f1709c3fe249a227baa627e123d",
@@ -4072,6 +4097,7 @@
     "sherpatts.svg": "9eed68387e48d2292fb157a029d7e8b98aff45e69dd3b47cffb587ea9398fe6a",
     "shevery.svg": "0fcbafc0b823a812b2552800ee25cb655cfa436d1c1a7abfb1ac88e3725e29bb",
     "shine_com.svg": "7c50901a82c020c61ce0bba860ac76b493c0930aa87d4c402dd6e1d734872123",
+    "shiopa.svg": "3c9f99932421e8a9cae92a0c1de12d0394dd626b7ea3fbc7744007a3e336c59e",
     "shizuku.svg": "187f8d8fffd54e80110d5c3602b6f0a6182e5ba29724b1f82ddbe2804435fd2d",
     "shopback.svg": "2e08b27c9b38020b11179db0c4456fb84535f70534bed89f51716302d0676756",
     "shopee.svg": "1eb6becd8ca09d1f3e8b8cbc15bf31f5a35b580631761f0c9ff5f9a344d8777f",
@@ -4508,6 +4534,7 @@
     "wtmp.svg": "077c2c3f29802d0a514dee6d611e9b66023997890e5dc38654341b43c5982675",
     "wulkanowy_dzienniczek.svg": "e4bd6b644080da6f7dc8758d395408e673accff35700529354fcd1914d4db5cf",
     "x.svg": "a59dc82a49143f604471fc432dae5d8696ee4d9ff04d7e170862601ff1d3b754",
+    "xapps.svg": "3b63ff44e90a4653ac7e4cbf4d49dd27e4328cc9ebcfdb747ee7776aad3f42a2",
     "xbox.svg": "f986ad5572290b974f74ca373a327274337f453c73980ce036c976f82ae13d8a",
     "xbox_game_pass.svg": "0a996d6238107216d8d1cf2a97dc565739935a9e37ea72387fffdf6861662b6e",
     "xclub.svg": "aeb778a1551a9ea7df45db0add9ed344dea21663b60283d48d2efaa047622124",
@@ -4601,87 +4628,85 @@
   },
   "recheck": {
     "remaining": [
-      "adobe_express.svg",
-      "alt.svg",
-      "ambient_music_mod.svg",
-      "amuse.svg",
-      "android_beta_feedback.svg",
-      "android_monitor.svg",
-      "ant_radio_service.svg",
-      "any_do.svg",
-      "app_manager_fm.svg",
-      "arrows.svg",
-      "artflow.svg",
-      "asus_clock.svg",
-      "beatbridge.svg",
-      "bgram.svg",
-      "black_house.svg",
-      "booking.svg",
-      "bookmyshow.svg",
-      "boost.svg",
-      "bubble_notice.svg",
-      "catawiki.svg",
-      "central_power.svg",
-      "cieid.svg",
-      "cinepolis.svg",
-      "cinopsys.svg",
-      "coinbase.svg",
-      "compose_material_catalog.svg",
-      "crave.svg",
-      "crunchyroll.svg",
-      "cube_escape_collection.svg",
-      "desk_clock.svg",
-      "disky.svg",
-      "dominos_pizza.svg",
-      "dronedeploy.svg",
-      "duolingo_abc.svg",
-      "efootball.svg",
-      "emoticon_dictionary.svg",
-      "enel.svg",
-      "ewelink.svg",
-      "exiferaser.svg",
-      "exodus.svg",
-      "exteragram.svg",
-      "firefox_klar.svg",
-      "firefox_lockwise.svg",
-      "flashfood.svg",
-      "flo_period.svg",
-      "flud.svg",
-      "forest.svg",
-      "fossify_messages.svg",
-      "gayosso_contigo.svg",
-      "generic_book.svg",
-      "generic_email.svg",
-      "generic_photo_library.svg",
-      "plussa_mobiilikortti.svg",
-      "simplenote.svg",
-      "siriusxm.svg",
-      "snapchat.svg",
-      "snapdrop.svg",
-      "snapenhance.svg",
-      "starbucks.svg",
-      "steam.svg",
-      "stepsapp.svg",
-      "stone_story.svg",
-      "substratum_lite.svg",
-      "sumone.svg",
-      "tachiyomi.svg",
-      "tajik_quran.svg",
-      "talklife.svg",
-      "tapatalk_pro.svg",
-      "task_mate.svg",
-      "tasker.svg",
-      "taskmanager.svg",
-      "viper4android.svg",
-      "whatsapp.svg",
-      "whatsapp_business.svg",
-      "wulkanowy_dzienniczek.svg",
-      "yandex_weather.svg",
-      "ymusic.svg",
-      "zepp_life.svg",
-      "zerotier_fix.svg",
-      "zoho_books.svg",
-      "zoho_oneauth.svg"
+      "alif_mobi.svg",
+      "dejpeg.svg",
+      "genius.svg",
+      "geotag_video_camera.svg",
+      "github.svg",
+      "gmail.svg",
+      "google_news.svg",
+      "google_play_store.svg",
+      "google_sheets.svg",
+      "google_slides.svg",
+      "google_voice.svg",
+      "hiby_music.svg",
+      "hma_oss.svg",
+      "hyperos_services_and_feedback.svg",
+      "ibis_paint.svg",
+      "iptv_extreme_pro.svg",
+      "irctc.svg",
+      "itsme.svg",
+      "kashcal.svg",
+      "keepassdx.svg",
+      "kompact.svg",
+      "linkedin.svg",
+      "live_transcribe.svg",
+      "liverpool.svg",
+      "mappls.svg",
+      "metrolist.svg",
+      "microsoft_edge.svg",
+      "microsoft_outlook.svg",
+      "minecraft.svg",
+      "mj_pdf.svg",
+      "ml_manager.svg",
+      "momentum.svg",
+      "morphe.svg",
+      "mpvex.svg",
+      "music_player_go.svg",
+      "musixmatch.svg",
+      "musixmatch_pro.svg",
+      "my_vodafone.svg",
+      "national_train_enquiry_system.svg",
+      "nconnect_parent.svg",
+      "niconico_video.svg",
+      "nightwave_plaza.svg",
+      "nord_android.svg",
+      "nothing_x.svg",
+      "onstream.svg",
+      "openai.svg",
+      "opera_gx.svg",
+      "otp_bank.svg",
+      "overlayer.svg",
+      "pagbank.svg",
+      "pcapdroid.svg",
+      "pipepipe.svg",
+      "plato.svg",
+      "playo.svg",
+      "podverse.svg",
+      "pokemon_go.svg",
+      "prequel.svg",
+      "proton_mail.svg",
+      "pujie_watch_faces.svg",
+      "pulse.svg",
+      "qalculate.svg",
+      "qksms.svg",
+      "quickedit.svg",
+      "quora.svg",
+      "quran.svg",
+      "realme_clone_phone.svg",
+      "resume.svg",
+      "s_secure.svg",
+      "samsung_routines_plus.svg",
+      "screen_time_atharok.svg",
+      "sd_maid_2_se.svg",
+      "seekee.svg",
+      "settings_google_shortcuts_launcher.svg",
+      "shopeepay.svg",
+      "simple_keyboard.svg",
+      "tablechips.svg",
+      "tuisku.svg",
+      "zoho_social.svg",
+      "zoho_todo.svg"
     ]
   }
 }
