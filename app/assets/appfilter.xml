@@ -508,6 +508,7 @@
   <item component="ComponentInfo{cm.aptoide.pt/cm.aptoide.pt.view.entry.EntryActivity}" drawable="aptoide" name="Aptoide" />
   <item component="ComponentInfo{cm.aptoide.pt/cm.aptoide.pt.view.MainActivity}" drawable="aptoide" name="Aptoide" />
   <item component="ComponentInfo{cm.aptoide.pt/com.aptoide.android.aptoidegames.MainActivity}" drawable="aptoide" name="Aptoide" />
+  <item component="ComponentInfo{com.aratai.chat/com.arattai.home.presentation.ui.HomeActivity}" drawable="arattai" name="Arattai" />
   <item component="ComponentInfo{moe.rukamori.archivetune/moe.rukamori.archivetune.MainActivity}" drawable="archivetune" name="ArchiveTune" />
   <item component="ComponentInfo{moe.koiverse.archivetune/moe.koiverse.archivetune.MainActivity}" drawable="archivetune" name="ArchiveTune" />
   <item component="ComponentInfo{moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.DefaultIconAlias}" drawable="archivetune" name="ArchiveTune" />
@@ -627,6 +628,7 @@
   <item component="ComponentInfo{com.github.axet.callrecorder/com.github.axet.callrecorder.activities.MainActivitycom.github.axet.callrecorder}" drawable="generic_dialer" name="Axet's Call Recorder" />
   <item component="ComponentInfo{com.android.axion.sandbox/com.android.axion.sandbox.MainActivity}" drawable="axion_os_sandbox" name="Axion OS Sandbox" />
   <item component="ComponentInfo{com.axis.mobile/com.axis.mobile.MainActivity}" drawable="axis_bank" name="Axis Bank" />
+  <item component="ComponentInfo{frb.axeron.manager/frb.axeron.manager.ui.AxActivity}" drawable="axmanager" name="AxManager" />
   <item component="ComponentInfo{com.radolyn.ayugram/com.exteragram.messenger.DefaultIcon}" drawable="ayugram" name="AyuGram" />
   <item component="ComponentInfo{com.radolyn.ayugram/com.exteragram.messenger.AyuGramBard}" drawable="ayugram" name="AyuGram" />
   <item component="ComponentInfo{com.radolyn.ayugram/com.exteragram.messenger.SpaceIcon}" drawable="ayugram" name="AyuGram" />
@@ -1547,6 +1549,8 @@
   <item component="ComponentInfo{com.infrasofttech.CentralBank/com.infrasofttech.centralbank.SplashActivity}" drawable="cent" name="Cent" />
   <item component="ComponentInfo{com.apcpdcl.customerapp/com.apcpdcl.customerapp.Splashscreen}" drawable="central_power" name="Central Power" />
   <item component="ComponentInfo{air.com.cetesdirecto.cetesmobile/air.com.cetesdirecto.cetesmobile.PantallaBienvenida}" drawable="cetesdirecto" name="CetesDirecto" />
+  <item component="ComponentInfo{app.zophop/app.zophop.ui.activities.SplashScreen}" drawable="chalo" name="Chalo" />
+  <item component="ComponentInfo{app.zophop/app.chalo.android.MainActivity}" drawable="chalo" name="Chalo" />
   <item component="ComponentInfo{com.uefa.ucl/com.uefa.ucl.ui.MainActivity}" drawable="champions_league" name="Champions League" />
   <item component="ComponentInfo{com.openai.chatgpt/com.openai.chatgpt.MainActivity}" drawable="openai" name="ChatGPT" />
   <item component="ComponentInfo{com.openai.chatgpt/com.google.android.archive.ReactivateActivity}" drawable="openai" name="ChatGPT" />
@@ -1940,6 +1944,7 @@
   <item component="ComponentInfo{com.oneplus.contacts/com.oneplus.contacts.activities.OPPeopleActivity}" drawable="generic_contacts" name="Contacts" />
   <item component="ComponentInfo{com.sonymobile.android.contacts/com.android.contacts.activities.PeopleActivity}" drawable="generic_contacts" name="Contacts" />
   <item component="ComponentInfo{com.vayunmathur.contacts/com.vayunmathur.contacts.MainActivity}" drawable="generic_contacts" name="Contacts" />
+  <item component="ComponentInfo{com.seca.contacts/com.seca.contacts.LauncherPlain}" drawable="seca_contacts" name="Contacts" />
   <item component="ComponentInfo{icontacts.ios.dialer.icall/icontacts.ios.dialer.icall.ui.activities.SplashActivity}" drawable="generic_dialer" name="Contacts &amp; Phone Call" />
   <item component="ComponentInfo{org.cygnusx1.continuum/ml.docilealligator.infinityforreddit.activities.MainActivity}" drawable="continuum" name="Continuum" />
   <item component="ComponentInfo{com.nasahacker.convertit/com.nasahacker.convertit.MainActivity}" drawable="generic_voice" name="Convertit" />
@@ -1958,6 +1963,7 @@
   <item component="ComponentInfo{br.com.correios.preatendimento/br.com.correios.preatendimento.MainActivity}" drawable="correios" name="Correios" />
   <item component="ComponentInfo{so.cosmos.www/so.cosmos.www.LauncherActivity}" drawable="cosmos" name="Cosmos" />
   <item component="ComponentInfo{so.cosmos.www/so.cosmos.www.MainActivity}" drawable="cosmos" name="Cosmos" />
+  <item component="ComponentInfo{app.couchtv.launcher/app.couchtv.launcher.MainActivity}" drawable="couch_tv" name="Couch TV" />
   <item component="ComponentInfo{org.coursera.android/org.coursera.android.MainActivity}" drawable="coursera" name="Coursera" />
   <item component="ComponentInfo{org.coursera.android/org.coursera.android.splash.MainActivity}" drawable="coursera" name="Coursera" />
   <item component="ComponentInfo{org.coursera.android/org.coursera.android.launcher.DefaultIcon}" drawable="coursera" name="Coursera" />
@@ -2098,6 +2104,7 @@
   <item component="ComponentInfo{com.google.android.apps.work.clouddpc/com.google.android.apps.work.clouddpc.ui.preprovisioning.SyncAuthActivity}" drawable="device_policy" name="Device Policy" />
   <item component="ComponentInfo{com.devolo.dlan2/com.devolo.dlan2.MainActivity}" drawable="devolo_home_network" name="Devolo Home Network" />
   <item component="ComponentInfo{io.illescasDaniel.devSnippets/io.illescasDaniel.devSnippets.MainActivity}" drawable="generic_braces" name="DevSnippets" />
+  <item component="ComponentInfo{com.shub39.dharmik.online/com.shub39.dharmik.MainActivity}" drawable="dharmik" name="Dharmik" />
   <item component="ComponentInfo{com.rosan.dhizuku/com.rosan.dhizuku.ui.activity.SettingsActivity}" drawable="dhizuku" name="Dhizuku" />
   <item component="ComponentInfo{com.dhlparcel.nl/com.dhlparcel.MainActivity}" drawable="dhl" name="DHL" />
   <item component="ComponentInfo{com.dhl.frt.mittdhl/com.dhl.frt.mittdhl.MainActivity}" drawable="dhl" name="DHL" />
@@ -4178,6 +4185,8 @@
   <item component="ComponentInfo{sinet.startup.inDriver/sinet.startup.inDriver.MainActivity}" drawable="indrive" name="inDrive" />
   <item component="ComponentInfo{sinet.startup.inDriver/sinet.startup.inDriver.ui.splash.SplashActivity}" drawable="indrive" name="inDrive" />
   <item component="ComponentInfo{com.iexceed.ib.digitalbankingprod/com.iexceed.SplashScreen}" drawable="indsmart" name="IndSMART" />
+  <item component="ComponentInfo{ai.sarvam.indus/ai.sarvam.indus.MainActivity}" drawable="indus" name="Indus" />
+  <item component="ComponentInfo{ai.sarvam.indus/ai.sarvam.app.MainActivity}" drawable="indus" name="Indus" />
   <item component="ComponentInfo{com.xiaomi.market/com.xiaomi.market.ui.MarketTabActivity}" drawable="indus_appstore" name="Indus Appstore" />
   <item component="ComponentInfo{com.xiaomi.mipicks/com.xiaomi.mipicks.MiPicksAlias}" drawable="indus_appstore" name="Indus Appstore" />
   <item component="ComponentInfo{com.xiaomi.mipicks/com.xiaomi.mipicks.AppMallAlias}" drawable="indus_appstore" name="Indus Appstore" />
@@ -4288,6 +4297,7 @@
   <item component="ComponentInfo{com.creditkarma.mobile.international/com.creditkarma.mobile.international.landing.ui.LandingActivity}" drawable="intuit_credit_karma" name="Intuit Credit Karma" />
   <item component="ComponentInfo{com.creditkarma.mobile/com.creditkarma.mobile.ui.WelcomeActivity}" drawable="intuit_credit_karma" name="Intuit Credit Karma" />
   <item component="ComponentInfo{com.creditkarma.mobile/com.creditkarma.mobile.welcome.ui.WelcomeActivity}" drawable="intuit_credit_karma" name="Intuit Credit Karma" />
+  <item component="ComponentInfo{org.invokevirtual.launcher/org.invokevirtual.launcher.MainActivity}" drawable="invoke" name="Invoke" />
   <item component="ComponentInfo{com.involvex.ytmp3dlp/com.involvex.ytmp3dlp.Default}" drawable="ytdlnis" name="Involvexs" />
   <item component="ComponentInfo{com.evo.inware/com.evo.inware.MainActivity}" drawable="inware" name="Inware" />
   <item component="ComponentInfo{com.evo.inware/com.evo.inware.ui.activities.SplashActivity}" drawable="inware" name="Inware" />
@@ -8477,6 +8487,9 @@
   <item component="ComponentInfo{com.niksoftware.snapseed/com.google.android.apps.snapseed.WelcomeScreenActivity}" drawable="snapseed" name="Snapseed" />
   <item component="ComponentInfo{com.niksoftware.snapseed/com.niksoftware.snapseed.MainActivity}" drawable="snapseed" name="Snapseed" />
   <item component="ComponentInfo{tiktok.video.downloader.nowatermark.tiktokdownload.snaptik/com.atlasv.android.tiktok.ui.startup.StartupActivity}" drawable="generic_download_shelf" name="SnapTik" />
+  <item component="ComponentInfo{com.sofascore.results/com.sofascore.results.main.start.StartActivity}" drawable="sofascore" name="Sofascore" />
+  <item component="ComponentInfo{com.sofascore.results/com.sofascore.results.activity.StartActivity}" drawable="sofascore" name="Sofascore" />
+  <item component="ComponentInfo{com.sofascore.results/com.sofascore.results.main.StartActivity}" drawable="sofascore" name="Sofascore" />
   <item component="ComponentInfo{com.fronius.solarweb/com.fronius.solarweb.startup.SplashScreenActivity}" drawable="solarweb" name="Solar.web" />
   <item component="ComponentInfo{com.fronius.solarweb/com.fronius.solarweb.startup.StartupActivity}" drawable="solarweb" name="Solar.web" />
   <item component="ComponentInfo{pl.solidexplorer2/pl.solidexplorer.SolidExplorer}" drawable="solid_explorer" name="Solid Explorer" />
@@ -9335,6 +9348,7 @@
   <item component="ComponentInfo{com.uphold.wallet/com.uphold.wallet.MainActivity}" drawable="uphold" name="Uphold" />
   <item component="ComponentInfo{com.uphold.wallet/com.uphold.wallet.SplashActivity}" drawable="uphold" name="Uphold" />
   <item component="ComponentInfo{com.getupnote.android/com.getupnote.android.ui.home.MainActivity}" drawable="upnote" name="UpNote" />
+  <item component="ComponentInfo{com.uptodown/com.uptodown.activities.MainActivity}" drawable="uptodown_app_store" name="Uptodown App Store" />
   <item component="ComponentInfo{com.urbanclap.urbanclap/com.urbanclap.urbanclap.core.app_icon.SubscribedUser}" drawable="urban_company" name="Urban Company" />
   <item component="ComponentInfo{com.urbanclap.urbanclap/com.urbanclap.urbanclap.core.app_icon.NormalUser}" drawable="urban_company" name="Urban Company" />
   <item component="ComponentInfo{com.urbanclap.urbanclap/com.urbanclap.urbanclap.core.bottomnavigation.BottomNavigationBaseActivity}" drawable="urban_company" name="Urban Company" />
