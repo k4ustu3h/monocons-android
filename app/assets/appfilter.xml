@@ -271,6 +271,7 @@
   <item component="ComponentInfo{com.andi.alquran.bangla/com.andi.alquran.ActivityHome}" drawable="quran" name="Al Quran Bengali" />
   <item component="ComponentInfo{com.andi.alquran.id/com.andi.alquran.ActivityHome}" drawable="quran" name="Al Quran Indonesia" />
   <item component="ComponentInfo{com.andi.alquran.melayu/com.andi.alquran.ActivityHome}" drawable="quran" name="Al Quran Melayu" />
+  <item component="ComponentInfo{com.isysway.free.alquran/com.isysway.free.alquran.SplashActivity}" drawable="generic_quran" name="Al-Quran (Free)" />
   <item component="ComponentInfo{com.isysway.free.alquran/com.isysway.free.alquran.AlQuranNewActivity}" drawable="generic_quran" name="Al-Quran (Pro)" />
   <item component="ComponentInfo{com.tct.dialer/com.android.dialer.app.DialtactsActivity}" drawable="generic_dialer" name="Alcatel Phone" />
   <item component="ComponentInfo{com.vayunmathur.games.alchemist/com.vayunmathur.games.alchemist.MainActivity}" drawable="generic_science" name="Alchemist" />
@@ -572,6 +573,7 @@
   <item component="ComponentInfo{com.athermobileapp/com.athermobileapp.AppIcon12}" drawable="ather" name="Ather" />
   <item component="ComponentInfo{com.athermobileapp/com.athermobileapp.AppIcon13}" drawable="ather" name="Ather" />
   <item component="ComponentInfo{com.athermobileapp/com.athermobileapp.AppIcon14}" drawable="ather" name="Ather" />
+  <item component="ComponentInfo{com.athermobileapp/com.athermobileapp.AppIconWarped26}" drawable="ather" name="Ather" />
   <item component="ComponentInfo{com.sirnic.atomas/org.cocos2dx.cpp.AppActivity}" drawable="atomas" name="Atomas" />
   <item component="ComponentInfo{com.jlindemann.science/com.jlindemann.science.activities.MainActivity}" drawable="atomic" name="Atomic" />
   <item component="ComponentInfo{com.jlindemann.science/com.jlindemann.science.activities.SplashActivity}" drawable="atomic" name="Atomic" />
@@ -4256,6 +4258,7 @@
   <item component="ComponentInfo{com.instagram.android/com.instagram.android.activity.MainTabActivity2}" drawable="instagram" name="Instagram" />
   <item component="ComponentInfo{com.instagram.android/com.instagram.android.activity.MainTabActivity15}" drawable="instagram" name="Instagram" />
   <item component="ComponentInfo{com.instagram.android/com.instagram.android.activity.MainTabActivity.throwback}" drawable="instagram" name="Instagram" />
+  <item component="ComponentInfo{com.instagram.android/app.morphe.extension.instagram.launcher.original}" drawable="instagram" name="Instagram" />
   <item component="ComponentInfo{com.instagram.android.car/com.instagram.android.activity.MainTabActivity}" drawable="instagram" name="Instagram (Car)" />
   <item component="ComponentInfo{an1.Roblox.installer/com.aefyr.sai.ui.activities.MainActivity}" drawable="roblox" name="Installer Roblox" />
   <item component="ComponentInfo{com.rosan.installer.x/com.rosan.installer.ui.activity.SettingsActivity}" drawable="installerx" name="InstallerX" />
@@ -5858,6 +5861,7 @@
   <item component="ComponentInfo{com.myntra.android/com.myntra.android.activities.react.ReactActivity.EORS_JUNE_2026}" drawable="myntra" name="Myntra" />
   <item component="ComponentInfo{com.myntra.android/com.myntra.android.activities.react.ReactActivity.BFF_PRIMARY}" drawable="myntra" name="Myntra" />
   <item component="ComponentInfo{com.myntra.android/com.myntra.android.activities.react.ReactActivity.DIWALI_PRIMARY}" drawable="myntra" name="Myntra" />
+  <item component="ComponentInfo{com.myntra.android/com.myntra.android.activities.react.ReactActivity.CHRISTMAS_PRIMARY}" drawable="myntra" name="Myntra" />
   <item component="ComponentInfo{sj.tech.myqr/sj.tech.myqr.MainActivity}" drawable="generic_qr_reader" name="MyQR" />
   <item component="ComponentInfo{com.acmeaom.android.myradar/com.acmeaom.android.myradar.app.activity.LaunchActivity}" drawable="myradar" name="MyRadar" />
   <item component="ComponentInfo{com.acmeaom.android.myradarpro/com.acmeaom.android.myradar.app.activity.LaunchActivity}" drawable="myradar_pro" name="MyRadar Pro" />
